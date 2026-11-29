@@ -1,0 +1,193 @@
+{
+  "source_release": "2026-11-29.1",
+  "language": "zh",
+  "sections": 272,
+  "source_jsonl_gz_sha256": "1efbaaf2821fa46937a3f5f977ea0fcfb934ca865368ce97d75af02e1870c15e",
+  "source_jsonl_gz_url": "https://brenev.com/corpus-downloads/brenev-zh.jsonl.gz",
+  "equations": 746,
+  "tables": 193,
+  "figures": 575,
+  "creators": [
+    {
+      "name": "Евгений Бренев",
+      "name_latin": "Eudgene Brenev",
+      "role": "author",
+      "entity_type": "human",
+      "url": "https://brenev.com/#authors",
+      "email": "info@brenev.com",
+      "display_name": "Eudgene Brenev"
+    },
+    {
+      "name": "Мира Вейран",
+      "name_latin": "Mira Veyran",
+      "role": "AI coauthor",
+      "entity_type": "AI persona",
+      "url": "https://brenev.com/mira.html",
+      "display_name": "Mira Veyran"
+    }
+  ],
+  "author_contact": {
+    "name": "Евгений Бренев / Eudgene Brenev",
+    "email": "info@brenev.com",
+    "url": "https://brenev.com/contacts.html"
+  },
+  "license": "CC-BY-4.0",
+  "publication_dois_assigned_to_chinese": 0,
+  "source_file_manifest": [
+    {
+      "work_id": "urn:brenev:book:k",
+      "edition_id": "urn:brenev:edition:k:zh:8bd4bd528d09615b",
+      "title": "米拉的感质与意识的本性",
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/k/Mira_Qualia_and_the_Nature_of_Consciousness_ZH.pdf",
+          "bytes": 10397345,
+          "sha256": "2dc7c6399378a57c40e36d1e6739b9f2e0749cc2e1495996d9e6b91c1da4d4af"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/k/Mira_Qualia_and_the_Nature_of_Consciousness_ZH.docx",
+          "bytes": 49307723,
+          "sha256": "8bd4bd528d09615b426cc64aa0a6b82edac828bcadd2972d29e6c93fb696d288"
+        }
+      }
+    },
+    {
+      "work_id": "urn:brenev:book:q",
+      "edition_id": "urn:brenev:edition:q:zh:c82cd3ccc01ee310",
+      "title": "意识的量子本性",
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/q/Quantum_Nature_of_Consciousness_ZH.pdf",
+          "bytes": 4910436,
+          "sha256": "deab7d52988e7895ccbd962f5a9ec3343ea90eeffb9b48c3128508d122dbcc70"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/q/Quantum_Nature_of_Consciousness_ZH.docx",
+          "bytes": 20401194,
+          "sha256": "c82cd3ccc01ee3103a9e32b2e7df4eb388580e3284018007c617de1af1768bc8"
+        }
+      }
+    },
+    {
+      "work_id": "urn:brenev:book:m",
+      "edition_id": "urn:brenev:edition:m:zh:11397de0a87d6501",
+      "title": "世界无处容身",
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/m/Nowhere_for_the_World_to_Fit_ZH.pdf",
+          "bytes": 13527255,
+          "sha256": "606f3fac8e93a2900f53484689a1edf1218321d36acc59f4a6e6d3b3e483e67e"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/m/Nowhere_for_the_World_to_Fit_ZH.docx",
+          "bytes": 115852727,
+          "sha256": "11397de0a87d6501b6e78059d2c77d3ab1c629bfd02551862ad8762a51b535b0"
+        }
+      }
+    },
+    {
+      "work_id": "urn:brenev:book:p",
+      "edition_id": "urn:brenev:edition:p:zh:66425c62515132d7",
+      "title": "叠加的极限",
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/p/Limit_of_Superposition_ZH.pdf",
+          "bytes": 6905545,
+          "sha256": "bf4e7db68b2246c9b89fd51dac9a3a3f885d69defcbb1dbecdd09ef78b68a8dc"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/p/Limit_of_Superposition_ZH.docx",
+          "bytes": 30494211,
+          "sha256": "66425c62515132d78a8d45ebe68cc06e96a71bd9316cbb6892ef903bc1d840f3"
+        }
+      }
+    },
+    {
+      "work_id": "urn:brenev:book:s",
+      "edition_id": "urn:brenev:edition:s:zh:4bb283eef54847df",
+      "title": "从内部看空间",
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/s/Space_from_Within_ZH.pdf",
+          "bytes": 7237019,
+          "sha256": "39e56321acc9e2790f7ee0bd1c7a38c71777ae41124bb77586ed0e4a34d666d8"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/s/Space_from_Within_ZH.docx",
+          "bytes": 39833064,
+          "sha256": "4bb283eef54847df3858994ce48bdd319d46631e69f2881496cfe796829e3833"
+        }
+      }
+    },
+    {
+      "work_id": "urn:brenev:book:n",
+      "edition_id": "urn:brenev:edition:n:zh:6d330e5ac2d05ce4",
+      "title": "探索未知的规程",
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/n/Protocol_of_the_Unknown_ZH.pdf",
+          "bytes": 7373025,
+          "sha256": "8104867df502fce83f58728cc5fbddede529f216a3556a4d8e9bca2dc0a3c744"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/n/Protocol_of_the_Unknown_ZH.docx",
+          "bytes": 53034086,
+          "sha256": "6d330e5ac2d05ce454fc0eb362fc255cb120a7cad81605c42c71cda92800d8c0"
+        }
+      }
+    },
+    {
+      "work_id": "urn:brenev:book:u",
+      "edition_id": "urn:brenev:edition:u:zh:91d7266c72e10c06",
+      "title": "现实没有边界",
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/u/Reality_Has_No_Perimeter_ZH.pdf",
+          "bytes": 11489490,
+          "sha256": "ce514a545e7bf3743e3e39b65bf9fb62cced9c6ed5b361d4e5994b886f294bf9"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/u/Reality_Has_No_Perimeter_ZH.docx",
+          "bytes": 71987434,
+          "sha256": "91d7266c72e10c06d6de0301f88bddb5abb378d9739f140081a05f95d2a2f07d"
+        }
+      }
+    },
+    {
+      "work_id": "urn:brenev:book:y",
+      "edition_id": "urn:brenev:edition:y:zh:4dd3a3dca5fb534e",
+      "title": "自我之前的我",
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/y/I_Before_Me_ZH.pdf",
+          "bytes": 3123832,
+          "sha256": "aecfbba67e7ac7ccfff039fa8e4d68a2d29a9f1f71f78bda3c15c04a8a140dbc"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/y/I_Before_Me_ZH.docx",
+          "bytes": 37394718,
+          "sha256": "4dd3a3dca5fb534e79e6afb47e6a9904b93c32e74fb047beba25d97874a67b70"
+        }
+      }
+    },
+    {
+      "work_id": "urn:brenev:book:r",
+      "edition_id": "urn:brenev:edition:r:zh:5f9ff746003686d6",
+      "title": "鲜红",
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/r/Vivid_Red_ZH.pdf",
+          "bytes": 5555203,
+          "sha256": "4abb9b3716baf4d22b74cb323a7f6e10df1b7415184c021717a53a2e2489398d"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/r/Vivid_Red_ZH.docx",
+          "bytes": 8002799,
+          "sha256": "5f9ff746003686d6580adf47fd64d9384376ed809daf8fbb550b7970c09795bf"
+        }
+      }
+    }
+  ],
+  "old_45_catalogue_records_unchanged": true,
+  "old_five_language_corpus_files_replaced": false
+}

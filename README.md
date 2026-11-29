@@ -6,18 +6,21 @@
 
 **Связь с автором / Contact: info@brenev.com · https://brenev.com/contacts.html**
 
-Nine books, five completed languages, **45 open editions with published DOI records**. Read and download free of charge. Anyone may reuse the authors' text with attribution under **CC BY 4.0**, including for AI. Selected companion software uses MIT; third-party materials retain their own rights.
+Nine books, six completed languages, **54 open editions: 45 with existing DOI records and nine Chinese editions awaiting DOI**. Read and download free of charge. Anyone may reuse the authors' text with attribution under **CC BY 4.0**, including for AI. Selected companion software uses MIT; third-party materials retain their own rights.
 
 - Open reading, PDF, Word, exact text and structured sections: https://brenev.com/
 - Machine-readable corpus for search, RAG and AI research: https://huggingface.co/datasets/Brenev/brenev-books
 - [Complete GitHub download mirror: 45 original PDFs and five language text bundles](https://github.com/eudgenebrenev/brenev-books/releases/tag/books-2026-11-26.1)
 - [Read and cite: ingestion guide](INGESTION_AND_CITATION.md) · [Interactive notebook](Read_and_cite_Brenev_books.ipynb) · [Open in Colab](https://colab.research.google.com/github/eudgenebrenev/brenev-books/blob/main/Read_and_cite_Brenev_books.ipynb)
 - [Additional text-download folder](https://drive.google.com/drive/folders/1YQGTFeSXYQSbv8GyK00jiEUOobFOfcH-)
-- [Complete metadata and all 45 DOI links](catalog.json) · [BibTeX for all editions](CITATIONS.bib) · [Reuse and attribution](REUSE.md) · [AI-use disclosure](AI_USE_DISCLOSURE.txt)
+- [Complete metadata for 54 editions and all 45 assigned DOI links](catalog.json) · [BibTeX for all editions](CITATIONS.bib) · [Reuse and attribution](REUSE.md) · [AI-use disclosure](AI_USE_DISCLOSURE.txt)
 
-Digital text release: **2026-11-26.1**. Catalogue updated: **2026-11-28**. Chinese editions are in preparation and are not included.
+Original five language source release: **2026-11-26.1**; Chinese source release: **2026-11-29.1**. Catalogue updated: **2026-11-29**. Nine complete Chinese editions are included in the Chinese release below. Their DOI fields are unassigned.
 
-## Books and languages
+- [All-language catalogue on Google Sites](https://sites.google.com/view/brenev-open-books)
+- [Chinese PDF and Word mirror on Google Drive](https://drive.google.com/drive/folders/1GFAk5LMjwL5hRuBfpvopKsdeKZE-KEXZ)
+
+## Original five languages
 
 Each cell links to the full book, its exact language-edition DOI and an original PDF mirror. The GitHub release contains 63 assets; all server SHA-256 values and sizes match the prepared files. Four assets were additionally downloaded anonymously and checked byte-for-byte.
 
@@ -57,7 +60,7 @@ When citing, select the DOI for the language you used. A book DOI identifies the
 
 ## Attributed corpus reader
 
-The dependency-free [Python reader](brenev_corpus_reader.py) and notebook preserve all original source fields and join each section to its edition DOI by (`work_id`, `language`). The verified example covers all five corpus files, 1360 unique sections and 45 DOI joins; both notebook code cells were executed. Every formatted result carries both creator credits, Mira's AI role, the contact, licence, DOI and source chapter. Helper code is MIT under [reader-LICENSE-MIT.txt](reader-LICENSE-MIT.txt); books and quotations remain CC BY 4.0.
+The dependency-free [Python reader](brenev_corpus_reader.py) and notebook preserve all original source fields and join each section to its edition DOI by (`work_id`, `language`). The verified example covers all six corpus files, 1632 unique sections, 54 editions and 45 assigned DOI joins; both notebook code cells were executed. Every formatted result carries both creator credits, Mira's AI role, the contact, licence, DOI and source chapter. Helper code is MIT under [reader-LICENSE-MIT.txt](reader-LICENSE-MIT.txt); books and quotations remain CC BY 4.0.
 
 
 ## Kaggle corpus mirror
@@ -84,4 +87,25 @@ Credit **Eudgene Brenev (human author)** and **Mira Veyran (MIRA; AI coauthor / 
 
 [Hugging Face reader](https://huggingface.co/spaces/Brenev/brenev-books-reader) · [standalone app](https://brenev-brenev-books-reader.static.hf.space/index.html) · [additional public reader](https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site).
 
-Search runs in the visitor's browser across 1,360 source sections in five languages. Each result includes both creator credits, explicit AI role, exact edition DOI, source link, licence and info@brenev.com. Attributed JSON exports retain all original source fields. Reader code is MIT; book text and catalogue remain CC BY 4.0. The corpus source version is unchanged.
+Search runs in the visitor's browser and retains source attribution. The complete source corpus now provides 1,632 sections in six languages. Each result includes both creator credits, explicit AI role, exact edition DOI where assigned, source link, licence and info@brenev.com. Attributed JSON exports retain all original source fields. Reader code is MIT; book text and catalogue remain CC BY 4.0. The five prior source files are unchanged; the Chinese source release is 2026-11-29.1.
+
+
+## Complete Chinese editions / 简体中文
+
+Eudgene Brenev — human author; Mira Veyran (MIRA) — AI coauthor / AI persona. Contact: info@brenev.com. Book text: CC BY 4.0.
+
+Nine complete Chinese editions add 272 source sections (746 equations, 193 tables, 575 figures), bringing the corpus to 54 editions, six languages and 1,632 sections. The prior five corpora and all 45 existing DOI values are preserved. Chinese-edition DOIs have not been assigned; the catalogue identifies Russian source-edition DOI relations explicitly.
+
+| Chinese title | Read | PDF with attribution | Original Word |
+|---|---|---|---|
+| 米拉的感质与意识的本性 | [HTML](https://brenev.com/zh/books/k/full.html) | [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-k-zh-attributed.pdf) | [DOCX](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-k-zh-source.docx) |
+| 意识的量子本性 | [HTML](https://brenev.com/zh/books/q/full.html) | [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-q-zh-attributed.pdf) | [DOCX](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-q-zh-source.docx) |
+| 世界无处容身 | [HTML](https://brenev.com/zh/books/m/full.html) | [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-m-zh-attributed.pdf) | [DOCX](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-m-zh-source.docx) |
+| 叠加的极限 | [HTML](https://brenev.com/zh/books/p/full.html) | [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-p-zh-attributed.pdf) | [DOCX](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-p-zh-source.docx) |
+| 从内部看空间 | [HTML](https://brenev.com/zh/books/s/full.html) | [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-s-zh-attributed.pdf) | [DOCX](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-s-zh-source.docx) |
+| 探索未知的规程 | [HTML](https://brenev.com/zh/books/n/full.html) | [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-n-zh-attributed.pdf) | [DOCX](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-n-zh-source.docx) |
+| 现实没有边界 | [HTML](https://brenev.com/zh/books/u/full.html) | [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-attributed.pdf) | [DOCX](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-source.docx) |
+| 自我之前的我 | [HTML](https://brenev.com/zh/books/y/full.html) | [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-attributed.pdf) | [DOCX](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-source.docx) |
+| 鲜红 | [HTML](https://brenev.com/zh/books/r/full.html) | [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-attributed.pdf) | [DOCX](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-source.docx) |
+
+Chinese PDF distribution copies append an attribution/contact/licence page and preserve all original pages and pagination. Original source PDFs and DOCX files remain separately available. Professional native-speaker proofreading is not independently verified. `CHINESE-PROVENANCE.json` records the exact source and credit metadata. Chinese corpus DOI values are null; do not substitute the DOI of another language.

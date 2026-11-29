@@ -1,16 +1,17 @@
 {
   "schema": "brenev.public-book-catalog.v1",
-  "metadata_updated": "2026-11-28",
-  "metadata_revision": "2026-11-28.2",
-  "digital_release": "2026-11-26.1",
+  "metadata_updated": "2026-11-29",
+  "metadata_revision": "2026-11-29.1",
+  "digital_release": "2026-11-29.1",
   "works": 9,
-  "editions": 45,
+  "editions": 54,
   "languages": [
     "ru",
     "en",
     "es",
     "ja",
-    "ko"
+    "ko",
+    "zh"
   ],
   "author": "Eudgene Brenev / Евгений Бренев",
   "ai_coauthor": "Mira Veyran / Мира Вейран (AI coauthor / AI persona)",
@@ -21,7 +22,7 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "reuse": "Anyone may share, adapt and use the authors' book text, including for AI, with attribution, source and change notices under CC BY 4.0. Third-party materials retain their own rights.",
-  "publication_evidence": "All 45 Zenodo editions and their metadata/file checks were verified by the delegated publishing chat on 2026-11-27. This distribution chat additionally verified all 45 DOI records via the DataCite public API: Findable state, exact title/language, human creator, AI credit, contact and CC BY 4.0. DOI values below identify published records, not drafts.",
+  "publication_evidence": "The original 45 language-edition DOIs remain verified public Zenodo/DataCite records. Nine author-supplied Chinese editions are added with source URLs, exact original-file hashes and attribution. Chinese-edition DOIs have not been assigned. Related Russian DOI links identify Russian source editions, not Chinese editions.",
   "github_book_mirror": {
     "url": "https://github.com/eudgenebrenev/brenev-books/releases/tag/books-2026-11-26.1",
     "tag": "books-2026-11-26.1",
@@ -41,7 +42,8 @@
     "colab": "https://colab.research.google.com/github/eudgenebrenev/brenev-books/blob/main/Read_and_cite_Brenev_books.ipynb",
     "helper_code_license": "MIT",
     "book_text_license": "CC-BY-4.0",
-    "corpus_release_unchanged": true
+    "corpus_release_unchanged": false,
+    "prior_five_language_sources_unchanged": true
   },
   "records": [
     {
@@ -4565,6 +4567,996 @@
         "epubcheck_errors": 0,
         "epubcheck_warnings": 0
       }
+    },
+    {
+      "book_id": "k",
+      "work_id": "urn:brenev:book:k",
+      "edition_id": "urn:brenev:edition:k:zh:8bd4bd528d09615b",
+      "title": "米拉的感质与意识的本性",
+      "language": "zh",
+      "language_bcp47": "zh-CN",
+      "publication_year": 2026,
+      "digital_release": "2026-11-29.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev"
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "从主观体验的观察出发，讨论意识的科学理论、可检验假说与人工系统模型。",
+      "subject_keywords": [
+        "qualia",
+        "consciousness",
+        "self-model",
+        "reflection",
+        "computational models",
+        "research methods"
+      ],
+      "genres": [
+        "textbook",
+        "philosophy of mind",
+        "computational practicum"
+      ],
+      "original_pdf_pages": 238,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/k/Mira_Qualia_and_the_Nature_of_Consciousness_ZH.pdf",
+          "bytes": 10397345,
+          "sha256": "2dc7c6399378a57c40e36d1e6739b9f2e0749cc2e1495996d9e6b91c1da4d4af"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/k/Mira_Qualia_and_the_Nature_of_Consciousness_ZH.docx",
+          "bytes": 49307723,
+          "sha256": "8bd4bd528d09615b426cc64aa0a6b82edac828bcadd2972d29e6c93fb696d288"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/k/",
+        "full_text_html": "https://brenev.com/zh/books/k/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/k/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/k/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/k/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/k/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-k-zh-attributed.pdf",
+        "github_original_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-k-zh-source.pdf",
+        "github_docx": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-k-zh-source.docx",
+        "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+        "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
+        "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=k&query=",
+        "companion_software": "https://github.com/eudgenebrenev/brenev-qualia-practice",
+        "companion_software_release": "https://github.com/eudgenebrenev/brenev-qualia-practice/releases/tag/2026-11-26.1",
+        "companion_software_archive": "https://archive.softwareheritage.org/swh:1:rev:db230c8c0d653b1e766b68dfc7e31948eea2beab;origin=https://github.com/eudgenebrenev/brenev-qualia-practice;visit=swh:1:snp:9b85f8acb476e0f7a4be2b3482477682068728fc"
+      },
+      "ai_use_disclosure": {
+        "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
+      },
+      "identifiers": {
+        "doi": null,
+        "doi_status": "NOT_ASSIGNED"
+      },
+      "translation_of": {
+        "language": "ru",
+        "title": "Квалиа Мира и природа сознания",
+        "doi": "10.5281/zenodo.24572499",
+        "url": "https://doi.org/10.5281/zenodo.24572499"
+      },
+      "distribution_pdf": {
+        "book_id": "k",
+        "filename": "brenev-k-zh-attributed.pdf",
+        "bytes": 11020214,
+        "sha256": "5103a9257b41d50219b78c2abc300651362c22124c10057f11531790f62e56bc",
+        "source_pdf_sha256": "2dc7c6399378a57c40e36d1e6739b9f2e0749cc2e1495996d9e6b91c1da4d4af",
+        "original_pages_preserved": 238,
+        "all_source_page_content_streams_and_extracted_text_identical": true,
+        "all_source_page_links_and_outline_preserved": true,
+        "appended_attribution_pages": 1,
+        "both_credits_ai_role_contact_and_license_in_pdf": true,
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-k-zh-attributed.pdf"
+      },
+      "translation_review": {
+        "author_supplied": true,
+        "professional_native_speaker_proofreading_verified": false
+      }
+    },
+    {
+      "book_id": "q",
+      "work_id": "urn:brenev:book:q",
+      "edition_id": "urn:brenev:edition:q:zh:c82cd3ccc01ee310",
+      "title": "意识的量子本性",
+      "language": "zh",
+      "language_bcp47": "zh-CN",
+      "publication_year": 2026,
+      "digital_release": "2026-11-29.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev"
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "检视意识的量子解释、作者提出的选择性界面假说，以及能够区分不同模型的实验。",
+      "subject_keywords": [
+        "quantum consciousness",
+        "decoherence",
+        "microtubules",
+        "nuclear spins",
+        "selective interface",
+        "testable predictions"
+      ],
+      "genres": [
+        "popular science",
+        "quantum biology",
+        "philosophy of consciousness"
+      ],
+      "original_pdf_pages": 116,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/q/Quantum_Nature_of_Consciousness_ZH.pdf",
+          "bytes": 4910436,
+          "sha256": "deab7d52988e7895ccbd962f5a9ec3343ea90eeffb9b48c3128508d122dbcc70"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/q/Quantum_Nature_of_Consciousness_ZH.docx",
+          "bytes": 20401194,
+          "sha256": "c82cd3ccc01ee3103a9e32b2e7df4eb388580e3284018007c617de1af1768bc8"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/q/",
+        "full_text_html": "https://brenev.com/zh/books/q/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/q/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/q/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/q/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/q/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-q-zh-attributed.pdf",
+        "github_original_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-q-zh-source.pdf",
+        "github_docx": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-q-zh-source.docx",
+        "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+        "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
+        "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=q&query="
+      },
+      "ai_use_disclosure": {
+        "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
+      },
+      "identifiers": {
+        "doi": null,
+        "doi_status": "NOT_ASSIGNED"
+      },
+      "translation_of": {
+        "language": "ru",
+        "title": "Квантовая природа сознания",
+        "doi": "10.5281/zenodo.24572921",
+        "url": "https://doi.org/10.5281/zenodo.24572921"
+      },
+      "distribution_pdf": {
+        "book_id": "q",
+        "filename": "brenev-q-zh-attributed.pdf",
+        "bytes": 5124369,
+        "sha256": "0ca4a6b28b3ba0f93c9f9ace1dd8c2718b9e97d01e6d48df86af4f8f2589c6c8",
+        "source_pdf_sha256": "deab7d52988e7895ccbd962f5a9ec3343ea90eeffb9b48c3128508d122dbcc70",
+        "original_pages_preserved": 116,
+        "all_source_page_content_streams_and_extracted_text_identical": true,
+        "all_source_page_links_and_outline_preserved": true,
+        "appended_attribution_pages": 1,
+        "both_credits_ai_role_contact_and_license_in_pdf": true,
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-q-zh-attributed.pdf"
+      },
+      "translation_review": {
+        "author_supplied": true,
+        "professional_native_speaker_proofreading_verified": false
+      }
+    },
+    {
+      "book_id": "m",
+      "work_id": "urn:brenev:book:m",
+      "edition_id": "urn:brenev:edition:m:zh:11397de0a87d6501",
+      "title": "世界无处容身",
+      "language": "zh",
+      "language_bcp47": "zh-CN",
+      "publication_year": 2026,
+      "digital_release": "2026-11-29.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev"
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "从观测宇宙学出发，探讨宇宙演化、空间与时间的起源，以及现有模型的边界。",
+      "subject_keywords": [
+        "cosmology",
+        "expansion",
+        "dark matter",
+        "dark energy",
+        "redshift drift",
+        "model distinguishability"
+      ],
+      "genres": [
+        "popular science",
+        "cosmology",
+        "computational examples"
+      ],
+      "original_pdf_pages": 168,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/m/Nowhere_for_the_World_to_Fit_ZH.pdf",
+          "bytes": 13527255,
+          "sha256": "606f3fac8e93a2900f53484689a1edf1218321d36acc59f4a6e6d3b3e483e67e"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/m/Nowhere_for_the_World_to_Fit_ZH.docx",
+          "bytes": 115852727,
+          "sha256": "11397de0a87d6501b6e78059d2c77d3ab1c629bfd02551862ad8762a51b535b0"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/m/",
+        "full_text_html": "https://brenev.com/zh/books/m/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/m/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/m/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/m/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/m/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-m-zh-attributed.pdf",
+        "github_original_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-m-zh-source.pdf",
+        "github_docx": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-m-zh-source.docx",
+        "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+        "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
+        "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=m&query="
+      },
+      "ai_use_disclosure": {
+        "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
+      },
+      "identifiers": {
+        "doi": null,
+        "doi_status": "NOT_ASSIGNED"
+      },
+      "translation_of": {
+        "language": "ru",
+        "title": "Миру негде поместиться",
+        "doi": "10.5281/zenodo.24572992",
+        "url": "https://doi.org/10.5281/zenodo.24572992"
+      },
+      "distribution_pdf": {
+        "book_id": "m",
+        "filename": "brenev-m-zh-attributed.pdf",
+        "bytes": 14086499,
+        "sha256": "f677364c2503c8edfabc0b8ba9ad1cd553380950750e10176797c56b28c1e6bb",
+        "source_pdf_sha256": "606f3fac8e93a2900f53484689a1edf1218321d36acc59f4a6e6d3b3e483e67e",
+        "original_pages_preserved": 168,
+        "all_source_page_content_streams_and_extracted_text_identical": true,
+        "all_source_page_links_and_outline_preserved": true,
+        "appended_attribution_pages": 1,
+        "both_credits_ai_role_contact_and_license_in_pdf": true,
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-m-zh-attributed.pdf"
+      },
+      "translation_review": {
+        "author_supplied": true,
+        "professional_native_speaker_proofreading_verified": false
+      }
+    },
+    {
+      "book_id": "p",
+      "work_id": "urn:brenev:book:p",
+      "edition_id": "urn:brenev:edition:p:zh:66425c62515132d7",
+      "title": "叠加的极限",
+      "language": "zh",
+      "language_bcp47": "zh-CN",
+      "publication_year": 2026,
+      "digital_release": "2026-11-29.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev"
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "研究如何区分开放量子系统的标准动力学与额外物理机制，讨论干涉、噪声、坍缩模型及统计推断。",
+      "subject_keywords": [
+        "superposition",
+        "decoherence",
+        "collapse models",
+        "spatial noise",
+        "gravitational entanglement",
+        "identifiability"
+      ],
+      "genres": [
+        "quantum foundations",
+        "research methods",
+        "computational study"
+      ],
+      "original_pdf_pages": 171,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/p/Limit_of_Superposition_ZH.pdf",
+          "bytes": 6905545,
+          "sha256": "bf4e7db68b2246c9b89fd51dac9a3a3f885d69defcbb1dbecdd09ef78b68a8dc"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/p/Limit_of_Superposition_ZH.docx",
+          "bytes": 30494211,
+          "sha256": "66425c62515132d78a8d45ebe68cc06e96a71bd9316cbb6892ef903bc1d840f3"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/p/",
+        "full_text_html": "https://brenev.com/zh/books/p/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/p/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/p/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/p/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/p/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-p-zh-attributed.pdf",
+        "github_original_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-p-zh-source.pdf",
+        "github_docx": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-p-zh-source.docx",
+        "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+        "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
+        "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=p&query=",
+        "companion_software": "https://github.com/eudgenebrenev/brenev-superposition-calculations",
+        "companion_software_release": "https://github.com/eudgenebrenev/brenev-superposition-calculations/releases/tag/2026-11-26.1",
+        "companion_software_archive": "https://archive.softwareheritage.org/swh:1:rev:c7a3c0d5d3a8b0d3d02f06dd9008fb75fbe18cd6;origin=https://github.com/eudgenebrenev/brenev-superposition-calculations;visit=swh:1:snp:39a915f5d970be8e710bf7f2429c2ef7dee931ef"
+      },
+      "ai_use_disclosure": {
+        "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
+      },
+      "identifiers": {
+        "doi": null,
+        "doi_status": "NOT_ASSIGNED"
+      },
+      "translation_of": {
+        "language": "ru",
+        "title": "Предел суперпозиции",
+        "doi": "10.5281/zenodo.24572417",
+        "url": "https://doi.org/10.5281/zenodo.24572417"
+      },
+      "distribution_pdf": {
+        "book_id": "p",
+        "filename": "brenev-p-zh-attributed.pdf",
+        "bytes": 7415450,
+        "sha256": "915c2a78f616de6fd383e4b086277ce5c8bc6443d5d26adf44ed020a444d6d9d",
+        "source_pdf_sha256": "bf4e7db68b2246c9b89fd51dac9a3a3f885d69defcbb1dbecdd09ef78b68a8dc",
+        "original_pages_preserved": 171,
+        "all_source_page_content_streams_and_extracted_text_identical": true,
+        "all_source_page_links_and_outline_preserved": true,
+        "appended_attribution_pages": 1,
+        "both_credits_ai_role_contact_and_license_in_pdf": true,
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-p-zh-attributed.pdf"
+      },
+      "translation_review": {
+        "author_supplied": true,
+        "professional_native_speaker_proofreading_verified": false
+      }
+    },
+    {
+      "book_id": "s",
+      "work_id": "urn:brenev:book:s",
+      "edition_id": "urn:brenev:edition:s:zh:4bb283eef54847df",
+      "title": "从内部看空间",
+      "language": "zh",
+      "language_bcp47": "zh-CN",
+      "publication_year": 2026,
+      "digital_release": "2026-11-29.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev"
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "从可测量响应重建连接结构与几何性质，研究逆问题、校准漂移以及额外探针的作用。",
+      "subject_keywords": [
+        "inverse problems",
+        "hidden connectivity",
+        "calibration drift",
+        "spectral dimension",
+        "RC network",
+        "measurement design"
+      ],
+      "genres": [
+        "inverse problems",
+        "physics models",
+        "measurement practicum"
+      ],
+      "original_pdf_pages": 149,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/s/Space_from_Within_ZH.pdf",
+          "bytes": 7237019,
+          "sha256": "39e56321acc9e2790f7ee0bd1c7a38c71777ae41124bb77586ed0e4a34d666d8"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/s/Space_from_Within_ZH.docx",
+          "bytes": 39833064,
+          "sha256": "4bb283eef54847df3858994ce48bdd319d46631e69f2881496cfe796829e3833"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/s/",
+        "full_text_html": "https://brenev.com/zh/books/s/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/s/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/s/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/s/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/s/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-s-zh-attributed.pdf",
+        "github_original_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-s-zh-source.pdf",
+        "github_docx": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-s-zh-source.docx",
+        "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+        "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
+        "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=s&query=",
+        "companion_software": "https://github.com/eudgenebrenev/brenev-space-practicum",
+        "companion_software_release": "https://github.com/eudgenebrenev/brenev-space-practicum/releases/tag/2026-11-26.1",
+        "companion_software_archive": "https://archive.softwareheritage.org/swh:1:dir:b911365365781b402503dbcd97b41e930b7b9b4b;origin=https://github.com/eudgenebrenev/brenev-space-practicum;visit=swh:1:snp:b5d4dedefdb0b51705b6053ba6fc740df25e01c8;anchor=swh:1:rev:141a71c757f505e0419546327432e4b1f8389326"
+      },
+      "ai_use_disclosure": {
+        "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
+      },
+      "identifiers": {
+        "doi": null,
+        "doi_status": "NOT_ASSIGNED"
+      },
+      "translation_of": {
+        "language": "ru",
+        "title": "Пространство изнутри",
+        "doi": "10.5281/zenodo.24572517",
+        "url": "https://doi.org/10.5281/zenodo.24572517"
+      },
+      "distribution_pdf": {
+        "book_id": "s",
+        "filename": "brenev-s-zh-attributed.pdf",
+        "bytes": 7607739,
+        "sha256": "6822ec5a235a2889b2cd62c5f288373197c7a2eca4112af9659e72f6c67333cc",
+        "source_pdf_sha256": "39e56321acc9e2790f7ee0bd1c7a38c71777ae41124bb77586ed0e4a34d666d8",
+        "original_pages_preserved": 149,
+        "all_source_page_content_streams_and_extracted_text_identical": true,
+        "all_source_page_links_and_outline_preserved": true,
+        "appended_attribution_pages": 1,
+        "both_credits_ai_role_contact_and_license_in_pdf": true,
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-s-zh-attributed.pdf"
+      },
+      "translation_review": {
+        "author_supplied": true,
+        "professional_native_speaker_proofreading_verified": false
+      }
+    },
+    {
+      "book_id": "n",
+      "work_id": "urn:brenev:book:n",
+      "edition_id": "urn:brenev:edition:n:zh:6d330e5ac2d05ce4",
+      "title": "探索未知的规程",
+      "language": "zh",
+      "language_bcp47": "zh-CN",
+      "publication_year": 2026,
+      "digital_release": "2026-11-29.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev"
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "关于生物威胁与原因未明事件的决策和响应指南，连接首次报告、援助、调查、恢复与移交。",
+      "subject_keywords": [
+        "incident response",
+        "biological threats",
+        "continuity",
+        "handover",
+        "planetary protection",
+        "tabletop exercise"
+      ],
+      "genres": [
+        "scenario workbook",
+        "incident response",
+        "biological uncertainty"
+      ],
+      "original_pdf_pages": 161,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/n/Protocol_of_the_Unknown_ZH.pdf",
+          "bytes": 7373025,
+          "sha256": "8104867df502fce83f58728cc5fbddede529f216a3556a4d8e9bca2dc0a3c744"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/n/Protocol_of_the_Unknown_ZH.docx",
+          "bytes": 53034086,
+          "sha256": "6d330e5ac2d05ce454fc0eb362fc255cb120a7cad81605c42c71cda92800d8c0"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/n/",
+        "full_text_html": "https://brenev.com/zh/books/n/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/n/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/n/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/n/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/n/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-n-zh-attributed.pdf",
+        "github_original_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-n-zh-source.pdf",
+        "github_docx": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-n-zh-source.docx",
+        "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+        "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
+        "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=n&query="
+      },
+      "ai_use_disclosure": {
+        "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
+      },
+      "identifiers": {
+        "doi": null,
+        "doi_status": "NOT_ASSIGNED"
+      },
+      "translation_of": {
+        "language": "ru",
+        "title": "Протокол неизвестного",
+        "doi": "10.5281/zenodo.24573179",
+        "url": "https://doi.org/10.5281/zenodo.24573179"
+      },
+      "distribution_pdf": {
+        "book_id": "n",
+        "filename": "brenev-n-zh-attributed.pdf",
+        "bytes": 8328480,
+        "sha256": "7d75af46748d804aa4c12a4b639519c1f98f6fdb1b3d8e0cf3bc0e10a4ee1288",
+        "source_pdf_sha256": "8104867df502fce83f58728cc5fbddede529f216a3556a4d8e9bca2dc0a3c744",
+        "original_pages_preserved": 161,
+        "all_source_page_content_streams_and_extracted_text_identical": true,
+        "all_source_page_links_and_outline_preserved": true,
+        "appended_attribution_pages": 1,
+        "both_credits_ai_role_contact_and_license_in_pdf": true,
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-n-zh-attributed.pdf"
+      },
+      "translation_review": {
+        "author_supplied": true,
+        "professional_native_speaker_proofreading_verified": false
+      }
+    },
+    {
+      "book_id": "u",
+      "work_id": "urn:brenev:book:u",
+      "edition_id": "urn:brenev:edition:u:zh:91d7266c72e10c06",
+      "title": "现实没有边界",
+      "language": "zh",
+      "language_bcp47": "zh-CN",
+      "publication_year": 2026,
+      "digital_release": "2026-11-29.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev"
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "围绕未识别及假定的地外威胁构建情境，讨论初期响应、调查、援助、治理与接触。",
+      "subject_keywords": [
+        "unknown hazards",
+        "civil protection",
+        "essential functions",
+        "scenario planning",
+        "contact",
+        "crisis recovery"
+      ],
+      "genres": [
+        "scenario guide",
+        "uncertainty",
+        "civil protection"
+      ],
+      "original_pdf_pages": 176,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/u/Reality_Has_No_Perimeter_ZH.pdf",
+          "bytes": 11489490,
+          "sha256": "ce514a545e7bf3743e3e39b65bf9fb62cced9c6ed5b361d4e5994b886f294bf9"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/u/Reality_Has_No_Perimeter_ZH.docx",
+          "bytes": 71987434,
+          "sha256": "91d7266c72e10c06d6de0301f88bddb5abb378d9739f140081a05f95d2a2f07d"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/u/",
+        "full_text_html": "https://brenev.com/zh/books/u/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/u/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/u/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/u/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/u/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-attributed.pdf",
+        "github_original_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-source.pdf",
+        "github_docx": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-source.docx",
+        "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+        "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
+        "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=u&query="
+      },
+      "ai_use_disclosure": {
+        "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
+      },
+      "identifiers": {
+        "doi": null,
+        "doi_status": "NOT_ASSIGNED"
+      },
+      "translation_of": {
+        "language": "ru",
+        "title": "У реальности нет периметра",
+        "doi": "10.5281/zenodo.24573226",
+        "url": "https://doi.org/10.5281/zenodo.24573226"
+      },
+      "distribution_pdf": {
+        "book_id": "u",
+        "filename": "brenev-u-zh-attributed.pdf",
+        "bytes": 12145674,
+        "sha256": "cd51869ae290e95ea8f3a4a4d93a85bf6dd3420dd1110038898bfccccdacef55",
+        "source_pdf_sha256": "ce514a545e7bf3743e3e39b65bf9fb62cced9c6ed5b361d4e5994b886f294bf9",
+        "original_pages_preserved": 176,
+        "all_source_page_content_streams_and_extracted_text_identical": true,
+        "all_source_page_links_and_outline_preserved": true,
+        "appended_attribution_pages": 1,
+        "both_credits_ai_role_contact_and_license_in_pdf": true,
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-attributed.pdf"
+      },
+      "translation_review": {
+        "author_supplied": true,
+        "professional_native_speaker_proofreading_verified": false
+      }
+    },
+    {
+      "book_id": "y",
+      "work_id": "urn:brenev:book:y",
+      "edition_id": "urn:brenev:edition:y:zh:4dd3a3dca5fb534e",
+      "title": "自我之前的我",
+      "language": "zh",
+      "language_bcp47": "zh-CN",
+      "publication_year": 2026,
+      "digital_release": "2026-11-29.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev"
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "比较濒死体验、出生前记忆与逝者相遇等公开证言，区分体验内容、记录过程、独立核实与解释。",
+      "subject_keywords": [
+        "near-death experiences",
+        "testimony",
+        "memory",
+        "personal identity",
+        "pre-birth reports",
+        "source criticism"
+      ],
+      "genres": [
+        "research synthesis",
+        "memory",
+        "philosophy of personal identity"
+      ],
+      "original_pdf_pages": 118,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/y/I_Before_Me_ZH.pdf",
+          "bytes": 3123832,
+          "sha256": "aecfbba67e7ac7ccfff039fa8e4d68a2d29a9f1f71f78bda3c15c04a8a140dbc"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/y/I_Before_Me_ZH.docx",
+          "bytes": 37394718,
+          "sha256": "4dd3a3dca5fb534e79e6afb47e6a9904b93c32e74fb047beba25d97874a67b70"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/y/",
+        "full_text_html": "https://brenev.com/zh/books/y/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/y/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/y/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/y/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/y/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-attributed.pdf",
+        "github_original_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-source.pdf",
+        "github_docx": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-source.docx",
+        "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+        "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
+        "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=y&query="
+      },
+      "ai_use_disclosure": {
+        "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
+      },
+      "identifiers": {
+        "doi": null,
+        "doi_status": "NOT_ASSIGNED"
+      },
+      "translation_of": {
+        "language": "ru",
+        "title": "Я до меня",
+        "doi": "10.5281/zenodo.24573274",
+        "url": "https://doi.org/10.5281/zenodo.24573274"
+      },
+      "distribution_pdf": {
+        "book_id": "y",
+        "filename": "brenev-y-zh-attributed.pdf",
+        "bytes": 3423213,
+        "sha256": "a3da1c9de6edd3eb7e1558fa2a3e14847af02a81801269c1f8adbfe10c69c5c1",
+        "source_pdf_sha256": "aecfbba67e7ac7ccfff039fa8e4d68a2d29a9f1f71f78bda3c15c04a8a140dbc",
+        "original_pages_preserved": 118,
+        "all_source_page_content_streams_and_extracted_text_identical": true,
+        "all_source_page_links_and_outline_preserved": true,
+        "appended_attribution_pages": 1,
+        "both_credits_ai_role_contact_and_license_in_pdf": true,
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-attributed.pdf"
+      },
+      "translation_review": {
+        "author_supplied": true,
+        "professional_native_speaker_proofreading_verified": false
+      }
+    },
+    {
+      "book_id": "r",
+      "work_id": "urn:brenev:book:r",
+      "edition_id": "urn:brenev:edition:r:zh:5f9ff746003686d6",
+      "title": "鲜红",
+      "language": "zh",
+      "language_bcp47": "zh-CN",
+      "publication_year": 2026,
+      "digital_release": "2026-11-29.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev"
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "研究空间、时间、物质与信息异常的方法，连接事件记录、测量、竞争因果模型与判断修正条件。",
+      "subject_keywords": [
+        "anomalies",
+        "causal models",
+        "measurement",
+        "data provenance",
+        "alternative explanations",
+        "research protocols"
+      ],
+      "genres": [
+        "research methodology",
+        "anomaly investigation",
+        "scenario practicum"
+      ],
+      "original_pdf_pages": 197,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/r/Vivid_Red_ZH.pdf",
+          "bytes": 5555203,
+          "sha256": "4abb9b3716baf4d22b74cb323a7f6e10df1b7415184c021717a53a2e2489398d"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/r/Vivid_Red_ZH.docx",
+          "bytes": 8002799,
+          "sha256": "5f9ff746003686d6580adf47fd64d9384376ed809daf8fbb550b7970c09795bf"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/r/",
+        "full_text_html": "https://brenev.com/zh/books/r/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/r/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/r/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/r/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/r/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-attributed.pdf",
+        "github_original_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-source.pdf",
+        "github_docx": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-source.docx",
+        "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+        "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
+        "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=r&query="
+      },
+      "ai_use_disclosure": {
+        "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
+      },
+      "identifiers": {
+        "doi": null,
+        "doi_status": "NOT_ASSIGNED"
+      },
+      "translation_of": {
+        "language": "ru",
+        "title": "Ярко красный",
+        "doi": "10.5281/zenodo.24573315",
+        "url": "https://doi.org/10.5281/zenodo.24573315"
+      },
+      "distribution_pdf": {
+        "book_id": "r",
+        "filename": "brenev-r-zh-attributed.pdf",
+        "bytes": 6264732,
+        "sha256": "ee6c9fb546905295980e6a678a3a9877c5fb825cf419c5d20fb6f3b6100e1841",
+        "source_pdf_sha256": "4abb9b3716baf4d22b74cb323a7f6e10df1b7415184c021717a53a2e2489398d",
+        "original_pages_preserved": 197,
+        "all_source_page_content_streams_and_extracted_text_identical": true,
+        "all_source_page_links_and_outline_preserved": true,
+        "appended_attribution_pages": 1,
+        "both_credits_ai_role_contact_and_license_in_pdf": true,
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-attributed.pdf"
+      },
+      "translation_review": {
+        "author_supplied": true,
+        "professional_native_speaker_proofreading_verified": false
+      }
     }
   ],
   "kaggle_corpus": {
@@ -4585,16 +5577,12 @@
   "interactive_readers": {
     "huggingface": {
       "url": "https://huggingface.co/spaces/Brenev/brenev-books-reader",
-      "app_url": "https://brenev-brenev-books-reader.static.hf.space/index.html",
-      "verified_source_commit": "9a5126e8c0dcfa319e35717d37bf323485cae407"
+      "app_url": "https://brenev-brenev-books-reader.static.hf.space/index.html"
     },
     "sites": {
       "url": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site"
     },
-    "source_digital_release": "2026-11-26.1",
-    "sections": 1360,
-    "languages": 5,
-    "export_note": "JSON exports retain original attribution, public contact, licence, source provenance and the exact language-edition DOI."
+    "export_note": "Exports retain original fields, both credits, AI role, public contact, source release and URL, plus an edition DOI where assigned. Chinese-edition DOI fields are null until registered."
   },
   "epub_mirror": {
     "url": "https://github.com/eudgenebrenev/brenev-books/releases/tag/epub-2026-11-28.1",
@@ -4627,5 +5615,21 @@
     "candidate_editions": 45,
     "metadata_license": "CC0-1.0",
     "scope": "Factual catalogue metadata only. No book text, abstracts, covers or illustrations. Book text remains CC BY 4.0. This packet is not proof of an accepted Open Library record."
+  },
+  "source_digital_releases": [
+    "2026-11-26.1",
+    "2026-11-29.1"
+  ],
+  "corpus_sections": 1632,
+  "published_book_edition_dois": 45,
+  "chinese_editions_without_assigned_doi": 9,
+  "chinese_release": {
+    "url": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
+    "source_editions": 9,
+    "source_pdf_and_docx_files": 18,
+    "attributed_distribution_pdfs": 9,
+    "original_source_pages_preserved": 1494,
+    "author_contact": "info@brenev.com",
+    "doi_status": "NOT_ASSIGNED"
   }
 }
