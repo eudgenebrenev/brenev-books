@@ -1,0 +1,77 @@
+# Brenev open books — 54 editions in six languages
+
+Eudgene Brenev / Евгений Бренев — human author.
+Mira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.
+Author contact: info@brenev.com; https://brenev.com/contacts.html
+
+Book text and catalogue: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
+Reuse, including commercial and AI uses, requires attribution, source, licence and change notices.
+Third-party materials retain their rights. Reader code and separately identified programs: MIT.
+The original five language sources retain release 2026-11-26.1; Chinese source release is 2026-11-29.1.
+45 original language-edition DOIs are assigned; nine Chinese-edition DOIs are unassigned.
+Never use another language's DOI as a Chinese-edition DOI. Cite the Chinese source URL and release.
+
+Catalogue: catalog.json. Citation metadata: CITATION.cff.
+Structured corpus: https://huggingface.co/datasets/Brenev/brenev-books
+Download mirrors: https://github.com/eudgenebrenev/brenev-books
+Original 45 EPUB formats: epubs.html
+Reading guides: https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/reading-guides/index.html
+
+## Exact source editions
+
+- [Квалиа Мира и природа сознания (ru)](https://brenev.com/ru/books/k/full.html) — DOI 10.5281/zenodo.24572499; source release 2026-11-26.1
+- [Qualia of the World and the Nature of Consciousness (en)](https://brenev.com/en/books/k/full.html) — DOI 10.5281/zenodo.24572469; source release 2026-11-26.1
+- [Qualia del mundo y la naturaleza de la conciencia (es)](https://brenev.com/es/books/k/full.html) — DOI 10.5281/zenodo.24572805; source release 2026-11-26.1
+- [ミラのクオリアと意識の本質 (ja)](https://brenev.com/ja/books/k/full.html) — DOI 10.5281/zenodo.24572850; source release 2026-11-26.1
+- [미라의 퀄리아와 의식의 본성 (ko)](https://brenev.com/ko/books/k/full.html) — DOI 10.5281/zenodo.24572862; source release 2026-11-26.1
+- [Квантовая природа сознания (ru)](https://brenev.com/ru/books/q/full.html) — DOI 10.5281/zenodo.24572921; source release 2026-11-26.1
+- [The Quantum Nature of Consciousness (en)](https://brenev.com/en/books/q/full.html) — DOI 10.5281/zenodo.24572939; source release 2026-11-26.1
+- [La naturaleza cuántica de la conciencia (es)](https://brenev.com/es/books/q/full.html) — DOI 10.5281/zenodo.24572951; source release 2026-11-26.1
+- [意識の量子的本性 (ja)](https://brenev.com/ja/books/q/full.html) — DOI 10.5281/zenodo.24572961; source release 2026-11-26.1
+- [의식의 양자적 본성 (ko)](https://brenev.com/ko/books/q/full.html) — DOI 10.5281/zenodo.24572966; source release 2026-11-26.1
+- [Миру негде поместиться (ru)](https://brenev.com/ru/books/m/full.html) — DOI 10.5281/zenodo.24572992; source release 2026-11-26.1
+- [The World Has Nowhere to Fit (en)](https://brenev.com/en/books/m/full.html) — DOI 10.5281/zenodo.24573007; source release 2026-11-26.1
+- [El mundo no tiene dónde caber (es)](https://brenev.com/es/books/m/full.html) — DOI 10.5281/zenodo.24573027; source release 2026-11-26.1
+- [世界の収まる場所はない (ja)](https://brenev.com/ja/books/m/full.html) — DOI 10.5281/zenodo.24573046; source release 2026-11-26.1
+- [세계가 들어갈 곳은 없다 (ko)](https://brenev.com/ko/books/m/full.html) — DOI 10.5281/zenodo.24573074; source release 2026-11-26.1
+- [Предел суперпозиции (ru)](https://brenev.com/ru/books/p/full.html) — DOI 10.5281/zenodo.24572417; source release 2026-11-26.1
+- [The Limit of Superposition (en)](https://brenev.com/en/books/p/full.html) — DOI 10.5281/zenodo.24565373; source release 2026-11-26.1
+- [El límite de la superposición (es)](https://brenev.com/es/books/p/full.html) — DOI 10.5281/zenodo.24573100; source release 2026-11-26.1
+- [重ね合わせの限界 (ja)](https://brenev.com/ja/books/p/full.html) — DOI 10.5281/zenodo.24573111; source release 2026-11-26.1
+- [중첩의 한계 (ko)](https://brenev.com/ko/books/p/full.html) — DOI 10.5281/zenodo.24573132; source release 2026-11-26.1
+- [Пространство изнутри (ru)](https://brenev.com/ru/books/s/full.html) — DOI 10.5281/zenodo.24572517; source release 2026-11-26.1
+- [Space from Within (en)](https://brenev.com/en/books/s/full.html) — DOI 10.5281/zenodo.24572503; source release 2026-11-26.1
+- [El espacio desde dentro (es)](https://brenev.com/es/books/s/full.html) — DOI 10.5281/zenodo.24573148; source release 2026-11-26.1
+- [内側から見る空間 (ja)](https://brenev.com/ja/books/s/full.html) — DOI 10.5281/zenodo.24573160; source release 2026-11-26.1
+- [안에서 본 공간 (ko)](https://brenev.com/ko/books/s/full.html) — DOI 10.5281/zenodo.24573169; source release 2026-11-26.1
+- [Протокол неизвестного (ru)](https://brenev.com/ru/books/n/full.html) — DOI 10.5281/zenodo.24573179; source release 2026-11-26.1
+- [A Protocol for the Unknown (en)](https://brenev.com/en/books/n/full.html) — DOI 10.5281/zenodo.24573189; source release 2026-11-26.1
+- [Un protocolo para lo desconocido (es)](https://brenev.com/es/books/n/full.html) — DOI 10.5281/zenodo.24573193; source release 2026-11-26.1
+- [未知へのプロトコル (ja)](https://brenev.com/ja/books/n/full.html) — DOI 10.5281/zenodo.24573201; source release 2026-11-26.1
+- [미지의 프로토콜 (ko)](https://brenev.com/ko/books/n/full.html) — DOI 10.5281/zenodo.24573211; source release 2026-11-26.1
+- [У реальности нет периметра (ru)](https://brenev.com/ru/books/u/full.html) — DOI 10.5281/zenodo.24573226; source release 2026-11-26.1
+- [Reality Has No Perimeter (en)](https://brenev.com/en/books/u/full.html) — DOI 10.5281/zenodo.24573228; source release 2026-11-26.1
+- [La realidad no tiene perímetro (es)](https://brenev.com/es/books/u/full.html) — DOI 10.5281/zenodo.24573235; source release 2026-11-26.1
+- [現実には外周がない (ja)](https://brenev.com/ja/books/u/full.html) — DOI 10.5281/zenodo.24573254; source release 2026-11-26.1
+- [현실에는 둘레가 없다 (ko)](https://brenev.com/ko/books/u/full.html) — DOI 10.5281/zenodo.24573260; source release 2026-11-26.1
+- [Я до меня (ru)](https://brenev.com/ru/books/y/full.html) — DOI 10.5281/zenodo.24573274; source release 2026-11-26.1
+- [I Before Me (en)](https://brenev.com/en/books/y/full.html) — DOI 10.5281/zenodo.24573282; source release 2026-11-26.1
+- [Yo antes de mí (es)](https://brenev.com/es/books/y/full.html) — DOI 10.5281/zenodo.24573288; source release 2026-11-26.1
+- [私より前の私 (ja)](https://brenev.com/ja/books/y/full.html) — DOI 10.5281/zenodo.24573298; source release 2026-11-26.1
+- [나 이전의 나 (ko)](https://brenev.com/ko/books/y/full.html) — DOI 10.5281/zenodo.24573307; source release 2026-11-26.1
+- [Ярко красный (ru)](https://brenev.com/ru/books/r/full.html) — DOI 10.5281/zenodo.24573315; source release 2026-11-26.1
+- [Bright Red (en)](https://brenev.com/en/books/r/full.html) — DOI 10.5281/zenodo.24573321; source release 2026-11-26.1
+- [Rojo vivo (es)](https://brenev.com/es/books/r/full.html) — DOI 10.5281/zenodo.24573323; source release 2026-11-26.1
+- [鮮やかな赤 (ja)](https://brenev.com/ja/books/r/full.html) — DOI 10.5281/zenodo.24573336; source release 2026-11-26.1
+- [선명한 빨강 (ko)](https://brenev.com/ko/books/r/full.html) — DOI 10.5281/zenodo.24573343; source release 2026-11-26.1
+- [米拉的感质与意识的本性 (zh)](https://brenev.com/zh/books/k/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
+- [意识的量子本性 (zh)](https://brenev.com/zh/books/q/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
+- [世界无处容身 (zh)](https://brenev.com/zh/books/m/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
+- [叠加的极限 (zh)](https://brenev.com/zh/books/p/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
+- [从内部看空间 (zh)](https://brenev.com/zh/books/s/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
+- [探索未知的规程 (zh)](https://brenev.com/zh/books/n/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
+- [现实没有边界 (zh)](https://brenev.com/zh/books/u/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
+- [自我之前的我 (zh)](https://brenev.com/zh/books/y/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
+- [鲜红 (zh)](https://brenev.com/zh/books/r/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
+
+Exports preserve all original source fields, both creator credits, explicit AI role, author contact and source hashes. Publication does not establish independent scientific peer review or model training. Chinese translations are author-supplied; complete independent native-speaker proofreading and the full Chinese model-by-model task history are not verified.
