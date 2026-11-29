@@ -14,7 +14,7 @@ Never use another language's DOI as a Chinese-edition DOI. Cite the Chinese sour
 Catalogue: catalog.json. Citation metadata: CITATION.cff.
 Structured corpus: https://huggingface.co/datasets/Brenev/brenev-books
 Download mirrors: https://github.com/eudgenebrenev/brenev-books
-Original 45 EPUB formats: epubs.html
+All 54 EPUB formats: epubs.html; exact file sizes and SHA-256: epubs.json
 Reading guides: https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/reading-guides/index.html
 
 ## Exact source editions
@@ -75,3 +75,7 @@ Reading guides: https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.s
 - [鲜红 (zh)](https://brenev.com/zh/books/r/full.html) — Chinese-edition DOI not assigned; cite this source URL; source release 2026-11-29.1
 
 Exports preserve all original source fields, both creator credits, explicit AI role, author contact and source hashes. Publication does not establish independent scientific peer review or model training. Chinese translations are author-supplied; complete independent native-speaker proofreading and the full Chinese model-by-model task history are not verified.
+
+Chinese PDF/Word/EPUB and exact text bundle: https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1
+All-language catalogue: https://sites.google.com/view/brenev-open-books
+Additional reader: https://eudgenebrenev.github.io/brenev-books/

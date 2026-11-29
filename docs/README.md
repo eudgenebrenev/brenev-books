@@ -8,7 +8,7 @@ app_file: index.html
 pinned: false
 license: mit
 datasets: [Brenev/brenev-books]
-short_description: 54 books with credits, sources and author contact
+short_description: 54 editions with credits, sources and author contact
 ---
 
 # Brenev Books — Read, search and cite
@@ -57,3 +57,5 @@ The author reports ideas developed with MIRA and earlier illustrations/translati
 using ChatGPT Sol 6.1. The complete model-by-model task history and independent
 native-speaker proofreading of the newly supplied Chinese files are not established.
 Publication and retrieval do not establish scientific peer review or model training.
+
+Nine Chinese EPUBs and exact Chinese TXT/JSONL bundle: https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1 . Together with the 45 original EPUB formats, epubs.json and epubs.html now list 54 editions. All-language catalogue: https://sites.google.com/view/brenev-open-books . Additional reader: https://eudgenebrenev.github.io/brenev-books/ . Metadata revision: 2026-11-29.2.
