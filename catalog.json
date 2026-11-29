@@ -1,7 +1,7 @@
 {
   "schema": "brenev.public-book-catalog.v1",
   "metadata_updated": "2026-11-29",
-  "metadata_revision": "2026-11-29.1",
+  "metadata_revision": "2026-11-29.2",
   "digital_release": "2026-11-29.1",
   "works": 9,
   "editions": 54,
@@ -4647,7 +4647,9 @@
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=k&query=",
         "companion_software": "https://github.com/eudgenebrenev/brenev-qualia-practice",
         "companion_software_release": "https://github.com/eudgenebrenev/brenev-qualia-practice/releases/tag/2026-11-26.1",
-        "companion_software_archive": "https://archive.softwareheritage.org/swh:1:rev:db230c8c0d653b1e766b68dfc7e31948eea2beab;origin=https://github.com/eudgenebrenev/brenev-qualia-practice;visit=swh:1:snp:9b85f8acb476e0f7a4be2b3482477682068728fc"
+        "companion_software_archive": "https://archive.softwareheritage.org/swh:1:rev:db230c8c0d653b1e766b68dfc7e31948eea2beab;origin=https://github.com/eudgenebrenev/brenev-qualia-practice;visit=swh:1:snp:9b85f8acb476e0f7a4be2b3482477682068728fc",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-k-zh-2026-11-29-1.epub",
+        "github_epub_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1"
       },
       "ai_use_disclosure": {
         "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
@@ -4678,6 +4680,14 @@
       "translation_review": {
         "author_supplied": true,
         "professional_native_speaker_proofreading_verified": false
+      },
+      "epub_format": {
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-k-zh-2026-11-29-1.epub",
+        "bytes": 48006469,
+        "sha256": "74eccfc8432f9167e382c33d905848cca5364cb4ebd269cb5f291271fdd16c1b",
+        "conversion_release": "2026-11-29.1",
+        "source_digital_release": "2026-11-29.1",
+        "source_doi": null
       }
     },
     {
@@ -4756,7 +4766,9 @@
         "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
         "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
         "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
-        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=q&query="
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=q&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-q-zh-2026-11-29-1.epub",
+        "github_epub_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1"
       },
       "ai_use_disclosure": {
         "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
@@ -4787,6 +4799,14 @@
       "translation_review": {
         "author_supplied": true,
         "professional_native_speaker_proofreading_verified": false
+      },
+      "epub_format": {
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-q-zh-2026-11-29-1.epub",
+        "bytes": 22967775,
+        "sha256": "7b501aaaa57b08548081f555d15ccd1b191af12ee68ea83d4c6bd74985be8afd",
+        "conversion_release": "2026-11-29.1",
+        "source_digital_release": "2026-11-29.1",
+        "source_doi": null
       }
     },
     {
@@ -4865,7 +4885,9 @@
         "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
         "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
         "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
-        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=m&query="
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=m&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-m-zh-2026-11-29-1.epub",
+        "github_epub_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1"
       },
       "ai_use_disclosure": {
         "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
@@ -4896,6 +4918,14 @@
       "translation_review": {
         "author_supplied": true,
         "professional_native_speaker_proofreading_verified": false
+      },
+      "epub_format": {
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-m-zh-2026-11-29-1.epub",
+        "bytes": 102108282,
+        "sha256": "a7ecefd0734b45d3d4ef9b952a7448c408d2172454a4749b572b4f8b471b8ae7",
+        "conversion_release": "2026-11-29.1",
+        "source_digital_release": "2026-11-29.1",
+        "source_doi": null
       }
     },
     {
@@ -4977,7 +5007,9 @@
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=p&query=",
         "companion_software": "https://github.com/eudgenebrenev/brenev-superposition-calculations",
         "companion_software_release": "https://github.com/eudgenebrenev/brenev-superposition-calculations/releases/tag/2026-11-26.1",
-        "companion_software_archive": "https://archive.softwareheritage.org/swh:1:rev:c7a3c0d5d3a8b0d3d02f06dd9008fb75fbe18cd6;origin=https://github.com/eudgenebrenev/brenev-superposition-calculations;visit=swh:1:snp:39a915f5d970be8e710bf7f2429c2ef7dee931ef"
+        "companion_software_archive": "https://archive.softwareheritage.org/swh:1:rev:c7a3c0d5d3a8b0d3d02f06dd9008fb75fbe18cd6;origin=https://github.com/eudgenebrenev/brenev-superposition-calculations;visit=swh:1:snp:39a915f5d970be8e710bf7f2429c2ef7dee931ef",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-p-zh-2026-11-29-1.epub",
+        "github_epub_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1"
       },
       "ai_use_disclosure": {
         "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
@@ -5008,6 +5040,14 @@
       "translation_review": {
         "author_supplied": true,
         "professional_native_speaker_proofreading_verified": false
+      },
+      "epub_format": {
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-p-zh-2026-11-29-1.epub",
+        "bytes": 29766841,
+        "sha256": "efef6354f4c84df9175cdf27a33d5966034527a28e08de50a888709a4139b89b",
+        "conversion_release": "2026-11-29.1",
+        "source_digital_release": "2026-11-29.1",
+        "source_doi": null
       }
     },
     {
@@ -5089,7 +5129,9 @@
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=s&query=",
         "companion_software": "https://github.com/eudgenebrenev/brenev-space-practicum",
         "companion_software_release": "https://github.com/eudgenebrenev/brenev-space-practicum/releases/tag/2026-11-26.1",
-        "companion_software_archive": "https://archive.softwareheritage.org/swh:1:dir:b911365365781b402503dbcd97b41e930b7b9b4b;origin=https://github.com/eudgenebrenev/brenev-space-practicum;visit=swh:1:snp:b5d4dedefdb0b51705b6053ba6fc740df25e01c8;anchor=swh:1:rev:141a71c757f505e0419546327432e4b1f8389326"
+        "companion_software_archive": "https://archive.softwareheritage.org/swh:1:dir:b911365365781b402503dbcd97b41e930b7b9b4b;origin=https://github.com/eudgenebrenev/brenev-space-practicum;visit=swh:1:snp:b5d4dedefdb0b51705b6053ba6fc740df25e01c8;anchor=swh:1:rev:141a71c757f505e0419546327432e4b1f8389326",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-s-zh-2026-11-29-1.epub",
+        "github_epub_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1"
       },
       "ai_use_disclosure": {
         "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
@@ -5120,6 +5162,14 @@
       "translation_review": {
         "author_supplied": true,
         "professional_native_speaker_proofreading_verified": false
+      },
+      "epub_format": {
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-s-zh-2026-11-29-1.epub",
+        "bytes": 44331946,
+        "sha256": "21285908a2e812502848c5f6a2e5449f87f59f38203ab684f30dba6763de65d5",
+        "conversion_release": "2026-11-29.1",
+        "source_digital_release": "2026-11-29.1",
+        "source_doi": null
       }
     },
     {
@@ -5198,7 +5248,9 @@
         "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
         "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
         "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
-        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=n&query="
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=n&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-n-zh-2026-11-29-1.epub",
+        "github_epub_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1"
       },
       "ai_use_disclosure": {
         "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
@@ -5229,6 +5281,14 @@
       "translation_review": {
         "author_supplied": true,
         "professional_native_speaker_proofreading_verified": false
+      },
+      "epub_format": {
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-n-zh-2026-11-29-1.epub",
+        "bytes": 36903320,
+        "sha256": "6a2d78ef7da8104b448f1889daf93aa39a9d9a64bf0b763f6463a658eb621e37",
+        "conversion_release": "2026-11-29.1",
+        "source_digital_release": "2026-11-29.1",
+        "source_doi": null
       }
     },
     {
@@ -5307,7 +5367,9 @@
         "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
         "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
         "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
-        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=u&query="
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=u&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-2026-11-29-1.epub",
+        "github_epub_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1"
       },
       "ai_use_disclosure": {
         "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
@@ -5338,6 +5400,14 @@
       "translation_review": {
         "author_supplied": true,
         "professional_native_speaker_proofreading_verified": false
+      },
+      "epub_format": {
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-2026-11-29-1.epub",
+        "bytes": 56806350,
+        "sha256": "a66d458bb90831320503185463fe5fc3adf4f2bcb1c3799c24fb42e264121494",
+        "conversion_release": "2026-11-29.1",
+        "source_digital_release": "2026-11-29.1",
+        "source_doi": null
       }
     },
     {
@@ -5416,7 +5486,9 @@
         "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
         "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
         "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
-        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=y&query="
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=y&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-2026-11-29-1.epub",
+        "github_epub_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1"
       },
       "ai_use_disclosure": {
         "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
@@ -5447,6 +5519,14 @@
       "translation_review": {
         "author_supplied": true,
         "professional_native_speaker_proofreading_verified": false
+      },
+      "epub_format": {
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-2026-11-29-1.epub",
+        "bytes": 27767450,
+        "sha256": "9f09051fa36c927708429ddcbacd25d2758cdc92c18cc95e00a05601baf20f85",
+        "conversion_release": "2026-11-29.1",
+        "source_digital_release": "2026-11-29.1",
+        "source_doi": null
       }
     },
     {
@@ -5525,7 +5605,9 @@
         "github_book_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
         "machine_readable_corpus": "https://huggingface.co/datasets/Brenev/brenev-books",
         "kaggle_corpus": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
-        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=r&query="
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=r&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-2026-11-29-1.epub",
+        "github_epub_release": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1"
       },
       "ai_use_disclosure": {
         "en": "Chinese edition provenance and AI-use disclosure\n\nEudgene Brenev / Евгений Бренев — human author.\nMira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.\nContact: info@brenev.com | https://brenev.com/contacts.html\n\nThe human author supplied these nine complete Simplified Chinese translations\nand explicitly authorized their public distribution. The source DOCX and PDF\nfiles are preserved byte-for-byte. The source preparation manifest reports\ntechnical and visual checks, but professional native-speaker proofreading is\nnot independently verified by this distribution step.\n\nThe author's earlier provenance statement identifies Eudgene Brenev and MIRA\nas developers of the ideas, and ChatGPT Sol 6.1 as used for illustrations and\ntranslations. A complete model-by-model task history for these newly supplied\nChinese files has not been independently established. Distribution preparation\nuses Codex; this does not imply independent scientific review.\n\nBook text: CC BY 4.0. Preserve both credits, identify the AI role, cite the source\nand indicate changes. Commercial and AI uses are permitted with attribution.\nThird-party materials retain their respective rights.\n"
@@ -5556,23 +5638,32 @@
       "translation_review": {
         "author_supplied": true,
         "professional_native_speaker_proofreading_verified": false
+      },
+      "epub_format": {
+        "url": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-2026-11-29-1.epub",
+        "bytes": 14801581,
+        "sha256": "b2f5cb76f75cb1a9bb02bbca63429db3f26f4a60aeef030ffa0fbb2b67283884",
+        "conversion_release": "2026-11-29.1",
+        "source_digital_release": "2026-11-29.1",
+        "source_doi": null
       }
     }
   ],
   "kaggle_corpus": {
     "url": "https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages",
-    "version": 2,
+    "version": 3,
     "works": 9,
-    "editions": 45,
-    "sections": 1360,
+    "editions": 54,
+    "sections": 1632,
     "license": "CC-BY-4.0",
     "public_contact": "info@brenev.com",
     "credits": [
       "Eudgene Brenev (human author)",
       "Mira Veyran (AI coauthor / AI persona)"
     ],
-    "scope": "One shared corpus dataset covering all 45 editions; not 45 separate book pages.",
-    "verification": "All 15 version-2 files were downloaded without sign-in and matched their prepared bytes on 2026-11-27."
+    "scope": "One shared corpus covering all 54 editions in six languages; not 54 separate book pages.",
+    "verification": "All 18 version-3 files were downloaded anonymously and matched their prepared bytes on 2026-11-29.",
+    "languages": 6
   },
   "interactive_readers": {
     "huggingface": {
@@ -5582,7 +5673,13 @@
     "sites": {
       "url": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site"
     },
-    "export_note": "Exports retain original fields, both credits, AI role, public contact, source release and URL, plus an edition DOI where assigned. Chinese-edition DOI fields are null until registered."
+    "export_note": "Exports retain original fields, both credits, AI role, public contact, source release and URL, plus an edition DOI where assigned. Chinese-edition DOI fields are null until registered.",
+    "github_pages": {
+      "url": "https://eudgenebrenev.github.io/brenev-books/"
+    },
+    "editions": 54,
+    "sections": 1632,
+    "languages": 6
   },
   "epub_mirror": {
     "url": "https://github.com/eudgenebrenev/brenev-books/releases/tag/epub-2026-11-28.1",
@@ -5630,6 +5727,34 @@
     "attributed_distribution_pdfs": 9,
     "original_source_pages_preserved": 1494,
     "author_contact": "info@brenev.com",
-    "doi_status": "NOT_ASSIGNED"
+    "doi_status": "NOT_ASSIGNED",
+    "epub_editions": 9,
+    "base_assets": 33,
+    "supplement_assets": 13,
+    "total_assets": 46,
+    "epub_manifest": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/CHINESE-EPUB-MANIFEST.json",
+    "exact_text_bundle": "https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-chinese-txt-jsonl-2026-11-29-1.zip"
+  },
+  "additional_catalogues": {
+    "google_sites": {
+      "url": "https://sites.google.com/view/brenev-open-books",
+      "edition_links": 54
+    },
+    "chinese_drive": {
+      "url": "https://drive.google.com/drive/folders/1GFAk5LMjwL5hRuBfpvopKsdeKZE-KEXZ",
+      "original_pdf_editions": 9,
+      "original_word_editions": 9,
+      "attributed_distribution_pdfs": 9,
+      "epub_editions": 9
+    }
+  },
+  "epub_formats": {
+    "total_editions": 54,
+    "original_five_languages": 45,
+    "chinese": 9,
+    "existing_format_release": "2026-11-28.1",
+    "chinese_format_release": "2026-11-29.1",
+    "all_epubcheck_5_4_0_fatal_errors_warnings": 0,
+    "doi_note": "An EPUB adds a format to its source edition. The nine Chinese edition DOIs are unassigned."
   }
 }
