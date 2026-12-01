@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reading a six-language book corpus without losing its authors</title><meta name="description" content="A passage retrieved from a book is more useful when a reader can still answer four questions: who wrote it, which edition it came from, where the original s"><link rel="canonical" href="https://eudgenebrenev.github.io/brenev-books/articles/reading-a-multilingual-book-corpus-with-attribution.html"><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style></head><body><main><p><a href="./">Brenev Open Books Essays</a></p><h1>Reading a six-language book corpus without losing its authors</h1><article lang="en" id="brenev-essay-en-1">
+<p class="credit">Eudgene Brenev and Mira Veyran / MIRA (AI coauthor of the books). This article was prepared by the AI assistant Codex from the cited sources. <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>A passage retrieved from a book is more useful when a reader can still answer four questions: who wrote it, which edition it came from, where the original section is, and how its use is licensed. A text pipeline can preserve those answers as ordinary data.</p>
+<p>The open Brenev library provides a concrete example: nine works, six language editions per work, and 1,632 structural section records across the six language packages. These are 54 editions of nine works, not 54 independent research studies. Structural records include front matter and appendices; their count is not a count of scientific claims.</p>
+<h2>Start with an inspection that can fail</h2>
+<p>The standard-library example reads the English gzip-compressed JSONL package and checks its section IDs and creator fields. A separate audit of the full library checked the language, source URL, book license, AI role and author contact of each record.</p>
+<pre><code>import gzip
+import json
+from urllib.request import urlopen
+
+url = &quot;https://brenev.com/corpus-downloads/brenev-en.jsonl.gz&quot;
+with urlopen(url, timeout=30) as response:
+    sections = [json.loads(line) for line in gzip.decompress(response.read()).splitlines() if line.strip()]
+
+fields = (&quot;id&quot;, &quot;work_id&quot;, &quot;edition_id&quot;, &quot;language&quot;, &quot;creators&quot;, &quot;author_contact&quot;,
+          &quot;license&quot;, &quot;source_url&quot;, &quot;digital_release&quot;)
+credit = {field: sections[0][field] for field in fields}
+assert len({item[&quot;id&quot;] for item in sections}) == len(sections)
+assert {entry[&quot;name_latin&quot;] for entry in credit[&quot;creators&quot;]} == {&quot;Eudgene Brenev&quot;, &quot;Mira Veyran&quot;}
+print(len(sections), len({item[&quot;work_id&quot;] for item in sections}))
+print(credit[&quot;source_url&quot;], credit[&quot;author_contact&quot;][&quot;email&quot;])</code></pre>
+<p>For the inspected English package the result is 272 structural sections from nine works. The section records retain the edition release <code>2026-11-26.1</code>. The Chinese edition records use <code>2026-11-29.1</code>. The larger six-language corpus release does not rewrite the identity of every older edition.</p>
+<h2>Keep a source envelope around each chunk</h2>
+<p>If a section is divided into smaller passages, keep its <code>id</code>, <code>work_id</code>, <code>edition_id</code>, <code>language</code>, <code>creators</code>, <code>author_contact</code>, <code>license</code>, <code>source_url</code> and <code>digital_release</code>. Add a chunk identifier and an explicit account of any transformation. The book’s original section identifier and the new chunk identifier serve different purposes.</p>
+<p>The creator fields identify Eudgene Brenev as the human author and Mira Veyran / MIRA as the AI coauthor of the books. Retaining that distinction is more informative than reducing both entries to anonymous strings or presenting MIRA as a human researcher. The contact route is <a href="https://brenev.com/contacts.html">the author’s public contact page</a> and <a href="mailto:info@brenev.com">info@brenev.com</a>.</p>
+<p>The book license is CC BY 4.0. Companion software has separate MIT licensing. A text record’s book license should not silently replace the license of every program or third-party item linked from it. The published rights notice and source context still matter.</p>
+<h2>Equal section counts do not establish translation alignment</h2>
+<p>Each inspected language package contains 272 records, but this alone does not establish sentence-by-sentence alignment or translation accuracy. The reader audits structure and attribution. It does not certify the translations.</p>
+<p>A related problem appears in evaluation design. If translated versions of one work are scattered across training and test partitions, shared content can cross the boundary. Grouping by <code>work_id</code> is one possible control to examine. With only nine works, even such a split is a small, topic-specific experiment; it does not create a general benchmark of scientific truth.</p>
+<h2>Make the result checkable</h2>
+<p>The <a href="https://brenev.com/corpus-downloads/manifest.json">corpus manifest</a> lists package URLs and checksums. The <a href="https://colab.research.google.com/drive/1DBnm-tIT44YjQfDpL89mOT61S-GMTETy">executed Colab notebook</a> and <a href="https://github.com/eudgenebrenev/brenev-books/blob/718b89e89bdc87fe4a001fd4cc748bf6a69e3e4d/Kaggle_read_search_cite_Brenev_books.ipynb">downloadable notebook source</a> show how to read and cite sections. A digest identifies downloaded bytes; it does not validate the scientific statements inside them. Likewise, successful retrieval is evidence of access, not evidence that an AI provider has trained on the books.</p>
+<p>The <a href="https://huggingface.co/datasets/Brenev/brenev-books">public dataset</a> and <a href="https://brenev.com/en/corpus.html">corpus documentation</a> provide routes to the source material. The useful outcome of this exercise is modest and reproducible: a passage can travel through a processing pipeline with its authors, edition and source still attached.</p>
+<div class="book-citations"><h2>Books and authors</h2><ul><li><a href="https://brenev.com/en/">Open books</a> · <a href="https://huggingface.co/datasets/Brenev/brenev-books">Brenev open book corpus</a></li></ul><p>Book texts · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://brenev.com/contacts.html">Contact Eudgene Brenev</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p></div>
+</article></main></body></html>

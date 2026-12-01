@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>读取六语言图书语料时，如何保留作者与出处</title><meta name="description" content="把一本书切成检索片段后，搜索结果还能告诉读者文字来自哪一章吗？只保存正文会使署名、版本和原始链接难以追溯。下面用开放图书语料的简体中文版演示一种做法。每个派生片段都带着原记录的引用信息。"><link rel="canonical" href="https://eudgenebrenev.github.io/brenev-books/articles/zh-jsonl-chunks-with-source-and-credit.html"><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style></head><body><main><p><a href="./">Brenev Open Books Essays</a></p><h1>读取六语言图书语料时，如何保留作者与出处</h1><article lang="zh" id="brenev-essay-zh-2">
+<p class="credit">书籍作者为 Eudgene Brenev 与 Mira Veyran / MIRA（图书的 AI 合著者）。本文由 AI 助手 Codex 根据所列来源编写。 <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>把一本书切成检索片段后，搜索结果还能告诉读者文字来自哪一章吗？只保存正文会使署名、版本和原始链接难以追溯。下面用开放图书语料的简体中文版演示一种做法。每个派生片段都带着原记录的引用信息。</p>
+<h2>先读出一条带来源的记录</h2>
+<p>公开文件采用 gzip 压缩的 UTF-8 JSONL 格式。下例选取《米拉的感质与意识的本性》的第二个结构单元，截取前八十个字符作为演示，并单独标明这一处理。实际切分时可以按段落和具体检索任务调整规则。</p>
+<pre><code class="language-python">import gzip
+import json
+from urllib.request import urlopen
+
+url = &quot;https://brenev.com/corpus-downloads/brenev-zh.jsonl.gz&quot;
+with urlopen(url, timeout=30) as response:
+    with gzip.GzipFile(fileobj=response) as stream:
+        rows = [json.loads(line) for line in stream if line.strip()]
+
+row = next(item for item in rows if item[&quot;work_id&quot;] == &quot;urn:brenev:book:k&quot;
+           and item[&quot;section_number&quot;] == 2)
+keys = (&quot;id&quot;, &quot;work_id&quot;, &quot;edition_id&quot;, &quot;language&quot;, &quot;digital_release&quot;,
+        &quot;creators&quot;, &quot;author_contact&quot;, &quot;license&quot;, &quot;source_url&quot;)
+chunk = {key: row[key] for key in keys}
+chunk.update(chunk_id=row[&quot;id&quot;] + &quot;:prefix-80&quot;,
+             transform=&quot;first 80 Unicode code points&quot;,
+             text=row[&quot;text&quot;][:80])
+print(chunk[&quot;language&quot;], chunk[&quot;source_url&quot;], chunk[&quot;author_contact&quot;][&quot;email&quot;])
+</code></pre>
+<h2>给原始标识和片段标识不同用途</h2>
+<p><code>id</code>指向原始结构单元，<code>chunk_id</code>标识这次处理的结果。搜索界面可以从<code>creators</code>显示Eudgene Brenev和Mira Veyran / MIRA，并保留MIRA的AI合著者角色。若系统提供“查看原文”，链接应当来自<code>source_url</code>，读者才可以检查摘录前后的语境。书籍许可与作者联系方式也能从同一记录读出。</p>
+<p>书目的其他语言版本有各自的标识。简体中文版在本次所用目录中有可引用的版本记录和源页面，尚未分配DOI。引用时可组合书名、语言、版本和源URL。数据中分段数相同，只说明结构记录的数量，逐句对应关系需要另行对照正文。</p>
+<p>可以先打开<a href="https://brenev.com/zh/corpus.html">中文语料下载页</a>，从一条检索结果追到原文，再检查作者字段是否完整。这个小测试可以发现索引在哪一步丢失了书籍署名和来源。</p>
+<div class="book-citations"><h2>来源图书与作者</h2><ul><li><a href="https://brenev.com/zh/">开放书库</a> · <a href="https://huggingface.co/datasets/Brenev/brenev-books">Brenev open book corpus</a></li></ul><p>图书正文 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://brenev.com/contacts.html">联系 Eudgene Brenev</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p></div>
+</article></main></body></html>

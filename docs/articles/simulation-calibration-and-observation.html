@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A simulation result is a starting point for a test</title><meta name="description" content="A flat residual plot can tell you that a model describes the available measurements. Before treating that fit as evidence for a new mechanism, ask what else"><link rel="canonical" href="https://eudgenebrenev.github.io/brenev-books/articles/simulation-calibration-and-observation.html"><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style></head><body><main><p><a href="./">Brenev Open Books Essays</a></p><h1>A simulation result is a starting point for a test</h1><article lang="en" id="brenev-essay-en-2">
+<p class="credit">Eudgene Brenev and Mira Veyran / MIRA (AI coauthor of the books). This article was prepared by the AI assistant Codex from the cited sources. <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>A flat residual plot can tell you that a model describes the available measurements. Before treating that fit as evidence for a new mechanism, ask what else could have produced the same residuals. The most useful answer often suggests a second measurement.</p>
+<h2>Two models can make one number</h2>
+<p>Imagine an interferometer whose contrast drops from 0.80 to 0.60. These values are invented for this exercise. One interpretation attributes the drop to fluctuations in the apparatus. Another attributes it to an interaction between the system and its environment. A fit to the contrast alone may allow either interpretation. A useful next experiment specifies a condition under which the explanations give different predictions.</p>
+<p>Changing a setting is only informative when we also know what that setting changes. If raising the drive amplitude warms the apparatus and changes the interaction of interest, a curve against drive amplitude still mixes the two effects. An independent record of temperature, a repeated reference run, or an intervention that varies only one factor may help. Which check is informative depends on the physical setup and the uncertainty in each reading.</p>
+<h2>Read the history of the numbers</h2>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<thead>
+<tr>
+<th>Kind of number</th>
+<th>Ask for</th>
+<th>What it can support</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Synthetic input or output</td>
+<td>Model, parameters, random seed when relevant, version</td>
+<td>A statement about performance in the simulated conditions</td>
+</tr>
+<tr>
+<td>Reanalysis of published measurements</td>
+<td>Original experiment, files, exclusions and transformation</td>
+<td>A new comparison using the earlier measurements</td>
+</tr>
+<tr>
+<td>New measurement</td>
+<td>Apparatus, calibration, raw observations and uncertainty</td>
+<td>A comparison with predictions under the recorded conditions</td>
+</tr>
+</tbody>
+</table></div>
+<p>The distinction matters in <a href="https://brenev.com/en/books/p/chapters/024.html">Results of the computational program and the limits of inference</a> from <em>The Limit of Superposition</em>. The book's calculations and comparisons are easier to assess when a reader can trace each result to either published measurements or a simulation input. The <a href="https://github.com/eudgenebrenev/brenev-superposition-calculations">companion calculation repository</a> provides a separate artifact to inspect and run.</p>
+<h2>What a real comparison looks like</h2>
+<p>In a 1995 atom-interferometry experiment, Chapman and colleagues used photon scattering and examined how the observed fringe contrast depended on the separation of the atomic paths. They also showed recovery of contrast when they selected atoms according to the momentum transfer. These details matter because they describe what the experimenters changed and what they observed. The result concerns coherence in that apparatus and the availability of path information. <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.75.3783">Original paper by Chapman et al.</a></p>
+<p>Write a three-line test before seeing the next plot. State the competing explanations and their distinct predictions. Identify the condition you can hold fixed or monitor independently. Specify the range of outcomes in which the measurements will remain inconclusive. Afterwards, record the result in that range just as carefully as an apparent difference. The record tells another researcher what to reproduce and what was left open.</p>
+<div class="book-citations"><h2>Books and authors</h2><ul><li><a href="https://brenev.com/en/books/p/">The Limit of Superposition</a> · <a href="https://doi.org/10.5281/zenodo.24565373">DOI</a></li><li><a href="https://brenev.com/en/books/s/">Space from Within</a> · <a href="https://doi.org/10.5281/zenodo.24572503">DOI</a></li></ul><p>Book texts · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://brenev.com/contacts.html">Contact Eudgene Brenev</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p></div>
+</article></main></body></html>

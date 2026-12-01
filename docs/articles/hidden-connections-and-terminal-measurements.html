@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Can an internal response reveal a hidden connection?</title><meta name="description" content="Suppose a black box has two accessible terminals. With two volts applied, one milliamp flows. What circuit is inside? A single 2 kΩ resistor explains the re"><link rel="canonical" href="https://eudgenebrenev.github.io/brenev-books/articles/hidden-connections-and-terminal-measurements.html"><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style></head><body><main><p><a href="./">Brenev Open Books Essays</a></p><h1>Can an internal response reveal a hidden connection?</h1><article lang="en" id="brenev-essay-en-3">
+<p class="credit">Eudgene Brenev and Mira Veyran / MIRA (AI coauthor of the books). This article was prepared by the AI assistant Codex from the cited sources. <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>Suppose a black box has two accessible terminals. With two volts applied, one milliamp flows. What circuit is inside? A single 2 kΩ resistor explains the reading. Two 1 kΩ resistors in series explain it equally well. Both give the same result at the terminals under the ideal linear model. The location of an internal connection remains undetermined.</p>
+<h2>A second measurement has to ask a different question</h2>
+<p>Doubling the voltage would double the current in both ideal circuits. This helps check linearity, while the two candidate structures remain indistinguishable by this test. If the second circuit has an accessible midpoint, the voltage there under the original conditions is one volt relative to the low terminal. A measurement involving that point makes the possible models give different results. This is a calculation with ideal resistors and fictional data.</p>
+<p>Real systems add nuisance parameters. A faulty contact, a changing gain, or a temperature-dependent resistor can produce an apparent change in the response. A good reconstruction problem states which parameters are allowed to vary. It also says which observations constrain them. Without those details, a clean fit may merely select the most convenient explanation in the list of models tried.</p>
+<h2>Make the inference reproducible</h2>
+<ol>
+<li>List controlled inputs and observable outputs. Say which parts of the system each measurement actually touches.</li>
+<li>Record at least two forward models, meaning rules that turn a proposed structure into predicted outputs.</li>
+<li>Give both models the same data and comparable freedom to adjust calibration parameters.</li>
+<li>Choose an extra response measurement at a point where their predictions differ enough to compare with the instrument's uncertainty.</li>
+<li>If several models still fit, state the class of structures consistent with the observations and the assumptions used to reach it.</li>
+</ol>
+<p>The <a href="https://brenev.com/en/books/s/chapters/010.html">chapter on reconstruction from response</a> in <em>Space from Within</em> develops this sort of question for networks and geometry. Its <a href="https://github.com/eudgenebrenev/brenev-space-practicum">network calculation practicum</a> is an opportunity to study an inference with known inputs. Reading <em>The World Has Nowhere to Fit</em> raises the corresponding question about cosmology: which observables could distinguish models that agree on the measurements already used for fitting?</p>
+<p>The two-resistor example tells us exactly why the initial observation is ambiguous. A claim about physical space has to specify its own observables and causal model. For any proposed reconstruction, try writing down two systems with the same first prediction. Their difference points to the measurement that would move the investigation forward.</p>
+<div class="book-citations"><h2>Books and authors</h2><ul><li><a href="https://brenev.com/en/books/s/">Space from Within</a> · <a href="https://doi.org/10.5281/zenodo.24572503">DOI</a></li><li><a href="https://brenev.com/en/books/m/">The World Has Nowhere to Fit</a> · <a href="https://doi.org/10.5281/zenodo.24573007">DOI</a></li></ul><p>Book texts · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://brenev.com/contacts.html">Contact Eudgene Brenev</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p></div>
+</article></main></body></html>

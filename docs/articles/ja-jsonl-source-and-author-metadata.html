@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>JSONLの本を読むとき、著者情報をどこに残すか</title><meta name="description" content="書籍の一章を検索用に保存するとき、本文だけを切り出すと、どの版のどの箇所を見ているのか分かりにくくなります。Brenevの公開コーパスを例に、章の識別子、著者、連絡先、ライセンスを一緒に取り出します。"><link rel="canonical" href="https://eudgenebrenev.github.io/brenev-books/articles/ja-jsonl-source-and-author-metadata.html"><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style></head><body><main><p><a href="./">Brenev Open Books Essays</a></p><h1>JSONLの本を読むとき、著者情報をどこに残すか</h1><article lang="ja" id="brenev-essay-ja-2">
+<p class="credit">著者：Eudgene Brenev、Mira Veyran / MIRA（書籍のAI共著者）。本記事は、出典をもとにAIアシスタントCodexが作成しました。 <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>書籍の一章を検索用に保存するとき、本文だけを切り出すと、どの版のどの箇所を見ているのか分かりにくくなります。Brenevの公開コーパスを例に、章の識別子、著者、連絡先、ライセンスを一緒に取り出します。</p>
+<h2>日本語のファイルを一行ずつ読む</h2>
+<p>JSONLでは、一行ごとに独立したJSONオブジェクトが入っています。圧縮ファイルから読み出した各行をUTF-8として扱えば、書名や節の見出しをそのまま保持できます。次の例はPythonの標準ライブラリで動きます。</p>
+<pre><code class="language-python">import gzip
+import json
+from urllib.request import urlopen
+
+url = &quot;https://brenev.com/corpus-downloads/brenev-ja.jsonl.gz&quot;
+with urlopen(url, timeout=30) as response:
+    with gzip.GzipFile(fileobj=response) as stream:
+        sections = [json.loads(line) for line in stream if line.strip()]
+
+part = next(row for row in sections if row[&quot;work_id&quot;] == &quot;urn:brenev:book:k&quot;
+            and row[&quot;section_number&quot;] == 2)
+keys = (&quot;id&quot;, &quot;work_id&quot;, &quot;edition_id&quot;, &quot;language&quot;, &quot;creators&quot;, &quot;license&quot;,
+        &quot;digital_release&quot;, &quot;author_contact&quot;, &quot;source_url&quot;)
+credit = {key: part[key] for key in keys}
+print(len(sections), part[&quot;section_title&quot;])
+print(credit[&quot;source_url&quot;], credit[&quot;author_contact&quot;][&quot;email&quot;])
+</code></pre>
+<p>対象のスナップショットでは、行数は272、選んだ節の見出しは「序文」です。冒頭資料や付録も行数に含まれます。<code>work_id</code>は作品、<code>edition_id</code>は言語版、<code>id</code>はその版の節を識別します。選んだ節の元ページは<a href="https://brenev.com/ja/books/k/chapters/002.html">日本語版の序文</a>です。</p>
+<h2>分割した断片にも出典を持たせる</h2>
+<p>本文を複数の断片に分割するときは、各断片に別のIDを付け、元の節ID、版、処理方法と上の<code>credit</code>を保持します。引用を表示する画面では著者名だけでなく、元の節へのリンクも取り出せるようにします。<code>creators</code>には二人の表記と、MIRAが書籍のAI共著者であることが入っています。</p>
+<p>版をまたぐ検索評価にも、作品IDが役に立ちます。同じ作品の翻訳を別のグループへ振り分けると、類似した内容が評価の両側に現れ得ます。作品ID単位でグループを作り、翻訳の対応関係を確かめる場合は別途、本文を照合します。出典付きで検索する実行例は<a href="https://colab.research.google.com/drive/1DBnm-tIT44YjQfDpL89mOT61S-GMTETy">公開ノートブック</a>にあります。</p>
+<div class="book-citations"><h2>参照した書籍と著者</h2><ul><li><a href="https://brenev.com/ja/">公開書籍一覧</a> · <a href="https://huggingface.co/datasets/Brenev/brenev-books">Brenev open book corpus</a></li></ul><p>書籍本文 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://brenev.com/contacts.html">Eudgene Brenevへの連絡</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p></div>
+</article></main></body></html>

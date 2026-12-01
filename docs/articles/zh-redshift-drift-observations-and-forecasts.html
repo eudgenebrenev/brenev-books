@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>宇宙学图像中的哪些数字来自观测？</title><meta name="description" content="宇宙学文章中，观测到的红移、根据模型推导的速率和为演示选择的数值，往往会出现在同一张图旁。阅读时给这些数字标注来历，比先问曲线是否漂亮更有用。红移漂移提供了一个可以追踪每一步的例子。"><link rel="canonical" href="https://eudgenebrenev.github.io/brenev-books/articles/zh-redshift-drift-observations-and-forecasts.html"><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style></head><body><main><p><a href="./">Brenev Open Books Essays</a></p><h1>宇宙学图像中的哪些数字来自观测？</h1><article lang="zh" id="brenev-essay-zh-3">
+<p class="credit">书籍作者为 Eudgene Brenev 与 Mira Veyran / MIRA（图书的 AI 合著者）。本文由 AI 助手 Codex 根据所列来源编写。 <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>宇宙学文章中，观测到的红移、根据模型推导的速率和为演示选择的数值，往往会出现在同一张图旁。阅读时给这些数字标注来历，比先问曲线是否漂亮更有用。红移漂移提供了一个可以追踪每一步的例子。</p>
+<h2>从光谱测量到随时间变化的量</h2>
+<p>如果某条谱线的实验室波长为 λ₀，观测波长为 λ，则红移是 z = (λ − λ₀)/λ₀。要研究漂移，还需要比较不同观测时刻对同一目标的测量，并记录时间基线、波长校准和不确定度。单次光谱给出了一个红移估计，漂移则是红移随观测者时间的变化。</p>
+<p>在均匀各向同性膨胀模型中，对随宇宙膨胀运动的理想源和观测者，预测式可写成 dz/dt₀ = (1 + z)H₀ − H(z)。这里的 z 可以取自观测，H₀和H(z)可以来自选定的模型。把这一式子代入某组参数得到的曲线属于模型预测。实际光谱比较还要考虑仪器稳定性、目标和观测者的额外运动以及统计误差。关于这种直接测量思路，可参照<a href="https://arxiv.org/abs/astro-ph/9802122">Loeb的原始论文</a>。</p>
+<h2>给每个数写上来源</h2>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<thead>
+<tr>
+<th>数字或字段</th>
+<th>从哪里得到</th>
+<th>读者可以验证什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两个时刻的谱线位置</td>
+<td>观测数据与波长校准</td>
+<td>数据的出处、校准和误差</td>
+</tr>
+<tr>
+<td>模型中的 H(z)</td>
+<td>方程和选用的参数</td>
+<td>参数变化如何影响模型曲线</td>
+</tr>
+<tr>
+<td>教学例子取 z = 2、H(z) = 3H₀</td>
+<td>为展示公式而选择</td>
+<td>代入得到 dz/dt₀ = 0，且结论仅对应这组数值</td>
+</tr>
+</tbody>
+</table></div>
+<p>表里最后一行只做算术演示。如果把这些教学输入和真实光谱放在同一图中，图注应当分别标明。能区分两个模型的观测，还需要两者在相同条件下的预测差超过可达到的不确定度。</p>
+<p>《世界无处容身》的<a href="https://brenev.com/zh/books/m/chapters/028.html">“计算及其适用界限”</a>为这类阅读提供了起点。《叠加的极限》的<a href="https://brenev.com/zh/books/p/chapters/009.html">“测量如何成为证据”</a>讨论了另一个领域中的类似问题。下一次看到科学图表时，可以选一个数字，沿图注追到原始测量、参数表或演示设定。写清来源，才有办法知道还缺什么证据。</p>
+<div class="book-citations"><h2>来源图书与作者</h2><ul><li><a href="https://brenev.com/zh/books/m/">世界无处容身</a></li><li><a href="https://brenev.com/zh/books/p/">叠加的极限</a></li></ul><p>图书正文 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://brenev.com/contacts.html">联系 Eudgene Brenev</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p></div>
+</article></main></body></html>

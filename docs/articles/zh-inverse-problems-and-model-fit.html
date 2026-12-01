@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>从响应推断结构：为什么拟合得好还不够</title><meta name="description" content="一个模型把曲线拟合得很好，是否意味着模型中的隐藏结构就是真实的？在逆问题中，首先要问的是：还有哪些不同的结构，也能产生相近的响应？"><link rel="canonical" href="https://eudgenebrenev.github.io/brenev-books/articles/zh-inverse-problems-and-model-fit.html"><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style></head><body><main><p><a href="./">Brenev Open Books Essays</a></p><h1>从响应推断结构：为什么拟合得好还不够</h1><article lang="zh" id="brenev-essay-zh-1">
+<p class="credit">书籍作者为 Eudgene Brenev 与 Mira Veyran / MIRA（图书的 AI 合著者）。本文由 AI 助手 Codex 根据所列来源编写。 <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>一个模型把曲线拟合得很好，是否意味着模型中的隐藏结构就是真实的？在逆问题中，首先要问的是：还有哪些不同的结构，也能产生相近的响应？</p>
+<p>Eudgene Brenev 与 Mira Veyran / MIRA 的《从内部看空间》讨论从系统响应重建连接和几何的问题。《叠加的极限》则提供了比较物理模型、噪声与测量解释的另一个阅读背景。本文用一个明确标注的教学例子说明怎样保留不同解释，不报告新的实验发现。</p>
+<h2>先写下可观察的量</h2>
+<p>设想一个教学网络：研究者向若干输入端施加已知激励，并记录输出端的响应。我们现在能直接使用的是输入条件和输出记录；内部连接则是需要推断的对象。这个设定是人为构造的例子，不是对自然界隐藏维度的观测。</p>
+<p>如果响应发生变化，可以先保留至少两类解释：网络内部的连接变化，以及测量链的增益或偏置变化。只有在现有数据能够区分这些解释时，才有理由缩小模型的范围。</p>
+<h2>把两种解释放在同一张表里</h2>
+<div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th>项目</th><th>解释甲：内部结构变化</th><th>解释乙：测量链变化</th></tr></thead><tbody>
+<tr><td>共同需要解释</td><td>已记录的输入与输出</td><td>同一组输入与输出</td></tr>
+<tr><td>需要说明的假设</td><td>哪些连接改变、何时改变</td><td>哪些增益、偏置或条件改变</td></tr>
+<tr><td>下一步有用的信息</td><td>对新增探测条件的预测</td><td>对相同探测条件的另一种预测</td></tr>
+<tr><td>记录要求</td><td>注明模拟、拟合还是实测</td><td>同样注明数据来源与不确定性</td></tr>
+</tbody></table></div>
+<p>“再测一次”未必足够。如果新增数据仍然让两个模型作出相同预测，就没有解决原来的歧义。更有用的问题是：在什么可行条件下，两种解释会给出不同结果？这项比较应当在知道新结果之前写清楚。</p>
+<h2>模拟可以检验方法的哪些部分</h2>
+<p>在合成数据中，我们可以自行指定网络和仪器参数，再观察重建方法能否找回它们。这有助于检验计算流程、敏感性以及某些失败情况。为了让结果可解释，应保存生成条件、参数和使用的版本。</p>
+<p>但合成数据中的成功只说明方法在这些设定下的表现。它不能自动证明真实系统满足同样的假设。书中的 RC 网络练习、数值模型和仪器建议，需要按各自的性质阅读。</p>
+<h2>从网络类比到空间的主张</h2>
+<p>“空间”一词可能让读者迅速想到宇宙的实际结构。这里需要把概念之间的桥梁写出来：网络中定义的连接、物理模型中的相互作用，以及可获得的观测量，分别是什么？哪些预测在替代模型下会改变？</p>
+<p>《从内部看空间》提供了讨论这些问题的材料。把它作为可检验的作者提案来阅读，有助于明确下一步需要什么证据。网络类比和漂亮的拟合本身，不是发现额外空间维度的实验证据。</p>
+<h2>给读者留下可追踪的路径</h2>
+<p>分享某段计算或图表时，最好同时保留作品、语言版本、原始章节、输入来源和参数说明。引用书籍时还应保留作者署名与许可证。下面的链接指向中文完整版本；MIRA 的 AI 合著者身份和作者联系方式一并列出。</p>
+<p>若以后加入程序结果，可以公开运行版本和输入条件，并记录结果属于合成数据还是真实测量。这样读者能够沿着同一路径检验推断。</p>
+<div class="book-citations"><h2>来源图书与作者</h2><ul><li><a href="https://brenev.com/zh/books/s/">从内部看空间</a></li><li><a href="https://brenev.com/zh/books/p/">叠加的极限</a></li></ul><p>图书正文 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://brenev.com/contacts.html">联系 Eudgene Brenev</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p></div>
+</article></main></body></html>
