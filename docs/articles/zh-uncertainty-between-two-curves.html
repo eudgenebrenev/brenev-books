@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>两条相近的曲线，怎样给读者留下误差来源</title><meta content="用一个演算示例说明怎样记录两条曲线之间差值的不确定度。" name="description"/><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style><link href="https://brenev-open-books.blogspot.com/2026/12/blog-post_48.html" rel="canonical"/></head><body><main><p><a href="index.html">Brenev Open Books Essays</a></p><h1>两条相近的曲线，怎样给读者留下误差来源</h1><article lang="zh">
+<p>参考图书由 Eudgene Brenev 与 Mira Veyran / MIRA 创作，MIRA 是图书的 AI 合著者。本文由 AI 助手 Codex 根据所列来源编写。 <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>读《叠加的极限》中的计算例子时，可以从图上的一个点开始追问。如果两组曲线在这里相差一点，读者需要知道那个点是怎样得到的，以及读数的波动或校准偏差会怎样改变差值。把这些信息放进图注或附表，其他人就能复核同一比较。 <a href="https://brenev.com/zh/books/p/">图书中文版</a></p>
+<h2>先写清测量量和单位</h2>
+<p>设想两个方法分别估计同一个长度。甲给出 5.01 毫米，乙给出 5.08 毫米。这里的数值是演算示例。估计值的差是 0.07 毫米。请先写明这两个估计来自同一位置、同一物理量和相同单位，并说明误差条具体表示什么。标准不确定度、重复测量的离散程度和置信区间对应的计算各有条件。</p>
+<p>若两个估计的标准不确定度分别为 0.06 和 0.05 毫米，并且二者独立，则差值的标准不确定度为 √(0.06² + 0.05²)，约 0.078 毫米。差值约为这个标准不确定度的 0.90 倍。这个比值说明差异的大小和测量分辨能力处于同一个量级。进一步作显著性判断时，仍需知道分布、样本量和所用的检验方法。 <a href="https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty">NIST 技术说明 1297 的不确定度传播公式</a></p>
+<h2>共同的零点会改变计算</h2>
+<p>若甲和乙都加上了同一个仪器零点偏移，它会在相减时抵消。差值方差的公式包含两项方差和一项协方差，即 u²(乙 − 甲) = u²(乙) + u²(甲) − 2 Cov(乙, 甲)。共同偏移提供一个直观例子，说明怎样判断两个量是否应按独立处理。如果同一个校准因子作用于不同的读数，影响还取决于测量方程。</p>
+<h2>给图注留三条可核对的信息</h2>
+<ul>
+<li>写出数据对应的条件、单位和计算差值的位置。</li>
+<li>说明各估计的标准不确定度从何而来，并标清两组数据共有的校准来源。</li>
+<li>提供可定位的表号、章节地址或数据文件版本，使读者能重算图上的点。</li>
+</ul>
+<p>接着回到书页，挑一张图找出这些信息。可以直接核对的内容写在一栏，必须补充的测量条件写在另一栏。这样留下的笔记既能说明两条曲线有多接近，也能指向下一步要找的数据。 <a href="https://brenev.com/zh/books/p/">中文版书目和章节</a> · <a href="https://www.nist.gov/pml/nist-technical-note-1297">NIST 测量不确定度指南</a></p>
+<h2>来源图书与作者</h2>
+<p><a href="https://brenev.com/zh/">开放书库</a> · <a href="https://brenev.com/contacts.html">联系 Eudgene Brenev</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p>
+<p>图书正文 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</article></main></body></html>
