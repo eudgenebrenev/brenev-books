@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>How to make a book passage citable after a corpus update</title><meta content="Versioned citations for passages selected from an open corpus." name="description"/><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style><link href="https://brenev-open-books.blogspot.com/2026/12/how-to-make-book-passage-citable-after.html" rel="canonical"/></head><body><main><p><a href="index.html">Brenev Open Books Essays</a></p><h1>How to make a book passage citable after a corpus update</h1><article lang="en">
+<p>The books are by Eudgene Brenev and Mira Veyran / MIRA (AI coauthor of the books). AI assistant Codex wrote this article from the cited sources. <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>A reading tool returns a paragraph from <em>The Limit of Superposition</em>. A colleague opens the same chapter six months later and sees slightly different wording. To work out what changed, they need a record from the day the paragraph was retrieved. The English export of the Brenev library provides a compact example of how to keep that record.</p>
+<h2>Save the archive, the edition and the selected section</h2>
+<p>The download manifest identifies an export of the whole library. A row inside the export also carries the release of its own edition. In the example below, the archive manifest is dated <code>2026-11-29.1</code> and the English edition row is dated <code>2026-11-26.1</code>. Keeping both values gives a later reader two distinct references. The edition ID and chapter URL identify the place to read, while the archive SHA-256 identifies the bytes the program consumed. <a href="https://brenev.com/corpus-downloads/manifest.json">Corpus manifest</a></p>
+<pre><code class="language-python">import gzip
+import hashlib
+import json
+from urllib.request import urlopen
+
+
+def get(url):
+    with urlopen(url, timeout=30) as response:
+        return response.read()
+
+
+manifest_url = "https://brenev.com/corpus-downloads/manifest.json"
+archive_url = "https://brenev.com/corpus-downloads/brenev-en.jsonl.gz"
+manifest = json.loads(get(manifest_url))
+entry = next(item for item in manifest["files"] if item["url"] == archive_url)
+archive = get(archive_url)
+archive_digest = hashlib.sha256(archive).hexdigest()
+if archive_digest != entry["sha256"]:
+    raise ValueError("Download and manifest describe different archive bytes")
+
+rows = (json.loads(line) for line in gzip.decompress(archive).splitlines() if line)
+section = next(
+    row for row in rows
+    if row["work_id"] == "urn:brenev:book:p" and row["section_number"] == 2
+)
+record = {
+    "manifest_url": manifest_url,
+    "corpus_release": manifest["version"],
+    "archive_sha256": archive_digest,
+    "edition_release": section["digital_release"],
+    "edition_id": section["edition_id"],
+    "section_id": section["id"],
+    "section_title": section["section_title"],
+    "section_text_sha256": hashlib.sha256(section["text"].encode("utf-8")).hexdigest(),
+    "source_url": section["source_url"],
+    "creators": section["creators"],
+    "contact": section["author_contact"],
+    "license": section["license"],
+}
+print(json.dumps(record, ensure_ascii=False, indent=2))
+</code></pre>
+<p>The selected section is the English preface. Archive hashes can change when files are recompressed, even if the decoded text is identical. The second hash in the record covers the UTF-8 bytes of the section’s decoded <code>text</code> field. If only the archive hash changes, compare section hashes and the records that describe the editions. <a href="https://brenev.com/en/books/p/chapters/002.html">English preface</a></p>
+<h2>Keep enough information to check a quotation</h2>
+<p>Store the small record alongside the retrieved passage. For a passage extracted from the middle of a section, add the extraction method and the start and end offsets, including whether the offsets count bytes or Unicode code points. Preserve the author names and the source contact in the interface where readers see the excerpt. A reader can then inspect the context themselves even if they never run your script.</p>
+<p>A digest can detect a change relative to a saved record. To make the earlier version recoverable, keep a copy of the archive or link to a persistent deposit for that edition. Here the open book’s edition page points to its archived citation. <a href="https://brenev.com/en/books/p/">The Limit of Superposition, English edition</a></p>
+<h2>Books and authors</h2>
+<p><a href="https://brenev.com/en/">Open books</a> · <a href="https://brenev.com/contacts.html">Contact Eudgene Brenev</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p>
+<p>Book texts · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</article></main></body></html>
