@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>多言語の書籍JSONLをSQLiteで引き、章の出典まで返す</title><meta content="SQLite と Python で言語版の区別と出典 URL を保持する検索例。" name="description"/><style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3ef; color: #242328; font: 17px/1.7 system-ui, sans-serif }
+main { max-width: 860px; padding: 36px 22px 65px; margin: auto }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 28px 0 16px }
+h2 { font-size: 25px; margin: 34px 0 12px }
+a { color: #92253d; text-underline-offset: .15em; overflow-wrap: anywhere }
+.credit { color: #554951; border-left: 3px solid #92253d; padding-left: 14px; font-size: .95em }
+.book-citations { border-top: 1px solid #d5ccc8; margin-top: 30px }
+ol, ul { padding-inline-start: 1.3em }
+pre { overflow: auto; padding: 16px; background: #262431; color: #f8f2f4; border-radius: 6px }
+td, th { text-align: left; vertical-align: top; border-bottom: 1px solid #c9c1bc; padding: 8px }
+thead { background: #eee6e4 }
+table { border-collapse: collapse }
+.table-wrap { overflow-x: auto }
+nav ul { display: flex; padding: 0; gap: 1em; flex-wrap: wrap; list-style: none }
+section[lang] { border-top: 1px solid #d5ccc8; margin-top: 25px }
+</style><link href="https://brenev-open-books.blogspot.com/2026/12/jsonlsqlite.html" rel="canonical"/></head><body><main><p><a href="index.html">Brenev Open Books Essays</a></p><h1>多言語の書籍JSONLをSQLiteで引き、章の出典まで返す</h1><article lang="ja">
+<p>参照した書籍の著者は Eudgene Brenev と Mira Veyran / MIRA（書籍の AI 共著者）です。本記事は出典をもとに AI アシスタント Codex が作成しました。 <a href="https://brenev.com/contacts.html">info@brenev.com</a></p>
+<p>検索結果に作品名だけを返すと、利用者は版と言語を調べ直すことになります。章を SQLite に格納する段階で <code>edition_id</code> と <code>source_url</code> も持たせると、作品を軸に検索しながら、結果をそれぞれの公開ページに結び付けられます。日本語版と中国語版の『重ね合わせの限界』を例にします。</p>
+<h2>原文の識別子をそのまま入れる</h2>
+<p>実行例は Python の標準ライブラリで動きます。一時データベースを作り、圧縮 JSONL の二つの言語を同じ表へ取り込みます。各節の <code>id</code> を主キーにしているので、同じ行を二重に取り込むとその場で検出できます。作品と言語をまたいで選ぶ条件にはプレースホルダーを使います。</p>
+<pre><code class="language-python">import gzip
+import json
+import sqlite3
+from urllib.request import urlopen
+
+base = "https://brenev.com/corpus-downloads/"
+with sqlite3.connect(":memory:") as db:
+    db.execute("""
+        CREATE TABLE section (
+            id TEXT PRIMARY KEY,
+            work_id TEXT NOT NULL,
+            edition_id TEXT NOT NULL,
+            language TEXT NOT NULL,
+            section_number INTEGER NOT NULL,
+            title TEXT NOT NULL,
+            source_url TEXT NOT NULL
+        )
+    """)
+    keys = ("id", "work_id", "edition_id", "language", "section_number",
+            "section_title", "source_url")
+    for language in ("ja", "zh"):
+        with urlopen(f"{base}brenev-{language}.jsonl.gz", timeout=30) as response:
+            rows = (json.loads(line) for line in gzip.decompress(response.read()).splitlines() if line)
+            db.executemany("INSERT INTO section VALUES (?, ?, ?, ?, ?, ?, ?)",
+                           (tuple(row[key] for key in keys) for row in rows))
+    db.execute("CREATE INDEX section_lookup ON section(work_id, section_number, language)")
+    print(db.execute("SELECT count(*) FROM section").fetchone()[0])
+    query = """
+        SELECT language, title, edition_id, source_url
+        FROM section
+        WHERE work_id = ? AND section_number = ?
+        ORDER BY language
+    """
+    for row in db.execute(query, ("urn:brenev:book:p", 2)):
+        print(*row, sep=" | ")
+</code></pre>
+<p>この版では合計 544 行を取り込み、日本語の「序文」と中国語の「前言」が返ります。結果に含まれる二つの <code>edition_id</code> を保存すれば、後日どの版を使ったか確認できます。節番号は最初の照合に使い、文の対応が必要な場合は両方の本文を比較します。 <a href="https://brenev.com/ja/books/p/chapters/002.html">日本語版の序文</a> · <a href="https://brenev.com/zh/books/p/chapters/002.html">中国語版の前言</a></p>
+<h2>引用を表示する場合に加える列</h2>
+<p>例の表はリンク検索に必要な項目に絞りました。本文を検索したり抜粋を表示したりする場合は、元データの <code>creators</code>、<code>license</code>、<code>author_contact</code> を保持し、結果画面にも出してください。まず二つの言語で動作を確かめたうえで、必要な版を同じ手順で追加できます。 <a href="https://docs.python.org/3/library/sqlite3.html">Python sqlite3 の公式文書</a> · <a href="https://brenev.com/corpus-downloads/manifest.json">公開コーパスのマニフェスト</a></p>
+<h2>参照した書籍と著者</h2>
+<p><a href="https://brenev.com/ja/">公開書籍一覧</a> · <a href="https://brenev.com/contacts.html">Eudgene Brenevへの連絡</a> · <a href="mailto:info@brenev.com">info@brenev.com</a> · <a href="https://orcid.org/0009-0008-4254-3667">Eudgene Brenev (ORCID)</a> · <a href="https://brenev.com/mira.html">Mira Veyran / MIRA</a></p>
+<p>書籍本文 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</article></main></body></html>
