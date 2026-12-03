@@ -116,3 +116,7 @@ are preserved. Questions, corrections and collaboration: **info@brenev.com**.
 - [Essays and text library collection](https://eudgenebrenev.itch.io/open-books-essays-and-text-library): free collection with two external Google Drive downloads, the five-essay PDF and the 54-text / six-language JSONL ZIP.
 
 The source books remain by Eudgene Brenev and Mira Veyran / MIRA (AI coauthor of the books). These editorial materials and the worked example were prepared with Codex at the author's request. Contact info@brenev.com. Source books and corpus remain CC BY 4.0, with helper code under its stated MIT licence.
+
+## Bell / CHSH tutorial — six languages
+
+The [checked CHSH tutorial and runnable Python helper](examples/chsh/README.md) enumerate all 16 deterministic local strategies and calculate an ideal polarization-singlet expectation. The page links to the English, Spanish, Japanese, Korean, Chinese and Russian versions, with primary references and the relevant open book. It distinguishes model calculations from experimental evidence and from the books' hypotheses about consciousness. Prepared and executed with Codex at Eudgene Brenev's request. Source books: Eudgene Brenev and Mira Veyran / MIRA (AI coauthor). Contact: info@brenev.com. Article/books CC BY 4.0; helper code MIT.
