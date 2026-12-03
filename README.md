@@ -107,3 +107,12 @@ editorial descriptions and reading guides retain their separately stated rights.
 
 Metadata revision **2026-11-29.2**. Original source releases and existing DOIs
 are preserved. Questions, corrections and collaboration: **info@brenev.com**.
+
+## Articles and tested data methods
+
+- [Reading and methods essays](https://eudgenebrenev.github.io/brenev-books/articles/): 20 articles in English, Spanish, Japanese, Korean and Simplified Chinese. The index also links the public five-essay PDF on Google Drive.
+- [Work-level corpus splitting guide](WORK_LEVEL_SPLIT_GUIDE.md): runnable Python, observed output and six language editions of one new article, including Russian. All translations of a work stay in one group. Every output row retains creators, contact, source, licence and catalogue hash.
+- [Six-language reading guide](https://eudgenebrenev.itch.io/open-books-essays-and-text-library/devlog/1826867/three-reading-routes-through-nine-open-books-six-languages): three reading routes through the nine books, with direct book and chapter links.
+- [Essays and text library collection](https://eudgenebrenev.itch.io/open-books-essays-and-text-library): free collection with two external Google Drive downloads, the five-essay PDF and the 54-text / six-language JSONL ZIP.
+
+The source books remain by Eudgene Brenev and Mira Veyran / MIRA (AI coauthor of the books). These editorial materials and the worked example were prepared with Codex at the author's request. Contact info@brenev.com. Source books and corpus remain CC BY 4.0, with helper code under its stated MIT licence.
