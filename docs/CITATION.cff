@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 type: dataset
-title: 'Brenev open books: an attributed corpus of 54 editions in six languages'
-message: 'Cite the exact language-edition DOI where assigned; for Chinese editions
-  cite their source URL and release. Credit Eudgene Brenev and Mira Veyran (MIRA;
-  AI coauthor / AI persona). Contact: info@brenev.com.'
+title: 'Brenev open books: an attributed corpus of 72 editions in six languages'
+message: 'Cite the exact language-edition DOI where assigned; otherwise cite the exact
+  source URL and release. Credit Eudgene Brenev and Mira Veyran (MIRA; AI coauthor
+  / AI persona). Contact: info@brenev.com.'
 authors:
 - given-names: Eudgene
   family-names: Brenev
@@ -18,16 +18,14 @@ contact:
   website: https://brenev.com/contacts.html
 url: https://github.com/eudgenebrenev/brenev-books
 repository: https://huggingface.co/datasets/Brenev/brenev-books
-version: 2026-11-29.1
+version: 2026-12-10.2
 license: CC-BY-4.0
 license-url: https://creativecommons.org/licenses/by/4.0/
-abstract: Nine author-published books in Russian, English, Spanish, Japanese, Korean
-  and Simplified Chinese. The corpus preserves 45 existing edition DOI records and
-  adds nine Chinese editions whose DOIs have not been assigned. Original source fields,
-  mathematical structures, attribution, AI role and author contact are preserved for
-  reading, research, retrieval and AI reuse under CC BY 4.0. Third-party materials
-  retain their rights; selected helper and companion code is MIT. This collection
-  record does not assert a new collection DOI or independent peer review.
+abstract: Twelve author-published books in six languages, preserving the previous
+  54 editions and adding 18 editions about public policy, geometry and quantum physics
+  for children. Full text, source hashes, mathematical structures, author/AI roles,
+  public contact and CC BY 4.0 are retained. Third-party rights remain. No new collection
+  DOI or peer review is asserted.
 keywords:
 - open books
 - multilingual corpus

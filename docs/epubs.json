@@ -3,8 +3,8 @@
   "created_utc": "2026-11-28T00:23:53.741779+00:00",
   "epub_conversion_release": "MIXED_SEE_EACH_RECORD",
   "source_digital_release": "MIXED_SEE_EACH_RECORD",
-  "works": 9,
-  "editions": 54,
+  "works": 12,
+  "editions": 72,
   "languages": [
     "ru",
     "en",
@@ -18,7 +18,7 @@
     "url": "https://brenev.com/contacts.html"
   },
   "license": "CC-BY-4.0",
-  "doi_note": "The original 45 DOI values identify their exact source language editions. Nine Chinese-edition DOI values are unassigned; use their source URL and release. EPUB is an additional format, not a new DOI.",
+  "doi_note": "45 previous edition DOIs are retained. The nine previous Chinese editions and all 18 new editions have no DOI asserted by this EPUB conversion. Cite each exact edition URL and release.",
   "records": [
     {
       "edition_key": "k-ru",
@@ -1693,6 +1693,402 @@
         "errors": 0,
         "warnings": 0
       }
+    },
+    {
+      "edition_key": "a-ru",
+      "title": "Атлас государственной политики в эпоху искусственного интеллекта",
+      "language": "ru",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ru-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ru-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/ru/books/a/full.html",
+      "source_doi": null,
+      "epub_bytes": 60683590,
+      "epub_sha256": "f1fd61f900143f3fc4f703c869f169362a1c065c9d98ec5b8c56a2fed99eda32",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "a-en",
+      "title": "Atlas of Public Policy in the Age of Artificial Intelligence",
+      "language": "en",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-en-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-en-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/en/books/a/full.html",
+      "source_doi": null,
+      "epub_bytes": 56904910,
+      "epub_sha256": "d544c06765fe27b682412d79aff6a5effa19acd00c1ee35362fe866a0797718d",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "a-es",
+      "title": "Atlas de políticas públicas en la era de la inteligencia artificial",
+      "language": "es",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-es-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-es-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/es/books/a/full.html",
+      "source_doi": null,
+      "epub_bytes": 57924732,
+      "epub_sha256": "a02e7c6a18a1e38a75df722851a78699d8498f4e5f2047c2cb0885fc566a3518",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "a-ja",
+      "title": "人工知能時代の公共政策アトラス",
+      "language": "ja",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ja-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ja-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/ja/books/a/full.html",
+      "source_doi": null,
+      "epub_bytes": 55634501,
+      "epub_sha256": "121beac1cea293b362d2fe1642418585ec2e85407c19a5bdfd6681357478bf8f",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "a-ko",
+      "title": "인공지능 시대의 공공정책 아틀라스",
+      "language": "ko",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ko-2026-12-10-2.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ko-2026-12-10-2.epub",
+      "source_url": "https://brenev.com/ko/books/a/full.html",
+      "source_doi": null,
+      "epub_bytes": 53000385,
+      "epub_sha256": "56e54bef37a223b5bc87f0a3cc353b0a5ddd875848296ef9c121e945bdcc138c",
+      "source_digital_release": "2026-12-10.2",
+      "epub_conversion_release": "2026-12-10.2",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "a-zh",
+      "title": "人工智能时代公共政策图集",
+      "language": "zh",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-zh-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-zh-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/zh/books/a/full.html",
+      "source_doi": null,
+      "epub_bytes": 54256737,
+      "epub_sha256": "c5b7043017d6101fbf83bff1347608dce1e28a92cc954119d6c78c93fa9f0a5b",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "g-ru",
+      "title": "Геометрия невидимого",
+      "language": "ru",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ru-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ru-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/ru/books/g/full.html",
+      "source_doi": null,
+      "epub_bytes": 10314741,
+      "epub_sha256": "7a2334e017d35b4d68dee2c56323526643864c185989da39637d4087053d6df3",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "g-en",
+      "title": "The Geometry of the Unseen",
+      "language": "en",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-en-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-en-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/en/books/g/full.html",
+      "source_doi": null,
+      "epub_bytes": 7022383,
+      "epub_sha256": "42f19a83f36ca4d2d2cbcc5d4e359380a1af8b11fa6d541e5c23af292a5955d0",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "g-es",
+      "title": "La geometría de lo invisible",
+      "language": "es",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-es-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-es-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/es/books/g/full.html",
+      "source_doi": null,
+      "epub_bytes": 7184970,
+      "epub_sha256": "958ac73ff43f2090c7fb4068f9a7a1c668a3597dbb7ed2f681fddfd007e92960",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "g-ja",
+      "title": "見えないものの幾何学",
+      "language": "ja",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ja-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ja-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/ja/books/g/full.html",
+      "source_doi": null,
+      "epub_bytes": 6775052,
+      "epub_sha256": "eba40d097152986b533780ec05dd770738bf4a5582bf4d651be59d83dae597ae",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "g-ko",
+      "title": "보이지 않는 것의 기하학",
+      "language": "ko",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ko-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ko-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/ko/books/g/full.html",
+      "source_doi": null,
+      "epub_bytes": 6465140,
+      "epub_sha256": "7115cc6a648cba30799e32c40a54aa04c328bf93d3c6448a61b81ce9e913e67c",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "g-zh",
+      "title": "看不见的几何",
+      "language": "zh",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-zh-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-zh-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/zh/books/g/full.html",
+      "source_doi": null,
+      "epub_bytes": 6628104,
+      "epub_sha256": "ffeed2d0d6f8f101963100f2683258fe3c7b3a66293cf865c563e011bb9715ee",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "c-ru",
+      "title": "Квантовая физика для самых маленьких",
+      "language": "ru",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ru-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ru-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/ru/books/c/full.html",
+      "source_doi": null,
+      "epub_bytes": 9932649,
+      "epub_sha256": "49a247144a150e1d80ff4ed2d2d6306ea0a21becd764176df7c9497c3a2b7179",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "c-en",
+      "title": "Quantum Physics for Little Explorers",
+      "language": "en",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-en-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-en-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/en/books/c/full.html",
+      "source_doi": null,
+      "epub_bytes": 13883503,
+      "epub_sha256": "61bbffba0723b3b16d8de1ed2d36c8e5f848b9c297ed039aee11e13879fe7fa5",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "c-es",
+      "title": "Física cuántica para los más pequeños",
+      "language": "es",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-es-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-es-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/es/books/c/full.html",
+      "source_doi": null,
+      "epub_bytes": 14413985,
+      "epub_sha256": "65ab5ea10ebf19abf6cd7bf0254e3e711b55a9cd39b9876f934928d4171d47fe",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "c-ja",
+      "title": "こどものための はじめての量子物理",
+      "language": "ja",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ja-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ja-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/ja/books/c/full.html",
+      "source_doi": null,
+      "epub_bytes": 13620435,
+      "epub_sha256": "3f04198846cb21c7b5ce3d8da006afd9c818ca364aecca3aecd7836b35d29f41",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "c-ko",
+      "title": "어린이를 위한 양자 물리학",
+      "language": "ko",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ko-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ko-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/ko/books/c/full.html",
+      "source_doi": null,
+      "epub_bytes": 12961401,
+      "epub_sha256": "3dbc2ea38458a512bb50d9eaab06ef6e0e1a5eb0dc04422ca4b083252da98622",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
+    },
+    {
+      "edition_key": "c-zh",
+      "title": "给孩子的量子物理",
+      "language": "zh",
+      "authors": [
+        "Evgeny Brenev / Eudgene Brenev",
+        "Mira Veyran (AI coauthor / AI persona)"
+      ],
+      "epub_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-zh-2026-12-10-1.epub",
+      "download_url": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-zh-2026-12-10-1.epub",
+      "source_url": "https://brenev.com/zh/books/c/full.html",
+      "source_doi": null,
+      "epub_bytes": 12980610,
+      "epub_sha256": "ed5dd5d19a57b0a758db406d16c0af00e00d6ff6e46b276dfbc73c6cd834d55d",
+      "source_digital_release": "2026-12-10.1",
+      "epub_conversion_release": "2026-12-10.1",
+      "license": "CC-BY-4.0",
+      "contact": {
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      }
     }
   ],
   "metadata_revision": "2026-11-29.2",
@@ -1703,5 +2099,6 @@
   "epub_conversion_releases": [
     "2026-11-28.1",
     "2026-11-29.1"
-  ]
+  ],
+  "pending": []
 }

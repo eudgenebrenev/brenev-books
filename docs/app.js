@@ -7,7 +7,7 @@ const cached=new Map();
 const languages={en:'English',ru:'Русский',es:'Español',ja:'日本語',ko:'한국어',zh:'简体中文'};
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 function link(url,label){const n=el('a',label);const parsed=new URL(url);if(!['https:','mailto:'].includes(parsed.protocol))throw new Error('Invalid source link.');n.href=parsed.href;if(parsed.protocol==='https:'){n.target='_blank';n.rel='noopener';}return n;}
-function sourceLinks(edition,section){const box=el('div',undefined,'link-row');box.append(link(section?.source_url||edition.links.full_text_html,'Read original HTML'),link(edition.links.github_pdf,'PDF'));if(edition.links.doi)box.append(link(edition.links.doi,'Edition DOI'));else box.append(el('span','Chinese edition DOI not yet assigned','hint'));if(edition.links.epub||edition.links.github_epub)box.append(link(edition.links.epub||edition.links.github_epub,'EPUB'));if(edition.links.openalex)box.append(link(edition.links.openalex,'OpenAlex'));return box;}
+function sourceLinks(edition,section){const box=el('div',undefined,'link-row');box.append(link(section?.source_url||edition.links.full_text_html,'Read original HTML'),link(edition.links.github_pdf,'PDF'));if(edition.links.doi)box.append(link(edition.links.doi,'Edition DOI'));else box.append(el('span','No DOI assigned; cite this edition’s source URL','hint'));if(edition.links.epub||edition.links.github_epub)box.append(link(edition.links.epub||edition.links.github_epub,'EPUB'));if(edition.links.openalex)box.append(link(edition.links.openalex,'OpenAlex'));return box;}
 async function loadLanguage(language){
   if(cached.has(language))return cached.get(language);
   const promise=(async()=>{
@@ -75,7 +75,7 @@ $('export').addEventListener('click',()=>{
 });
 try{
   const response=await fetch('catalog.json',{credentials:'omit'});if(!response.ok)throw new Error('The edition catalogue could not be loaded.');catalogue=await response.json();
-  if(catalogue.records.length!==54)throw new Error('The edition catalogue is incomplete.');
+  if(catalogue.records.length!==catalogue.editions)throw new Error('The edition catalogue is incomplete.');
   for(const row of catalogue.records.filter(r=>r.language==='en'))$('book').add(new Option(row.title,row.book_id));
   const params=new URLSearchParams(location.hash.slice(1));
   if(params.get('language')==='all'||Object.hasOwn(HASHES,params.get('language')))$('language').value=params.get('language');

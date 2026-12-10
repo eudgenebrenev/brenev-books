@@ -1,10 +1,10 @@
 {
   "schema": "brenev.public-book-catalog.v1",
-  "metadata_updated": "2026-11-29",
-  "metadata_revision": "2026-11-29.2",
-  "digital_release": "2026-11-29.1",
-  "works": 9,
-  "editions": 54,
+  "metadata_updated": "2026-12-10",
+  "metadata_revision": "2026-12-10.2",
+  "digital_release": "2026-12-10.2",
+  "works": 12,
+  "editions": 72,
   "languages": [
     "ru",
     "en",
@@ -5647,6 +5647,1512 @@
         "source_digital_release": "2026-11-29.1",
         "source_doi": null
       }
+    },
+    {
+      "book_id": "a",
+      "work_id": "urn:brenev:book:a",
+      "edition_id": "urn:brenev:edition:a:ru:4bbd87235ba80f7f",
+      "title": "Атлас государственной политики в эпоху искусственного интеллекта",
+      "language": "ru",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Евгений Бренев",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Мира Вейран"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "Атлас предлагает связать государственную политику с наблюдаемыми результатами. Главы охватывают макроэкономику, переходы между профессиями, доходы, научное развитие, отраслевые решения и международную координацию. Иллюстрации и учебные расчёты помогают сравнивать сценарии и проверять, когда стоит изменить курс.",
+      "subject_keywords": [
+        "AI governance",
+        "public policy",
+        "labor transitions",
+        "public services",
+        "economic policy",
+        "technology transition"
+      ],
+      "genres": [
+        "public policy",
+        "AI governance",
+        "policy atlas"
+      ],
+      "original_pdf_pages": 790,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/ru/a/Atlas_RU.pdf",
+          "bytes": 12717890,
+          "sha256": "6f1e27bc30be1f9cd1676abda3ab6a30857670bd62df6f3ec72a365df0b748d6"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/ru/a/Atlas_RU.docx",
+          "bytes": 22133155,
+          "sha256": "4bbd87235ba80f7fc50432d529b1f28594fedb23543d3750b630ec3903708f11"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/ru/books/a/",
+        "full_text_html": "https://brenev.com/ru/books/a/full.html",
+        "full_text_txt": "https://brenev.com/ru/books/a/full.txt",
+        "structured_text_jsonl": "https://brenev.com/ru/books/a/full.jsonl",
+        "metadata": "https://brenev.com/ru/books/a/metadata.json",
+        "citation_bibtex": "https://brenev.com/ru/books/a/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ru-source.pdf",
+        "github_docx": "https://brenev.com/downloads/ru/a/Atlas_RU.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ru.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ru&book=a&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ru-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 120
+    },
+    {
+      "book_id": "a",
+      "work_id": "urn:brenev:book:a",
+      "edition_id": "urn:brenev:edition:a:en:f68d0bc177d28242",
+      "title": "Atlas of Public Policy in the Age of Artificial Intelligence",
+      "language": "en",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "The atlas connects public choices with measurable outcomes. It covers macroeconomic trade-offs, career transitions, income, research, industrial policy and international cooperation. Illustrations and teaching calculations help compare scenarios and identify when policy needs to change.",
+      "subject_keywords": [
+        "AI governance",
+        "public policy",
+        "labor transitions",
+        "public services",
+        "economic policy",
+        "technology transition"
+      ],
+      "genres": [
+        "public policy",
+        "AI governance",
+        "policy atlas"
+      ],
+      "original_pdf_pages": 723,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/en/a/Atlas_EN.pdf",
+          "bytes": 11569334,
+          "sha256": "f7cce620d68fdcd81f098c71eab5d7389fbb3d6591d311ed9cef10d23673ec34"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/en/a/Atlas_EN.docx",
+          "bytes": 20778623,
+          "sha256": "f68d0bc177d2824263e5e56d94d32cf5fd980cc914b1a9cca44484590f63b703"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/en/books/a/",
+        "full_text_html": "https://brenev.com/en/books/a/full.html",
+        "full_text_txt": "https://brenev.com/en/books/a/full.txt",
+        "structured_text_jsonl": "https://brenev.com/en/books/a/full.jsonl",
+        "metadata": "https://brenev.com/en/books/a/metadata.json",
+        "citation_bibtex": "https://brenev.com/en/books/a/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-en-source.pdf",
+        "github_docx": "https://brenev.com/downloads/en/a/Atlas_EN.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-en.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=en&book=a&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-en-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 120
+    },
+    {
+      "book_id": "a",
+      "work_id": "urn:brenev:book:a",
+      "edition_id": "urn:brenev:edition:a:es:33580ef15af7e048",
+      "title": "Atlas de políticas públicas en la era de la inteligencia artificial",
+      "language": "es",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "El atlas vincula las decisiones públicas con resultados medibles. Examina la macroeconomía, las transiciones profesionales, los ingresos, la investigación, la política industrial y la cooperación internacional. Las ilustraciones y los cálculos didácticos permiten comparar escenarios y revisar las decisiones.",
+      "subject_keywords": [
+        "AI governance",
+        "public policy",
+        "labor transitions",
+        "public services",
+        "economic policy",
+        "technology transition"
+      ],
+      "genres": [
+        "public policy",
+        "AI governance",
+        "policy atlas"
+      ],
+      "original_pdf_pages": 781,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/es/a/Atlas_ES.pdf",
+          "bytes": 12998560,
+          "sha256": "b0d421a656f37d0aa692aa1be01348030d04905f34d933959d7fe3cd49e14658"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/es/a/Atlas_ES.docx",
+          "bytes": 21031383,
+          "sha256": "33580ef15af7e0484793be3943ab936191420977e63955b088d98fa217f2633d"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/es/books/a/",
+        "full_text_html": "https://brenev.com/es/books/a/full.html",
+        "full_text_txt": "https://brenev.com/es/books/a/full.txt",
+        "structured_text_jsonl": "https://brenev.com/es/books/a/full.jsonl",
+        "metadata": "https://brenev.com/es/books/a/metadata.json",
+        "citation_bibtex": "https://brenev.com/es/books/a/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-es-source.pdf",
+        "github_docx": "https://brenev.com/downloads/es/a/Atlas_ES.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-es.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=es&book=a&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-es-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 120
+    },
+    {
+      "book_id": "a",
+      "work_id": "urn:brenev:book:a",
+      "edition_id": "urn:brenev:edition:a:ja:d4b0f132f3c41fd5",
+      "title": "人工知能時代の公共政策アトラス",
+      "language": "ja",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "公共の意思決定を測定可能な成果に結びつけます。マクロ経済、職業の移行、所得、研究開発、産業政策、国際協力を扱い、図解と学習用の計算を通してシナリオの比較と政策の見直しを考えます。",
+      "subject_keywords": [
+        "AI governance",
+        "public policy",
+        "labor transitions",
+        "public services",
+        "economic policy",
+        "technology transition"
+      ],
+      "genres": [
+        "public policy",
+        "AI governance",
+        "policy atlas"
+      ],
+      "original_pdf_pages": 607,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/ja/a/Atlas_JA.pdf",
+          "bytes": 8826762,
+          "sha256": "cadda22adff186e574ecf7083d704704752b93aa00b72bc26b54967e3eb9e87d"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/ja/a/Atlas_JA.docx",
+          "bytes": 21162119,
+          "sha256": "d4b0f132f3c41fd5a8b0ce54d022cbbc235eab34b06f6ff04b80cb9eb092d493"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/ja/books/a/",
+        "full_text_html": "https://brenev.com/ja/books/a/full.html",
+        "full_text_txt": "https://brenev.com/ja/books/a/full.txt",
+        "structured_text_jsonl": "https://brenev.com/ja/books/a/full.jsonl",
+        "metadata": "https://brenev.com/ja/books/a/metadata.json",
+        "citation_bibtex": "https://brenev.com/ja/books/a/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ja-source.pdf",
+        "github_docx": "https://brenev.com/downloads/ja/a/Atlas_JA.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ja.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ja&book=a&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ja-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 120
+    },
+    {
+      "book_id": "a",
+      "work_id": "urn:brenev:book:a",
+      "edition_id": "urn:brenev:edition:a:ko:1ff2e14288ec2e22",
+      "title": "인공지능 시대의 공공정책 아틀라스",
+      "language": "ko",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.2",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "정책 선택을 측정 가능한 결과와 연결합니다. 거시경제, 직업 전환, 소득, 과학 연구, 산업정책, 국제 협력을 다룹니다. 도표와 학습용 계산을 통해 시나리오를 비교하고 정책을 조정할 시점을 검토합니다.",
+      "subject_keywords": [
+        "AI governance",
+        "public policy",
+        "labor transitions",
+        "public services",
+        "economic policy",
+        "technology transition"
+      ],
+      "genres": [
+        "public policy",
+        "AI governance",
+        "policy atlas"
+      ],
+      "original_pdf_pages": 725,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/ko/a/Atlas_KO.pdf",
+          "bytes": 9330394,
+          "sha256": "5835f9d3bc4ee5da98b1795ed740284e4580039912291dcae0979ec9084063b3"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/ko/a/Atlas_KO.docx",
+          "bytes": 20207730,
+          "sha256": "1ff2e14288ec2e22283ca28c7b25a9483adf87297994fe156d25a07bf0510b91"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/ko/books/a/",
+        "full_text_html": "https://brenev.com/ko/books/a/full.html",
+        "full_text_txt": "https://brenev.com/ko/books/a/full.txt",
+        "structured_text_jsonl": "https://brenev.com/ko/books/a/full.jsonl",
+        "metadata": "https://brenev.com/ko/books/a/metadata.json",
+        "citation_bibtex": "https://brenev.com/ko/books/a/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ko-source.pdf",
+        "github_docx": "https://brenev.com/downloads/ko/a/Atlas_KO.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ko.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ko&book=a&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ko-2026-12-10-2.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 120
+    },
+    {
+      "book_id": "a",
+      "work_id": "urn:brenev:book:a",
+      "edition_id": "urn:brenev:edition:a:zh:5948b6f49e44f81b",
+      "title": "人工智能时代公共政策图集",
+      "language": "zh",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "本书把公共决策与可衡量的结果联系起来，讨论宏观经济、职业转型、收入、科研、产业政策和国际合作。通过图表与教学计算比较不同情景，并判断何时需要调整政策。",
+      "subject_keywords": [
+        "AI governance",
+        "public policy",
+        "labor transitions",
+        "public services",
+        "economic policy",
+        "technology transition"
+      ],
+      "genres": [
+        "public policy",
+        "AI governance",
+        "policy atlas"
+      ],
+      "original_pdf_pages": 494,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/a/Atlas_ZH.pdf",
+          "bytes": 7492144,
+          "sha256": "a3e39ee825a7de973d2214e54caad631790701f16cbdf5978cf09e41a8f072ce"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/a/Atlas_ZH.docx",
+          "bytes": 20590295,
+          "sha256": "5948b6f49e44f81bdf5774fea4aafe1f9d38e93c9dacd63efeb87c5e67ea21a5"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/a/",
+        "full_text_html": "https://brenev.com/zh/books/a/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/a/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/a/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/a/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/a/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-zh-source.pdf",
+        "github_docx": "https://brenev.com/downloads/zh/a/Atlas_ZH.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-zh.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=a&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-zh-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 120
+    },
+    {
+      "book_id": "g",
+      "work_id": "urn:brenev:book:g",
+      "edition_id": "urn:brenev:edition:g:ru:ecd0e9347c84e66f",
+      "title": "Геометрия невидимого",
+      "language": "ru",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Евгений Бренев",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Мира Вейран"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "Что может узнать о геометрии наблюдатель внутри мира? Книга разбирает сечения, проекции и отклики пробников, сравнивает модели с дополнительными направлениями и показывает, какие различия доступны измерению.",
+      "subject_keywords": [
+        "multidimensional geometry",
+        "internal observer",
+        "compact dimensions",
+        "observation maps",
+        "inverse problems"
+      ],
+      "genres": [
+        "physics models",
+        "geometry",
+        "inverse problems"
+      ],
+      "original_pdf_pages": 139,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/ru/g/Geometriya_nevidimogo_Book_II.pdf",
+          "bytes": 4111886,
+          "sha256": "6763d717f4deca25230464a7d3870c3ad8ea4cd3d54ab98376e71bf0193f100b"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/ru/g/Geometriya_nevidimogo_Book_II.docx",
+          "bytes": 7203107,
+          "sha256": "ecd0e9347c84e66f2e9f6b1081029a5c40ed3c78a73b58930fdbcd7b029a69d7"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/ru/books/g/",
+        "full_text_html": "https://brenev.com/ru/books/g/full.html",
+        "full_text_txt": "https://brenev.com/ru/books/g/full.txt",
+        "structured_text_jsonl": "https://brenev.com/ru/books/g/full.jsonl",
+        "metadata": "https://brenev.com/ru/books/g/metadata.json",
+        "citation_bibtex": "https://brenev.com/ru/books/g/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ru-source.pdf",
+        "github_docx": "https://brenev.com/downloads/ru/g/Geometriya_nevidimogo_Book_II.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ru.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ru&book=g&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ru-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 36
+    },
+    {
+      "book_id": "g",
+      "work_id": "urn:brenev:book:g",
+      "edition_id": "urn:brenev:edition:g:en:d288f5086111a153",
+      "title": "The Geometry of the Unseen",
+      "language": "en",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "What can an observer infer about the geometry of a world from inside it? Sections, projections and probe responses provide ways to compare models with extra directions and identify observational limits.",
+      "subject_keywords": [
+        "multidimensional geometry",
+        "internal observer",
+        "compact dimensions",
+        "observation maps",
+        "inverse problems"
+      ],
+      "genres": [
+        "physics models",
+        "geometry",
+        "inverse problems"
+      ],
+      "original_pdf_pages": 122,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/en/g/Volume_II_EN.pdf",
+          "bytes": 3882714,
+          "sha256": "6db767b589de11932ba780925cc0e2b34058ed25692c4675c732506ab047afdc"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/en/g/Volume_II_EN.docx",
+          "bytes": 4950526,
+          "sha256": "d288f5086111a153726452f91640b56e601b705f67f420b47bcd0f341e3e2597"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/en/books/g/",
+        "full_text_html": "https://brenev.com/en/books/g/full.html",
+        "full_text_txt": "https://brenev.com/en/books/g/full.txt",
+        "structured_text_jsonl": "https://brenev.com/en/books/g/full.jsonl",
+        "metadata": "https://brenev.com/en/books/g/metadata.json",
+        "citation_bibtex": "https://brenev.com/en/books/g/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-en-source.pdf",
+        "github_docx": "https://brenev.com/downloads/en/g/Volume_II_EN.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-en.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=en&book=g&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-en-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 36
+    },
+    {
+      "book_id": "g",
+      "work_id": "urn:brenev:book:g",
+      "edition_id": "urn:brenev:edition:g:es:4c281be906b3a455",
+      "title": "La geometría de lo invisible",
+      "language": "es",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "El libro examina qué geometría puede inferir un observador dentro de su propio mundo. Los cortes, las proyecciones y las respuestas de las sondas permiten comparar modelos y reconocer límites de observación.",
+      "subject_keywords": [
+        "multidimensional geometry",
+        "internal observer",
+        "compact dimensions",
+        "observation maps",
+        "inverse problems"
+      ],
+      "genres": [
+        "physics models",
+        "geometry",
+        "inverse problems"
+      ],
+      "original_pdf_pages": 136,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/es/g/Volume_II_ES.pdf",
+          "bytes": 4029926,
+          "sha256": "772feab4d758b4ff71a0d6aa67da0709d22933dcc46032f254277abaf8c6ecee"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/es/g/Volume_II_ES.docx",
+          "bytes": 5086759,
+          "sha256": "4c281be906b3a4551b1eec63b0e1e167461dd056d7c4ccbca80c2532e19b12df"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/es/books/g/",
+        "full_text_html": "https://brenev.com/es/books/g/full.html",
+        "full_text_txt": "https://brenev.com/es/books/g/full.txt",
+        "structured_text_jsonl": "https://brenev.com/es/books/g/full.jsonl",
+        "metadata": "https://brenev.com/es/books/g/metadata.json",
+        "citation_bibtex": "https://brenev.com/es/books/g/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-es-source.pdf",
+        "github_docx": "https://brenev.com/downloads/es/g/Volume_II_ES.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-es.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=es&book=g&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-es-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 36
+    },
+    {
+      "book_id": "g",
+      "work_id": "urn:brenev:book:g",
+      "edition_id": "urn:brenev:edition:g:ja:76ca3b83a9af18ca",
+      "title": "見えないものの幾何学",
+      "language": "ja",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "世界の内側にいる観測者は、その幾何学について何が分かるのでしょうか。断面、射影、探針への応答を用いて、多次元モデルを比較し、観測によって区別できる範囲を考えます。",
+      "subject_keywords": [
+        "multidimensional geometry",
+        "internal observer",
+        "compact dimensions",
+        "observation maps",
+        "inverse problems"
+      ],
+      "genres": [
+        "physics models",
+        "geometry",
+        "inverse problems"
+      ],
+      "original_pdf_pages": 127,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/ja/g/Volume_II_JA.pdf",
+          "bytes": 4092057,
+          "sha256": "2db34e58ccc2b5b803454267486ad5e7b04581e560434bf9f3399db56e8d109f"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/ja/g/Volume_II_JA.docx",
+          "bytes": 4834508,
+          "sha256": "76ca3b83a9af18ca43051dcc3cf9b9616b0dafd10277febdde9706c6b9e1c8f6"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/ja/books/g/",
+        "full_text_html": "https://brenev.com/ja/books/g/full.html",
+        "full_text_txt": "https://brenev.com/ja/books/g/full.txt",
+        "structured_text_jsonl": "https://brenev.com/ja/books/g/full.jsonl",
+        "metadata": "https://brenev.com/ja/books/g/metadata.json",
+        "citation_bibtex": "https://brenev.com/ja/books/g/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ja-source.pdf",
+        "github_docx": "https://brenev.com/downloads/ja/g/Volume_II_JA.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ja.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ja&book=g&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ja-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 36
+    },
+    {
+      "book_id": "g",
+      "work_id": "urn:brenev:book:g",
+      "edition_id": "urn:brenev:edition:g:ko:edc590051679ef9c",
+      "title": "보이지 않는 것의 기하학",
+      "language": "ko",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "세계 내부에 있는 관측자는 그 세계의 기하학을 얼마나 알아낼 수 있을까요? 단면, 사영, 탐침의 응답으로 여러 모형을 비교하고 관측으로 구별할 수 있는 범위를 살핍니다.",
+      "subject_keywords": [
+        "multidimensional geometry",
+        "internal observer",
+        "compact dimensions",
+        "observation maps",
+        "inverse problems"
+      ],
+      "genres": [
+        "physics models",
+        "geometry",
+        "inverse problems"
+      ],
+      "original_pdf_pages": 166,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/ko/g/Volume_II_KO.pdf",
+          "bytes": 4227520,
+          "sha256": "f7d322280111a06e38a842d152970590e9bb08e20b750b394f8c8be5ea98056a"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/ko/g/Volume_II_KO.docx",
+          "bytes": 4604622,
+          "sha256": "edc590051679ef9c85fc054e4422d8ddf75c412ad548cf98f7115b4e7231baa3"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/ko/books/g/",
+        "full_text_html": "https://brenev.com/ko/books/g/full.html",
+        "full_text_txt": "https://brenev.com/ko/books/g/full.txt",
+        "structured_text_jsonl": "https://brenev.com/ko/books/g/full.jsonl",
+        "metadata": "https://brenev.com/ko/books/g/metadata.json",
+        "citation_bibtex": "https://brenev.com/ko/books/g/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ko-source.pdf",
+        "github_docx": "https://brenev.com/downloads/ko/g/Volume_II_KO.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ko.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ko&book=g&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ko-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 36
+    },
+    {
+      "book_id": "g",
+      "work_id": "urn:brenev:book:g",
+      "edition_id": "urn:brenev:edition:g:zh:fcd44a6cf333030a",
+      "title": "看不见的几何",
+      "language": "zh",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "身处世界内部的观察者能了解多少关于这个世界的几何信息？本书通过截面、投影以及探针的响应比较多维模型，讨论观测能够区分哪些情形。",
+      "subject_keywords": [
+        "multidimensional geometry",
+        "internal observer",
+        "compact dimensions",
+        "observation maps",
+        "inverse problems"
+      ],
+      "genres": [
+        "physics models",
+        "geometry",
+        "inverse problems"
+      ],
+      "original_pdf_pages": 112,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/g/Volume_II_ZH.pdf",
+          "bytes": 3826625,
+          "sha256": "a2e40af2d010bad85eed82e780863a7ebe1c61bdd2b8003c71fdf5e09911d629"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/g/Volume_II_ZH.docx",
+          "bytes": 4725762,
+          "sha256": "fcd44a6cf333030af7a60d11e4bb5a4ce9c07a2bb213dd3eba876bdaf6b22d0d"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/g/",
+        "full_text_html": "https://brenev.com/zh/books/g/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/g/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/g/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/g/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/g/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-zh-source.pdf",
+        "github_docx": "https://brenev.com/downloads/zh/g/Volume_II_ZH.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-zh.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=g&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-zh-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 36
+    },
+    {
+      "book_id": "c",
+      "work_id": "urn:brenev:book:c",
+      "edition_id": "urn:brenev:edition:c:ru:b0cc4fe920ff1da6",
+      "title": "Квантовая физика для самых маленьких",
+      "language": "ru",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Евгений Бренев",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Мира Вейран"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "Вопросы о светящихся наклейках, радуге и составе вещества ведут к разговору о частицах и квантовых правилах. Книга предлагает простые наблюдения и опыты, а также объясняет, как проверяют идеи в лаборатории.",
+      "subject_keywords": [
+        "quantum physics for children",
+        "light",
+        "atoms",
+        "waves",
+        "probability",
+        "science experiments"
+      ],
+      "genres": [
+        "children's science",
+        "quantum physics introduction",
+        "illustrated experiments"
+      ],
+      "original_pdf_pages": 146,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/ru/c/%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%BC%D1%8B%D1%85_%D0%BC%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D1%85.pdf",
+          "bytes": 3095002,
+          "sha256": "94f0eac10a92d04594b0444617b129a3bb1db170c453a36908614a6f2035e824"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/ru/c/%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%BC%D1%8B%D1%85_%D0%BC%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D1%85.docx",
+          "bytes": 5897726,
+          "sha256": "b0cc4fe920ff1da622257316480c1896f09c68ad7bcd01a26b4ecf030dd78f27"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/ru/books/c/",
+        "full_text_html": "https://brenev.com/ru/books/c/full.html",
+        "full_text_txt": "https://brenev.com/ru/books/c/full.txt",
+        "structured_text_jsonl": "https://brenev.com/ru/books/c/full.jsonl",
+        "metadata": "https://brenev.com/ru/books/c/metadata.json",
+        "citation_bibtex": "https://brenev.com/ru/books/c/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ru-source.pdf",
+        "github_docx": "https://brenev.com/downloads/ru/c/%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%BC%D1%8B%D1%85_%D0%BC%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D1%85.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ru.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ru&book=c&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ru-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 41
+    },
+    {
+      "book_id": "c",
+      "work_id": "urn:brenev:book:c",
+      "edition_id": "urn:brenev:edition:c:en:80e2a2b4dde48f93",
+      "title": "Quantum Physics for Little Explorers",
+      "language": "en",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "Questions about glowing stickers, rainbows and what matter is made of lead into particles and quantum rules. The book invites readers to observe, try activities and see how scientists test ideas in a laboratory.",
+      "subject_keywords": [
+        "quantum physics for children",
+        "light",
+        "atoms",
+        "waves",
+        "probability",
+        "science experiments"
+      ],
+      "genres": [
+        "children's science",
+        "quantum physics introduction",
+        "illustrated experiments"
+      ],
+      "original_pdf_pages": 146,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/en/c/Quantum_Physics_for_Little_Explorers.pdf",
+          "bytes": 4249022,
+          "sha256": "acabcfc6f1923861b939914b071ad50c6c0e22a5a4843593b11b81f8cf1fd69a"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/en/c/Quantum_Physics_for_Little_Explorers.docx",
+          "bytes": 7862118,
+          "sha256": "80e2a2b4dde48f93653f10eddda3641502d70992a18aff4b28c9cd90ba806e6b"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/en/books/c/",
+        "full_text_html": "https://brenev.com/en/books/c/full.html",
+        "full_text_txt": "https://brenev.com/en/books/c/full.txt",
+        "structured_text_jsonl": "https://brenev.com/en/books/c/full.jsonl",
+        "metadata": "https://brenev.com/en/books/c/metadata.json",
+        "citation_bibtex": "https://brenev.com/en/books/c/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-en-source.pdf",
+        "github_docx": "https://brenev.com/downloads/en/c/Quantum_Physics_for_Little_Explorers.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-en.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=en&book=c&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-en-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 41
+    },
+    {
+      "book_id": "c",
+      "work_id": "urn:brenev:book:c",
+      "edition_id": "urn:brenev:edition:c:es:6adffbc405742151",
+      "title": "Física cuántica para los más pequeños",
+      "language": "es",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "Preguntas sobre pegatinas luminosas, arcoíris y la composición de la materia acercan al lector a las partículas y las reglas cuánticas. El libro propone actividades y muestra cómo se ponen a prueba las ideas en el laboratorio.",
+      "subject_keywords": [
+        "quantum physics for children",
+        "light",
+        "atoms",
+        "waves",
+        "probability",
+        "science experiments"
+      ],
+      "genres": [
+        "children's science",
+        "quantum physics introduction",
+        "illustrated experiments"
+      ],
+      "original_pdf_pages": 146,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/es/c/Fisica_cuantica_para_ninos.pdf",
+          "bytes": 4364156,
+          "sha256": "3758dab0315734704632ff993eda3a4702f1edb74a5e3fbcc4e9202bebeca191"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/es/c/Fisica_cuantica_para_ninos.docx",
+          "bytes": 7972049,
+          "sha256": "6adffbc40574215104657f35433feecf1141cf66dcb76f9119c538740ed9a175"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/es/books/c/",
+        "full_text_html": "https://brenev.com/es/books/c/full.html",
+        "full_text_txt": "https://brenev.com/es/books/c/full.txt",
+        "structured_text_jsonl": "https://brenev.com/es/books/c/full.jsonl",
+        "metadata": "https://brenev.com/es/books/c/metadata.json",
+        "citation_bibtex": "https://brenev.com/es/books/c/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-es-source.pdf",
+        "github_docx": "https://brenev.com/downloads/es/c/Fisica_cuantica_para_ninos.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-es.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=es&book=c&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-es-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 41
+    },
+    {
+      "book_id": "c",
+      "work_id": "urn:brenev:book:c",
+      "edition_id": "urn:brenev:edition:c:ja:ab1165f4b5871d66",
+      "title": "こどものための はじめての量子物理",
+      "language": "ja",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "光るシールや虹、物質の成り立ちをきっかけに、粒子と量子のルールを考えます。身近な観察や実験を試し、研究室ではどのように仮説を確かめるかを見ていきます。",
+      "subject_keywords": [
+        "quantum physics for children",
+        "light",
+        "atoms",
+        "waves",
+        "probability",
+        "science experiments"
+      ],
+      "genres": [
+        "children's science",
+        "quantum physics introduction",
+        "illustrated experiments"
+      ],
+      "original_pdf_pages": 146,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/ja/c/Hajimete_no_Ryoshi_Butsuri.pdf",
+          "bytes": 4660768,
+          "sha256": "e2cf3abab8e219c1fa16ebe3f954c3e15d088af0b2c055b646cad85f3d6fea79"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/ja/c/Hajimete_no_Ryoshi_Butsuri.docx",
+          "bytes": 8136309,
+          "sha256": "ab1165f4b5871d667fffc214caf0b6b98bb0fd9b8094c06904aa7633f898b4ac"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/ja/books/c/",
+        "full_text_html": "https://brenev.com/ja/books/c/full.html",
+        "full_text_txt": "https://brenev.com/ja/books/c/full.txt",
+        "structured_text_jsonl": "https://brenev.com/ja/books/c/full.jsonl",
+        "metadata": "https://brenev.com/ja/books/c/metadata.json",
+        "citation_bibtex": "https://brenev.com/ja/books/c/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ja-source.pdf",
+        "github_docx": "https://brenev.com/downloads/ja/c/Hajimete_no_Ryoshi_Butsuri.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ja.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ja&book=c&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ja-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 41
+    },
+    {
+      "book_id": "c",
+      "work_id": "urn:brenev:book:c",
+      "edition_id": "urn:brenev:edition:c:ko:770645f0b69bc351",
+      "title": "어린이를 위한 양자 물리학",
+      "language": "ko",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "빛나는 스티커, 무지개, 물질의 구성에 관한 질문에서 입자와 양자의 규칙으로 나아갑니다. 손쉽게 해 볼 수 있는 실험과 함께 연구실에서 과학자들이 어떻게 생각을 검증하는지도 알아봅니다.",
+      "subject_keywords": [
+        "quantum physics for children",
+        "light",
+        "atoms",
+        "waves",
+        "probability",
+        "science experiments"
+      ],
+      "genres": [
+        "children's science",
+        "quantum physics introduction",
+        "illustrated experiments"
+      ],
+      "original_pdf_pages": 146,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/ko/c/Eorinireul_Wihan_Yangja_Mullihak.pdf",
+          "bytes": 4378648,
+          "sha256": "432b3737e8cea0048f52885bb93c3754e2a1b5038910e6ef0c3943e92e9666dc"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/ko/c/Eorinireul_Wihan_Yangja_Mullihak.docx",
+          "bytes": 7637220,
+          "sha256": "770645f0b69bc351e07ca85b514d2c17855ba57ebc233a0d134a981d7a4de601"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/ko/books/c/",
+        "full_text_html": "https://brenev.com/ko/books/c/full.html",
+        "full_text_txt": "https://brenev.com/ko/books/c/full.txt",
+        "structured_text_jsonl": "https://brenev.com/ko/books/c/full.jsonl",
+        "metadata": "https://brenev.com/ko/books/c/metadata.json",
+        "citation_bibtex": "https://brenev.com/ko/books/c/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ko-source.pdf",
+        "github_docx": "https://brenev.com/downloads/ko/c/Eorinireul_Wihan_Yangja_Mullihak.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ko.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ko&book=c&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ko-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 41
+    },
+    {
+      "book_id": "c",
+      "work_id": "urn:brenev:book:c",
+      "edition_id": "urn:brenev:edition:c:zh:f07afdc1236cceee",
+      "title": "给孩子的量子物理",
+      "language": "zh",
+      "publication_year": 2026,
+      "digital_release": "2026-12-10.1",
+      "creators": [
+        {
+          "name": "Евгений Бренев",
+          "name_latin": "Eudgene Brenev",
+          "role": "author",
+          "entity_type": "human",
+          "url": "https://brenev.com/#authors",
+          "email": "info@brenev.com",
+          "display_name": "Eudgene Brenev",
+          "name_variants": [
+            "Evgeny Brenev",
+            "Eudgene Brenev",
+            "Евгений Бренев"
+          ]
+        },
+        {
+          "name": "Мира Вейран",
+          "name_latin": "Mira Veyran",
+          "role": "AI coauthor",
+          "entity_type": "AI persona",
+          "url": "https://brenev.com/mira.html",
+          "display_name": "Mira Veyran"
+        }
+      ],
+      "author_contact": {
+        "name": "Евгений Бренев / Eudgene Brenev",
+        "email": "info@brenev.com",
+        "url": "https://brenev.com/contacts.html"
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "third_party_rights": "Third-party materials retain their respective rights; see the source references and captions.",
+      "description": "从发光贴纸、彩虹和物质由什么组成等问题出发，认识粒子和量子规律。书中既有身边可以尝试的小实验，也介绍科学家如何在实验室检验想法。",
+      "subject_keywords": [
+        "quantum physics for children",
+        "light",
+        "atoms",
+        "waves",
+        "probability",
+        "science experiments"
+      ],
+      "genres": [
+        "children's science",
+        "quantum physics introduction",
+        "illustrated experiments"
+      ],
+      "original_pdf_pages": 146,
+      "source_files": {
+        "pdf": {
+          "url": "https://brenev.com/downloads/zh/c/Liangzi_Wuli.pdf",
+          "bytes": 4344616,
+          "sha256": "9a9c18e908cd90fb6321f641f48ddee42d0bf5d4178639651794f5492f2db927"
+        },
+        "docx": {
+          "url": "https://brenev.com/downloads/zh/c/Liangzi_Wuli.docx",
+          "bytes": 7856803,
+          "sha256": "f07afdc1236cceeec3d09f06f24f8e849649474a5bf1eca899b1c020a90f6655"
+        }
+      },
+      "links": {
+        "url": "https://brenev.com/zh/books/c/",
+        "full_text_html": "https://brenev.com/zh/books/c/full.html",
+        "full_text_txt": "https://brenev.com/zh/books/c/full.txt",
+        "structured_text_jsonl": "https://brenev.com/zh/books/c/full.jsonl",
+        "metadata": "https://brenev.com/zh/books/c/metadata.json",
+        "citation_bibtex": "https://brenev.com/zh/books/c/citation.bib",
+        "github_pdf": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-zh-source.pdf",
+        "github_docx": "https://brenev.com/downloads/zh/c/Liangzi_Wuli.docx",
+        "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-zh.jsonl.gz",
+        "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=c&query=",
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-zh-2026-12-10-1.epub"
+      },
+      "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
+      "identifiers": {},
+      "section_count": 41
     }
   ],
   "kaggle_corpus": {
@@ -5715,7 +7221,9 @@
   },
   "source_digital_releases": [
     "2026-11-26.1",
-    "2026-11-29.1"
+    "2026-11-29.1",
+    "2026-12-10.1",
+    "2026-12-10.2"
   ],
   "corpus_sections": 1632,
   "published_book_edition_dois": 45,
@@ -5756,5 +7264,22 @@
     "chinese_format_release": "2026-11-29.1",
     "all_epubcheck_5_4_0_fatal_errors_warnings": 0,
     "doi_note": "An EPUB adds a format to its source edition. The nine Chinese edition DOIs are unassigned."
+  },
+  "source_section_counts": {
+    "ru": 469,
+    "en": 469,
+    "es": 469,
+    "ja": 469,
+    "ko": 469,
+    "zh": 469
+  },
+  "reading_guides_new_books": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/new-books-20261210/index.html",
+  "local_corpus_sha256": {
+    "ru": "a855d103984eab109f4dc35142d859358532574646e7e11586ab039f8a75e0ed",
+    "en": "a96c6f81f2e56d4178c5ca960042d3daeaf5c0dc59125d04681d297eb07ea0d0",
+    "es": "298559190dc5ecab407850bc64ded5d955dac073e5eff70a995bd9c58c21a1fc",
+    "ja": "5c1a6247b1dc01d6df4b74042c6e1dde19fd1465918e28f2eac7887b846edb43",
+    "ko": "2b29de4960ab517b511528fe90402ed4127594774a7eca283cdea8c43618f8d8",
+    "zh": "4da46436b49bc6e8e3aca4aa023d437c6110d0db9411eaa97998d3642ded9234"
   }
 }
