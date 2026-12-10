@@ -18,7 +18,7 @@ contact:
   website: https://brenev.com/contacts.html
 url: https://github.com/eudgenebrenev/brenev-books
 repository: https://huggingface.co/datasets/Brenev/brenev-books
-version: 2026-12-10.2
+version: 2026-12-10.3
 license: CC-BY-4.0
 license-url: https://creativecommons.org/licenses/by/4.0/
 abstract: Twelve author-published books in six languages, preserving the previous

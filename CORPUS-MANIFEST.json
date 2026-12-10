@@ -134,8 +134,11 @@
   ],
   "license": "cc-by-4.0",
   "assigned_dois_retained": 45,
-  "new_dois_asserted": 0,
+  "new_dois_asserted": 18,
   "equations": 5346,
   "tables": 2790,
-  "figure_occurrences": 4866
+  "figure_occurrences": 4866,
+  "collection_metadata_release": "2026-12-10.3",
+  "assigned_edition_dois": 63,
+  "new_doi_evidence": "18 public verified Zenodo records; exact language, source release and original PDF/DOCX SHA-256 matched."
 }

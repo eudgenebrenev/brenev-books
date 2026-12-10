@@ -13,12 +13,12 @@ import hashlib
 import json
 
 REPOSITORY = "https://huggingface.co/datasets/Brenev/brenev-books"
-REVISION = "453fd7857d64b50dbe80c5430d153b28d91bf661"
+REVISION = "3988c15e1d71f9fa9c05b7137ba51b603fa83135"
 BASE = REPOSITORY + "/resolve/" + REVISION
 SHA256 = {'ru': 'a855d103984eab109f4dc35142d859358532574646e7e11586ab039f8a75e0ed', 'en': 'a96c6f81f2e56d4178c5ca960042d3daeaf5c0dc59125d04681d297eb07ea0d0', 'es': '298559190dc5ecab407850bc64ded5d955dac073e5eff70a995bd9c58c21a1fc', 'ja': '5c1a6247b1dc01d6df4b74042c6e1dde19fd1465918e28f2eac7887b846edb43', 'ko': '2b29de4960ab517b511528fe90402ed4127594774a7eca283cdea8c43618f8d8', 'zh': '4da46436b49bc6e8e3aca4aa023d437c6110d0db9411eaa97998d3642ded9234'}
 
 
-CATALOG_SHA256 = "1a216c33d79081f77d00bd7aab2d9fff55f0a998357d15dd87e5a11741bc07b3"
+CATALOG_SHA256 = "51749f478503d09c565dc1b687b1c6d592fc8e709158b69b8b771680fd09da2c"
 
 def download(path):
     request = Request(BASE + "/" + path, headers={"User-Agent": "Brenev-public-corpus-reader/1.0"})
@@ -120,7 +120,7 @@ def main():
     parser.add_argument("query", nargs="?", default="identifiability")
     parser.add_argument("--language", choices=list(SHA256), default="en")
     parser.add_argument("--limit", type=int, default=3)
-    parser.add_argument("--check", action="store_true", help="Verify six public source files, 72 editions and 45 assigned DOI joins")
+    parser.add_argument("--check", action="store_true", help="Verify six public source files, 72 editions and 63 assigned DOI joins")
     args = parser.parse_args()
     if args.check:
         print(json.dumps(check_release(), ensure_ascii=False, indent=2))
