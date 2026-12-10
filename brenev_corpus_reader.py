@@ -13,9 +13,12 @@ import hashlib
 import json
 
 REPOSITORY = "https://huggingface.co/datasets/Brenev/brenev-books"
-REVISION = "adae564756609363d44f4e1bb1c5b0efcaf1e1f2"
+REVISION = "453fd7857d64b50dbe80c5430d153b28d91bf661"
 BASE = REPOSITORY + "/resolve/" + REVISION
-SHA256 = {'ru': '9e43d851bb7d8f9710a9c8492016cbb6f282af26bd00b835f24213bc012b1aa4', 'en': 'd3961da61c77c83d4ad1982b937e62959903553b14f47387d05c7cdd4d9a2c7d', 'es': '700dd5021221a48ec3cc23b7e05e2bb9f08bb49318c00321df0bd23031ae0384', 'ja': 'a32c7e2c9cc7429c5bc81d6eb27d41f4f036f9ea3793f355455929504dd52554', 'ko': '9c7769c944406445054a61a956975416a6c9c1638e853802aa7b187e23fa9644', 'zh': '1efbaaf2821fa46937a3f5f977ea0fcfb934ca865368ce97d75af02e1870c15e'}
+SHA256 = {'ru': 'a855d103984eab109f4dc35142d859358532574646e7e11586ab039f8a75e0ed', 'en': 'a96c6f81f2e56d4178c5ca960042d3daeaf5c0dc59125d04681d297eb07ea0d0', 'es': '298559190dc5ecab407850bc64ded5d955dac073e5eff70a995bd9c58c21a1fc', 'ja': '5c1a6247b1dc01d6df4b74042c6e1dde19fd1465918e28f2eac7887b846edb43', 'ko': '2b29de4960ab517b511528fe90402ed4127594774a7eca283cdea8c43618f8d8', 'zh': '4da46436b49bc6e8e3aca4aa023d437c6110d0db9411eaa97998d3642ded9234'}
+
+
+CATALOG_SHA256 = "1a216c33d79081f77d00bd7aab2d9fff55f0a998357d15dd87e5a11741bc07b3"
 
 def download(path):
     request = Request(BASE + "/" + path, headers={"User-Agent": "Brenev-public-corpus-reader/1.0"})
@@ -23,17 +26,20 @@ def download(path):
         return response.read()
 
 def read_catalogue():
-    catalogue = json.loads(download("book-catalog.json"))
+    payload = download("book-catalog.json")
+    if hashlib.sha256(payload).hexdigest() != CATALOG_SHA256:
+        raise ValueError("Catalogue checksum mismatch")
+    catalogue = json.loads(payload)
     index = {(record["work_id"], record["language"]): record for record in catalogue["records"]}
-    if len(index) != 54:
-        raise ValueError("Expected 54 unique language editions")
+    if len(index) != 72:
+        raise ValueError("Expected 72 unique language editions")
     return index
 
 def read_sections(language="en", catalogue=None):
     if language not in SHA256:
         raise ValueError("Supported languages: " + ", ".join(SHA256))
     catalogue = read_catalogue() if catalogue is None else catalogue
-    payload = download(("" if language == "zh" else "data/") + "brenev-" + language + ".jsonl.gz")
+    payload = download("brenev-" + language + ".jsonl.gz")
     if hashlib.sha256(payload).hexdigest() != SHA256[language]:
         raise ValueError("The downloaded corpus does not match the pinned release")
     sections = []
@@ -46,19 +52,21 @@ def read_sections(language="en", catalogue=None):
             raise ValueError("Unexpected language")
         if original["source_files"]["pdf"]["sha256"] != edition["source_files"]["pdf"]["sha256"]:
             raise ValueError("Corpus and DOI catalogue refer to different source PDFs")
+        if original["source_files"]["docx"]["sha256"] != edition["source_files"]["docx"]["sha256"]:
+            raise ValueError("Corpus and catalogue refer to different source DOCX")
         if original["author_contact"]["email"] != "info@brenev.com" or original["license"] != "cc-by-4.0":
             raise ValueError("Missing source attribution or licence")
         identities = {(creator["name_latin"], creator["entity_type"]) for creator in original["creators"]}
         if ("Eudgene Brenev", "human") not in identities or ("Mira Veyran", "AI persona") not in identities:
             raise ValueError("Missing human or AI creator credit")
         section = deepcopy(original)  # Retain every original field, including provenance and figures.
-        section["edition_doi"] = edition["identifiers"]["doi"]
+        section["edition_doi"] = edition["identifiers"].get("doi")
         section["edition_doi_url"] = edition["links"].get("doi")
         section["edition_identifier"] = edition["identifiers"].get("doi") or original["edition_id"]
         section["catalogue_source"] = BASE + "/book-catalog.json"
         sections.append(section)
-    if len(sections) != 272 or len({s["work_id"] for s in sections}) != 9:
-        raise ValueError("Expected 272 sections from nine books")
+    if len(sections) != 469 or len({s["work_id"] for s in sections}) != 12:
+        raise ValueError("Expected 469 sections from twelve books")
     return sections
 
 def search(sections, query, limit=3):
@@ -96,15 +104,15 @@ def check_release():
     all_sections = [section for language in SHA256 for section in read_sections(language, catalogue)]
     identities = {section["id"] for section in all_sections}
     editions = {(section["work_id"], section["language"]) for section in all_sections}
-    if len(identities) != 1632 or len(editions) != 54:
+    if len(identities) != 2814 or len(editions) != 72:
         raise ValueError("Incomplete or duplicate corpus")
     results = search([section for section in all_sections if section["language"] == "en"], "identifiability", 3)
     if not results or not all("info@brenev.com" in format_passage(s) and "Mira Veyran" in format_passage(s) for s in results):
         raise ValueError("Attributed search output failed")
-    return {"status": "PASS", "languages": len(SHA256), "works": 9, "editions": len(editions),
+    return {"status": "PASS", "languages": len(SHA256), "works": 12, "editions": len(editions),
             "sections": len(identities), "doi_values": len({s["edition_doi"] for s in all_sections if s["edition_doi"]}),
             "chinese_sections_without_assigned_doi": sum(s["language"] == "zh" and s["edition_doi"] is None for s in all_sections),
-            "pinned_revision": REVISION, "source_pdf_hashes_match_catalogue": True,
+            "revision": REVISION, "content_pinned_by_sha256": True, "source_pdf_hashes_match_catalogue": True, "source_docx_hashes_match_catalogue": True,
             "attribution_and_contact_preserved": True}
 
 def main():
@@ -112,7 +120,7 @@ def main():
     parser.add_argument("query", nargs="?", default="identifiability")
     parser.add_argument("--language", choices=list(SHA256), default="en")
     parser.add_argument("--limit", type=int, default=3)
-    parser.add_argument("--check", action="store_true", help="Verify six public source files, 54 editions and 45 assigned DOI joins")
+    parser.add_argument("--check", action="store_true", help="Verify six public source files, 72 editions and 45 assigned DOI joins")
     args = parser.parse_args()
     if args.check:
         print(json.dumps(check_release(), ensure_ascii=False, indent=2))

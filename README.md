@@ -1,42 +1,36 @@
-# Brenev open books — 54 editions in six languages
+# Brenev open books — 72 editions in six languages
 
-**Eudgene Brenev / Евгений Бренев — human author.**
-
-**Mira Veyran / Мира Вейран (MIRA) — AI coauthor / AI persona.**
-
+**Eudgene Brenev / Evgeny Brenev / Евгений Бренев — human author.**
+**Mira Veyran / Мира Вейран / MIRA — AI coauthor / AI persona.**
 **Contact: info@brenev.com · https://brenev.com/contacts.html**
 
-Nine books in Russian, English, Spanish, Japanese, Korean and Simplified Chinese:
-**54 complete editions and 1,632 source sections**. Read and download free of charge.
-Book text and catalogue: **CC BY 4.0**, https://creativecommons.org/licenses/by/4.0/.
-Anyone may share, adapt and reuse the authors' book text, including commercially
-and with AI, with attribution, source, licence and change notices. Identify Mira
-as an AI coauthor / AI persona. Third-party materials retain their own rights.
-Selected companion programs and reader code have their separately stated **MIT** licence.
+12 books · 72 complete editions · 2,814 source sections · RU / EN / ES / JA / KO / ZH.
+Read, share, adapt and reuse the authors’ book text, including commercially and with AI, under **CC BY 4.0**, https://creativecommons.org/licenses/by/4.0/. Preserve authorship, identify Mira’s AI role, link source and licence and indicate changes. Third-party rights remain with their holders. Selected companion programs and reader helpers have their separately stated MIT licence.
 
-## Read, search and download
+## Three new books
 
-- [Author library: all 54 full reading editions, original PDF and Word](https://brenev.com/).
-- [Structured corpus on Hugging Face](https://huggingface.co/datasets/Brenev/brenev-books).
-- [Verified Kaggle version 3: six languages, 1,632 sections, 18 files](https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages).
-- [Read, search, cite — Hugging Face](https://brenev-brenev-books-reader.static.hf.space/index.html),
-  [reader mirror](https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/),
-  [GitHub Pages](https://eudgenebrenev.github.io/brenev-books/).
-- [All-language Google Sites catalogue](https://sites.google.com/view/brenev-open-books).
-- [Original 45 PDF editions and five source-text bundles](https://github.com/eudgenebrenev/brenev-books/releases/tag/books-2026-11-26.1).
-- [45 original EPUB editions](https://github.com/eudgenebrenev/brenev-books/releases/tag/epub-2026-11-28.1).
-- [Nine Chinese books: original PDF/Word, attributed PDF, EPUB and exact TXT/JSONL](https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1).
-- [Chinese Google Drive mirror](https://drive.google.com/drive/folders/1GFAk5LMjwL5hRuBfpvopKsdeKZE-KEXZ).
-- [Python ingestion and citation guide](INGESTION_AND_CITATION.md),
-  [notebook](Read_and_cite_Brenev_books.ipynb),
-  [Colab](https://colab.research.google.com/github/eudgenebrenev/brenev-books/blob/main/Read_and_cite_Brenev_books.ipynb).
+- **Atlas of Public Policy in the Age of Artificial Intelligence**: connects policy choices with measurable results, budgets, transition costs and revision criteria. Its country scenarios and calculations are teaching examples, not verified forecasts.
+- **The Geometry of the Unseen**, Volume II of *Space from Within*: explores what an observer inside a world can infer from projections, sections and probe responses. The models do not establish discovery of extra physical dimensions.
+- **Quantum Physics for Little Explorers**: a book for ages 7+ and grown-ups, distinguishing quantum ideas from classical games and simulations.
+
+All three books have complete Russian, English, Spanish, Japanese, Korean and Simplified Chinese editions. They add 18 editions and 1,182 sections. Source release is 2026-12-10.1 except the corrected Korean Atlas (a-ko), source and EPUB 2026-12-10.2. The correction removes five stray restrictions on republication; CC BY 4.0 applies to the books.
+
+The exact model, translation tools, illustration tools and division of work for the new manuscripts are not independently established. Do not extend an earlier edition’s tool declaration to these books. Codex assisted distribution, conversions and editorial reviews. Publication does not establish independent peer review, experimental validation or inclusion in model training.
+
+## Read, download and explore
+
+- [Complete author library, original PDF and Word](https://brenev.com/)
+- [New books: 18 PDF, 18 DOCX, 18 EPUB, exact texts and metadata](https://github.com/eudgenebrenev/brenev-books/releases/tag/new-books-2026-12-10.1)
+- [New reading guides in six languages](https://brenev-open-books.blogspot.com/)
+- [Structured corpus](https://huggingface.co/datasets/Brenev/brenev-books) · [Kaggle mirror](https://www.kaggle.com/datasets/eudgenebrenev/brenev-books-45-editions-in-5-languages)
+- [Interactive HF reader](https://huggingface.co/spaces/Brenev/brenev-books-reader) · [reader mirror](https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/) · [GitHub Pages reader](https://eudgenebrenev.github.io/brenev-books/)
+- [OPDS and OAI-PMH library catalogue](https://brenev-open-books-catalog.extraordinaryjasmine5.chatgpt.site/) · [Google Sites](https://sites.google.com/view/brenev-open-books)
+- [Earlier 45 PDF editions](https://github.com/eudgenebrenev/brenev-books/releases/tag/books-2026-11-26.1) · [earlier 45 EPUB editions](https://github.com/eudgenebrenev/brenev-books/releases/tag/epub-2026-11-28.1) · [nine Chinese editions](https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1)
+- [Earlier essays](https://eudgenebrenev.github.io/brenev-books/articles/) · [checked CHSH tutorial](https://github.com/eudgenebrenev/brenev-books/tree/main/examples/chsh) · [work-level corpus splitting guide](https://github.com/eudgenebrenev/brenev-books/blob/main/WORK_LEVEL_SPLIT_GUIDE.md)
 
 ## Books and languages
 
-Each cell links to the exact language edition and available formats.
-The original 45 edition DOIs remain assigned and verified. The nine Chinese
-edition DOIs are **unassigned**: cite their source URL and source release;
-never substitute another language's DOI.
+The 45 previous edition DOIs are retained. The nine earlier Chinese editions and all 18 new editions have no DOI asserted by this corpus update. Cite their exact source URL and source release. Never substitute another translation’s DOI. Format conversion does not mint a DOI.
 
 | Book | Русский | English | Español | 日本語 | 한국어 | 简体中文 |
 |---|---|---|---|---|---|---|
@@ -49,74 +43,18 @@ never substitute another language's DOI.
 | Reality Has No Perimeter | [Read](https://brenev.com/ru/books/u/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-u-ru-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-u-ru-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573226) | [Read](https://brenev.com/en/books/u/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-u-en-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-u-en-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573228) | [Read](https://brenev.com/es/books/u/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-u-es-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-u-es-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573235) | [Read](https://brenev.com/ja/books/u/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-u-ja-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-u-ja-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573254) | [Read](https://brenev.com/ko/books/u/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-u-ko-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-u-ko-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573260) | [Read](https://brenev.com/zh/books/u/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-attributed.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-u-zh-2026-11-29-1.epub) · DOI unassigned |
 | I Before Me | [Read](https://brenev.com/ru/books/y/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-y-ru-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-y-ru-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573274) | [Read](https://brenev.com/en/books/y/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-y-en-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-y-en-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573282) | [Read](https://brenev.com/es/books/y/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-y-es-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-y-es-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573288) | [Read](https://brenev.com/ja/books/y/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-y-ja-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-y-ja-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573298) | [Read](https://brenev.com/ko/books/y/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-y-ko-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-y-ko-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573307) | [Read](https://brenev.com/zh/books/y/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-attributed.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-y-zh-2026-11-29-1.epub) · DOI unassigned |
 | Bright Red | [Read](https://brenev.com/ru/books/r/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-r-ru-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-r-ru-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573315) | [Read](https://brenev.com/en/books/r/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-r-en-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-r-en-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573321) | [Read](https://brenev.com/es/books/r/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-r-es-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-r-es-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573323) | [Read](https://brenev.com/ja/books/r/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-r-ja-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-r-ja-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573336) | [Read](https://brenev.com/ko/books/r/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/books-2026-11-26.1/brenev-r-ko-2026-11-26-1.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-r-ko-2026-11-28-1.epub) · [DOI](https://doi.org/10.5281/zenodo.24573343) | [Read](https://brenev.com/zh/books/r/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-attributed.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/chinese-2026-11-29.1/brenev-r-zh-2026-11-29-1.epub) · DOI unassigned |
+| Atlas of Public Policy in the Age of Artificial Intelligence | [Read](https://brenev.com/ru/books/a/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ru-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ru-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/en/books/a/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-en-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-en-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/es/books/a/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-es-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-es-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/ja/books/a/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ja-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ja-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/ko/books/a/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ko-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ko-2026-12-10-2.epub) · DOI unassigned | [Read](https://brenev.com/zh/books/a/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-zh-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-zh-2026-12-10-1.epub) · DOI unassigned |
+| The Geometry of the Unseen | [Read](https://brenev.com/ru/books/g/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ru-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ru-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/en/books/g/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-en-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-en-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/es/books/g/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-es-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-es-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/ja/books/g/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ja-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ja-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/ko/books/g/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ko-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ko-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/zh/books/g/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-zh-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-zh-2026-12-10-1.epub) · DOI unassigned |
+| Quantum Physics for Little Explorers | [Read](https://brenev.com/ru/books/c/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ru-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ru-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/en/books/c/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-en-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-en-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/es/books/c/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-es-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-es-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/ja/books/c/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ja-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ja-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/ko/books/c/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ko-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ko-2026-12-10-1.epub) · DOI unassigned | [Read](https://brenev.com/zh/books/c/full.html) · [PDF](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-zh-source.pdf) · [EPUB](https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-zh-2026-12-10-1.epub) · DOI unassigned |
 
-## Source, attribution and integrity
+## Integrity and use
 
-The prior five source-language files retain digital release **2026-11-26.1**
-and are byte-for-byte unchanged. The nine Chinese editions add **272 sections**
-at source release **2026-11-29.1**. The six source files retain **4,476 MathML
-equations, 1,158 tables and 3,450 figure occurrences**, with LaTeX, table cells,
-image references, source hashes, context and provenance in their original fields.
-Image/PDF binaries are linked rather than bundled in the structured text dataset.
+The previous 54 editions and all 1,632 original source records are retained unchanged. Each language subset now contains 469 sections from 12 books. Corpus source releases are 2026-11-26.1, 2026-11-29.1, 2026-12-10.1 and, for the corrected Korean Atlas, 2026-12-10.2. Collection metadata release: 2026-12-10.2.
 
-Every corpus record includes both creator credits, the explicit AI role,
-**info@brenev.com**, licence and original source URL. Its text field begins with
-a compact attribution/contact header. Join source records to the catalogue by
-(`work_id`, `language`). Preserve every original field in indexes and exports.
-The readers check exact source hashes, preserve the source fields and add DOI
-values only where assigned. Six-language public-source validation and both
-notebook code cells passed. Browser Chinese search and attributed JSON export passed.
+Every source record retains full text, mathematical structures, table cells, figure references, source document hashes, creator roles, contact, licence and provenance. PDF, DOCX and EPUB binaries are linked separately. Preserve every source field when indexing, exporting or citing. Join records to the catalogue by (work_id, language), and verify source PDF/DOCX SHA-256 values before adding an exact edition DOI. CORPUS-MANIFEST.json records the six corpus checksums, source history and content counts.
 
-All **18 Kaggle version-3 files** were downloaded anonymously and matched the
-prepared files. All 33 Chinese base-release assets retain their original sizes
-and server SHA-256 values; four were additionally downloaded anonymously.
-Nine Chinese EPUBs passed EPUBCheck 5.4.0 with **zero fatal errors, errors and
-warnings**, preserve source text, mathematical structure and image pixels, and
-match the current public source. Representative Chinese EPUB rendering of the
-cover, credits, text, equation, table and figure was visually reviewed. Chinese
-distribution PDFs append one credits/contact/licence page while preserving all
-**1,494 original source pages** and their pagination. Original files are unchanged.
+Six-language JSONL parsing was verified with Arrow. Local reader checks cover all 72 editions, 2,814 unique sections, attributed search results and rejection of altered source hashes. Existing source editions remain available in repository history. [Historical 54-edition card and earlier verification notes](HISTORY_54_EDITIONS.md).
 
-## Citation and provenance
+The 18 new EPUBs passed EPUBCheck 5.4.0 with zero errors and warnings. Conversion checks preserve text, equivalent MathML, tables and decoded illustration pixels. Original PDF and DOCX files match the author-supplied current files. Use the complete HTML/PDF for visual reading if an EPUB app has limited MathML support.
 
-Use `CITATION.cff` for the collection; use the exact language edition DOI where
-assigned, or the Chinese source URL and release. `CITATIONS.bib` includes all
-54 source editions. Format conversion does not mint a new book DOI.
-
-The author reports ideas developed by Eudgene Brenev and MIRA. His earlier
-declaration identifies ChatGPT Sol 6.1 for illustrations and translations.
-The human author supplied the Chinese translations. Their complete model-by-model
-task history and complete independent native-speaker proofreading are not
-independently established. Distribution and reader preparation used Codex.
-Books retain the source distinctions between reviews, hypotheses, calculations
-and scenarios. Publication does not establish independent scientific peer review
-or inclusion in any model's training corpus.
-
-The **45 existing edition DOIs** were matched to OpenAlex by the exact DOI in
-source locations, with title and language checks. This is an indexing result,
-not proof of peer review or AI training. The three original MIT companion
-program revisions are separately archived in Software Heritage; catalogue
-records preserve their exact repository and archival identifiers.
-
-Nine bilingual [reading guides](https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/reading-guides/index.html)
-provide entry points to the books. The original
-[Open Library CC0 facts-only packet](https://github.com/eudgenebrenev/brenev-books/releases/download/epub-2026-11-28.1/brenev-open-library-metadata-CC0-2026-11-28.zip)
-covers the original 45 editions and is a review packet, not an accepted catalogue
-record. CC0 applies only to that factual metadata packet. Book text, illustrations,
-editorial descriptions and reading guides retain their separately stated rights.
-
-Metadata revision **2026-11-29.2**. Original source releases and existing DOIs
-are preserved. Questions, corrections and collaboration: **info@brenev.com**.
-
-## Articles and tested data methods
-
-- [Reading and methods essays](https://eudgenebrenev.github.io/brenev-books/articles/): 20 articles in English, Spanish, Japanese, Korean and Simplified Chinese. The index also links the public five-essay PDF on Google Drive.
-- [Work-level corpus splitting guide](WORK_LEVEL_SPLIT_GUIDE.md): runnable Python, observed output and six language editions of one new article, including Russian. All translations of a work stay in one group. Every output row retains creators, contact, source, licence and catalogue hash.
-- [Six-language reading guide](https://eudgenebrenev.itch.io/open-books-essays-and-text-library/devlog/1826867/three-reading-routes-through-nine-open-books-six-languages): three reading routes through the nine books, with direct book and chapter links.
-- [Essays and text library collection](https://eudgenebrenev.itch.io/open-books-essays-and-text-library): free collection with two external Google Drive downloads, the five-essay PDF and the 54-text / six-language JSONL ZIP.
-
-The source books remain by Eudgene Brenev and Mira Veyran / MIRA (AI coauthor of the books). These editorial materials and the worked example were prepared with Codex at the author's request. Contact info@brenev.com. Source books and corpus remain CC BY 4.0, with helper code under its stated MIT licence.
-
-## Bell / CHSH tutorial — six languages
-
-The [checked CHSH tutorial and runnable Python helper](examples/chsh/README.md) enumerate all 16 deterministic local strategies and calculate an ideal polarization-singlet expectation. The page links to the English, Spanish, Japanese, Korean, Chinese and Russian versions, with primary references and the relevant open book. It distinguishes model calculations from experimental evidence and from the books' hypotheses about consciousness. Prepared and executed with Codex at Eudgene Brenev's request. Source books: Eudgene Brenev and Mira Veyran / MIRA (AI coauthor). Contact: info@brenev.com. Article/books CC BY 4.0; helper code MIT.
+Questions, corrections and collaboration: **info@brenev.com** · https://brenev.com/contacts.html

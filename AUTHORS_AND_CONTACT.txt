@@ -1,7 +1,9 @@
-Eudgene Brenev / Евгений Бренев — human author.
-Mira Veyran / Мира Вейран — AI coauthor / AI persona (MIRA).
-Contact: info@brenev.com
-Author contact page: https://brenev.com/contacts.html
-Author website and open books: https://brenev.com/
-Book text: Creative Commons Attribution 4.0 International (CC BY 4.0).
-Selected companion program source: MIT; third-party data retain their original rights.
+Евгений Бренев / Evgeny Brenev / Eudgene Brenev — human author.
+Мира Вейран / Mira Veyran / MIRA — AI coauthor / AI persona.
+Public author contact: info@brenev.com
+https://brenev.com/contacts.html
+Books: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Credit both authors, indicate Mira’s AI role, link the source and indicate changes.
+Third-party materials retain their respective rights; see source references and captions.
+
+Earlier 54 editions retain their edition-specific declarations and source provenance; see HISTORY_54_EDITIONS.md.

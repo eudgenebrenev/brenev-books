@@ -1,31 +1,15 @@
 {
   "name": "Brenev books: human and AI coauthored open corpus",
-  "version": "2026-11-29.1",
-  "date": "2026-11-29",
-  "creators": [
-    {
-      "name": "Евгений Бренев",
-      "name_latin": "Eudgene Brenev",
-      "role": "author",
-      "entity_type": "human",
-      "url": "https://brenev.com/#authors",
-      "email": "info@brenev.com"
-    },
-    {
-      "name": "Мира Вейран",
-      "name_latin": "Mira Veyran",
-      "role": "AI coauthor",
-      "entity_type": "AI persona",
-      "url": "https://brenev.com/mira.html"
-    }
+  "version": "2026-12-10.2",
+  "books": 12,
+  "editions": 72,
+  "sections": 2814,
+  "source_digital_releases": [
+    "2026-11-26.1",
+    "2026-11-29.1",
+    "2026-12-10.1",
+    "2026-12-10.2"
   ],
-  "author_contact": {
-    "name": "Евгений Бренев / Eudgene Brenev",
-    "email": "info@brenev.com",
-    "url": "https://brenev.com/contacts.html"
-  },
-  "license": "cc-by-4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "languages": [
     "ru",
     "en",
@@ -34,230 +18,124 @@
     "ko",
     "zh"
   ],
-  "books": 9,
-  "editions": 54,
-  "sections": 1632,
-  "equations": 4476,
-  "tables": 1158,
   "files": [
     {
       "language": "ru",
-      "url": "https://brenev.com/corpus-downloads/brenev-ru.jsonl.gz",
-      "bytes": 2093544,
-      "sha256": "9e43d851bb7d8f9710a9c8492016cbb6f282af26bd00b835f24213bc012b1aa4",
-      "books": 9,
-      "sections": 272
+      "file": "brenev-ru.jsonl.gz",
+      "bytes": 3033986,
+      "sha256": "a855d103984eab109f4dc35142d859358532574646e7e11586ab039f8a75e0ed",
+      "sections": 469,
+      "books": 12,
+      "arrow_json_read_verified": true,
+      "equations": 891,
+      "tables": 465,
+      "figure_occurrences": 811
     },
     {
       "language": "en",
-      "url": "https://brenev.com/corpus-downloads/brenev-en.jsonl.gz",
-      "bytes": 1660661,
-      "sha256": "d3961da61c77c83d4ad1982b937e62959903553b14f47387d05c7cdd4d9a2c7d",
-      "books": 9,
-      "sections": 272
+      "file": "brenev-en.jsonl.gz",
+      "bytes": 2387286,
+      "sha256": "a96c6f81f2e56d4178c5ca960042d3daeaf5c0dc59125d04681d297eb07ea0d0",
+      "sections": 469,
+      "books": 12,
+      "arrow_json_read_verified": true,
+      "equations": 891,
+      "tables": 465,
+      "figure_occurrences": 811
     },
     {
       "language": "es",
-      "url": "https://brenev.com/corpus-downloads/brenev-es.jsonl.gz",
-      "bytes": 1750707,
-      "sha256": "700dd5021221a48ec3cc23b7e05e2bb9f08bb49318c00321df0bd23031ae0384",
-      "books": 9,
-      "sections": 272
+      "file": "brenev-es.jsonl.gz",
+      "bytes": 2522029,
+      "sha256": "298559190dc5ecab407850bc64ded5d955dac073e5eff70a995bd9c58c21a1fc",
+      "sections": 469,
+      "books": 12,
+      "arrow_json_read_verified": true,
+      "equations": 891,
+      "tables": 465,
+      "figure_occurrences": 811
     },
     {
       "language": "ja",
-      "url": "https://brenev.com/corpus-downloads/brenev-ja.jsonl.gz",
-      "bytes": 1842416,
-      "sha256": "a32c7e2c9cc7429c5bc81d6eb27d41f4f036f9ea3793f355455929504dd52554",
-      "books": 9,
-      "sections": 272
+      "file": "brenev-ja.jsonl.gz",
+      "bytes": 2637854,
+      "sha256": "5c1a6247b1dc01d6df4b74042c6e1dde19fd1465918e28f2eac7887b846edb43",
+      "sections": 469,
+      "books": 12,
+      "arrow_json_read_verified": true,
+      "equations": 891,
+      "tables": 465,
+      "figure_occurrences": 811
     },
     {
       "language": "ko",
-      "url": "https://brenev.com/corpus-downloads/brenev-ko.jsonl.gz",
-      "bytes": 1684668,
-      "sha256": "9c7769c944406445054a61a956975416a6c9c1638e853802aa7b187e23fa9644",
-      "books": 9,
-      "sections": 272
+      "file": "brenev-ko.jsonl.gz",
+      "bytes": 2447186,
+      "sha256": "2b29de4960ab517b511528fe90402ed4127594774a7eca283cdea8c43618f8d8",
+      "sections": 469,
+      "books": 12,
+      "arrow_json_read_verified": true,
+      "equations": 891,
+      "tables": 465,
+      "figure_occurrences": 811
     },
     {
       "language": "zh",
-      "url": "https://brenev.com/corpus-downloads/brenev-zh.jsonl.gz",
-      "bytes": 1582018,
-      "sha256": "1efbaaf2821fa46937a3f5f977ea0fcfb934ca865368ce97d75af02e1870c15e",
-      "books": 9,
-      "sections": 272,
-      "source_release": "2026-11-29.1"
+      "file": "brenev-zh.jsonl.gz",
+      "bytes": 2299051,
+      "sha256": "4da46436b49bc6e8e3aca4aa023d437c6110d0db9411eaa97998d3642ded9234",
+      "sections": 469,
+      "books": 12,
+      "arrow_json_read_verified": true,
+      "equations": 891,
+      "tables": 465,
+      "figure_occurrences": 811
     }
   ],
-  "provenance": "Author-provided books and translations; source-level status and attribution are retained in each record.",
-  "translation_review": "Full independent language review not verified by this release.",
-  "license_scope": "Author book text. Third-party materials retain their respective rights; consult the source references and captions.",
-  "companion_code": [
+  "previous_release": {
+    "commit": "adae564756609363d44f4e1bb1c5b0efcaf1e1f2",
+    "editions": 54,
+    "sections": 1632,
+    "all_previous_records_preserved": true
+  },
+  "new_editions": 18,
+  "new_sections": 1182,
+  "corrected_source": {
+    "edition": "a-ko",
+    "digital_release": "2026-12-10.2"
+  },
+  "author_contact": {
+    "email": "info@brenev.com",
+    "url": "https://brenev.com/contacts.html"
+  },
+  "creators": [
     {
-      "book": "k",
-      "title": "Квалиа Мира и природа сознания / Qualia of the World and the Nature of Consciousness",
-      "url": "https://brenev.com/corpus-downloads/companions/brenev-k-code.zip",
-      "license": "MIT",
-      "authors": [
+      "name": "Евгений Бренев",
+      "name_latin": "Eudgene Brenev",
+      "role": "author",
+      "entity_type": "human",
+      "url": "https://brenev.com/#authors",
+      "email": "info@brenev.com",
+      "display_name": "Eudgene Brenev",
+      "name_variants": [
+        "Evgeny Brenev",
         "Eudgene Brenev",
-        "Mira Veyran (AI coauthor / AI persona)"
-      ],
-      "author_contact": {
-        "email": "info@brenev.com",
-        "url": "https://brenev.com/contacts.html"
-      },
-      "bytes": 33381,
-      "sha256": "983a3958a7588f13405271191030fda3bd2238c1db33fddf576e9054b421be67",
-      "verification": {
-        "status": "PASS",
-        "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
-        "packages": {
-          "numpy": "1.26.4",
-          "scipy": "1.15.1",
-          "matplotlib": "3.8.0",
-          "sympy": "1.13.1",
-          "threadpoolctl": "3.5.0"
-        },
-        "commands": [
-          {
-            "command": [
-              "python",
-              "practice/run_practice.py",
-              "--self-test"
-            ],
-            "exit_code": 0,
-            "seconds": 2.08
-          },
-          {
-            "command": [
-              "python",
-              "practice/teaching_lab.py",
-              "--self-test"
-            ],
-            "exit_code": 0,
-            "seconds": 0.38
-          },
-          {
-            "command": [
-              "python",
-              "practice/run_practice.py",
-              "--lab",
-              "all",
-              "--output",
-              "verification_run"
-            ],
-            "exit_code": 0,
-            "seconds": 4.83
-          }
-        ],
-        "scope": "Only these commands were run; this is computational verification, not scientific peer review."
-      }
+        "Евгений Бренев"
+      ]
     },
     {
-      "book": "p",
-      "title": "Предел суперпозиции / The Limit of Superposition",
-      "url": "https://brenev.com/corpus-downloads/companions/brenev-p-code.zip",
-      "license": "MIT",
-      "authors": [
-        "Eudgene Brenev",
-        "Mira Veyran (AI coauthor / AI persona)"
-      ],
-      "author_contact": {
-        "email": "info@brenev.com",
-        "url": "https://brenev.com/contacts.html"
-      },
-      "bytes": 12612,
-      "sha256": "caffbb8773d6603bfa543fe2ab75cd4294db0961aba80d6ba0dc5a5728f584c6",
-      "verification": {
-        "status": "PASS",
-        "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
-        "packages": {
-          "numpy": "1.26.4",
-          "scipy": "1.15.1",
-          "matplotlib": "3.8.0",
-          "sympy": "1.13.1",
-          "threadpoolctl": "3.5.0"
-        },
-        "commands": [
-          {
-            "command": [
-              "python",
-              "calculations/quantum_frontier.py"
-            ],
-            "exit_code": 0,
-            "seconds": 11.22
-          },
-          {
-            "command": [
-              "python",
-              "calculations/foundations_v02.py"
-            ],
-            "exit_code": 0,
-            "seconds": 9.94
-          }
-        ],
-        "scope": "Only these commands were run; this is computational verification, not scientific peer review."
-      }
-    },
-    {
-      "book": "s",
-      "title": "Пространство изнутри / Space from Within",
-      "url": "https://brenev.com/corpus-downloads/companions/brenev-s-code.zip",
-      "license": "MIT",
-      "authors": [
-        "Eudgene Brenev",
-        "Mira Veyran (AI coauthor / AI persona)"
-      ],
-      "author_contact": {
-        "email": "info@brenev.com",
-        "url": "https://brenev.com/contacts.html"
-      },
-      "bytes": 34714,
-      "sha256": "a0a63db853b76950135ac8ac900e77230c6905d4709349e189c7a244b13f11eb",
-      "verification": {
-        "status": "PASS",
-        "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
-        "packages": {
-          "numpy": "1.26.4",
-          "scipy": "1.15.1",
-          "matplotlib": "3.8.0",
-          "sympy": "1.13.1",
-          "threadpoolctl": "3.5.0"
-        },
-        "commands": [
-          {
-            "command": [
-              "python",
-              "revision2/code/foundations.py"
-            ],
-            "exit_code": 0,
-            "seconds": 10.02
-          },
-          {
-            "command": [
-              "python",
-              "revision2/code/rc_practicum.py",
-              "all"
-            ],
-            "exit_code": 0,
-            "seconds": 11.52
-          }
-        ],
-        "scope": "Only these commands were run; this is computational verification, not scientific peer review."
-      }
+      "name": "Мира Вейран",
+      "name_latin": "Mira Veyran",
+      "role": "AI coauthor",
+      "entity_type": "AI persona",
+      "url": "https://brenev.com/mira.html",
+      "display_name": "Mira Veyran"
     }
   ],
-  "metadata_revision": "2026-11-29.2",
-  "source_digital_releases": [
-    "2026-11-26.1",
-    "2026-11-29.1"
-  ],
-  "figures": 3450,
-  "prior_five_language_files_unchanged": true,
-  "prior_five_language_source_release": "2026-11-26.1",
-  "chinese_source_release": "2026-11-29.1",
-  "assigned_edition_dois": 45,
-  "chinese_editions_without_assigned_doi": 9,
-  "pinned_hf_source_revision": "adae564756609363d44f4e1bb1c5b0efcaf1e1f2"
+  "license": "cc-by-4.0",
+  "assigned_dois_retained": 45,
+  "new_dois_asserted": 0,
+  "equations": 5346,
+  "tables": 2790,
+  "figure_occurrences": 4866
 }
