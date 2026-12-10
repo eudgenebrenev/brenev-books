@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 export const RELEASE = '2026-12-10.2';
 export const SOURCE_RELEASES = ["2026-11-26.1", "2026-11-29.1", "2026-12-10.1", "2026-12-10.2"];
-export const REVISION = '453fd7857d64b50dbe80c5430d153b28d91bf661';
-export const SOURCE = 'https://huggingface.co/datasets/Brenev/brenev-books/resolve/453fd7857d64b50dbe80c5430d153b28d91bf661';
+export const REVISION = '3988c15e1d71f9fa9c05b7137ba51b603fa83135';
+export const SOURCE = 'https://huggingface.co/datasets/Brenev/brenev-books/resolve/3988c15e1d71f9fa9c05b7137ba51b603fa83135';
 export const HASHES = {
   "ru": "a855d103984eab109f4dc35142d859358532574646e7e11586ab039f8a75e0ed",
   "en": "a96c6f81f2e56d4178c5ca960042d3daeaf5c0dc59125d04681d297eb07ea0d0",

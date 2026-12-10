@@ -9,12 +9,13 @@ Book text: CC BY 4.0; third-party rights retained. Reader code: MIT.
 The previous 54 editions and their 1,632 source records are retained unchanged.
 The new books add 18 editions and 1,182 sections. Source digital releases are
 2026-11-26.1, 2026-11-29.1, 2026-12-10.1 and, for the corrected Korean Atlas,
-2026-12-10.2. The collection metadata release is 2026-12-10.2.
+2026-12-10.2. The collection metadata release is 2026-12-10.3.
 
 Search runs in the browser over six local gzip downloads verified by SHA-256.
 Exports preserve every source field, both creator roles, contact, licence and
-exact edition source hashes. The 45 previous DOIs are retained; this reader
-does not assign a DOI to any other edition. Cite the exact source URL and release.
+exact edition source hashes. There are 63 exact edition DOIs: 45 earlier editions and all 18 new editions,
+including the three new Chinese translations. Only the nine older Chinese
+editions remain without DOI; cite their exact source URL and release.
 All available EPUB links are edition specific. Original PDF and DOCX remain available.
 Eighteen reviews appear in new-books-20261210/.
 

@@ -1,7 +1,7 @@
 {
   "schema": "brenev.public-book-catalog.v1",
-  "metadata_updated": "2026-12-10",
-  "metadata_revision": "2026-12-10.2",
+  "metadata_updated": "2026-12-10T15:22:42.938793+00:00",
+  "metadata_revision": "2026-12-10.3",
   "digital_release": "2026-12-10.2",
   "works": 12,
   "editions": 72,
@@ -22,7 +22,7 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "reuse": "Anyone may share, adapt and use the authors' book text, including for AI, with attribution, source and change notices under CC BY 4.0. Third-party materials retain their own rights.",
-  "publication_evidence": "The original 45 language-edition DOIs remain verified public Zenodo/DataCite records. Nine author-supplied Chinese editions are added with source URLs, exact original-file hashes and attribution. Chinese-edition DOIs have not been assigned. Related Russian DOI links identify Russian source editions, not Chinese editions.",
+  "publication_evidence": "63 exact language-edition DOIs verified on public Zenodo records: the previous 45 and all 18 new editions. The three new Chinese translations have their own DOIs. The nine older Chinese editions remain without assigned DOI. New DOI joins require exact title, language, release, original PDF and DOCX hashes.",
   "github_book_mirror": {
     "url": "https://github.com/eudgenebrenev/brenev-books/releases/tag/books-2026-11-26.1",
     "tag": "books-2026-11-26.1",
@@ -5726,10 +5726,14 @@
         "github_docx": "https://brenev.com/downloads/ru/a/Atlas_RU.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ru.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ru&book=a&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ru-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ru-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053128",
+        "zenodo": "https://zenodo.org/records/25053128"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053128"
+      },
       "section_count": 120
     },
     {
@@ -5810,10 +5814,14 @@
         "github_docx": "https://brenev.com/downloads/en/a/Atlas_EN.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-en.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=en&book=a&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-en-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-en-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25052550",
+        "zenodo": "https://zenodo.org/records/25052550"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25052550"
+      },
       "section_count": 120
     },
     {
@@ -5894,10 +5902,14 @@
         "github_docx": "https://brenev.com/downloads/es/a/Atlas_ES.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-es.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=es&book=a&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-es-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-es-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053130",
+        "zenodo": "https://zenodo.org/records/25053130"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053130"
+      },
       "section_count": 120
     },
     {
@@ -5978,10 +5990,14 @@
         "github_docx": "https://brenev.com/downloads/ja/a/Atlas_JA.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ja.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ja&book=a&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ja-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ja-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053142",
+        "zenodo": "https://zenodo.org/records/25053142"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053142"
+      },
       "section_count": 120
     },
     {
@@ -6062,10 +6078,14 @@
         "github_docx": "https://brenev.com/downloads/ko/a/Atlas_KO.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ko.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ko&book=a&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ko-2026-12-10-2.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-ko-2026-12-10-2.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053650",
+        "zenodo": "https://zenodo.org/records/25053650"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053650"
+      },
       "section_count": 120
     },
     {
@@ -6146,10 +6166,14 @@
         "github_docx": "https://brenev.com/downloads/zh/a/Atlas_ZH.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-zh.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=a&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-zh-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-a-zh-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053674",
+        "zenodo": "https://zenodo.org/records/25053674"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053674"
+      },
       "section_count": 120
     },
     {
@@ -6229,10 +6253,14 @@
         "github_docx": "https://brenev.com/downloads/ru/g/Geometriya_nevidimogo_Book_II.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ru.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ru&book=g&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ru-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ru-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053724",
+        "zenodo": "https://zenodo.org/records/25053724"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053724"
+      },
       "section_count": 36
     },
     {
@@ -6312,10 +6340,14 @@
         "github_docx": "https://brenev.com/downloads/en/g/Volume_II_EN.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-en.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=en&book=g&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-en-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-en-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053695",
+        "zenodo": "https://zenodo.org/records/25053695"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053695"
+      },
       "section_count": 36
     },
     {
@@ -6395,10 +6427,14 @@
         "github_docx": "https://brenev.com/downloads/es/g/Volume_II_ES.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-es.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=es&book=g&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-es-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-es-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053732",
+        "zenodo": "https://zenodo.org/records/25053732"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053732"
+      },
       "section_count": 36
     },
     {
@@ -6478,10 +6514,14 @@
         "github_docx": "https://brenev.com/downloads/ja/g/Volume_II_JA.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ja.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ja&book=g&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ja-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ja-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053747",
+        "zenodo": "https://zenodo.org/records/25053747"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053747"
+      },
       "section_count": 36
     },
     {
@@ -6561,10 +6601,14 @@
         "github_docx": "https://brenev.com/downloads/ko/g/Volume_II_KO.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ko.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ko&book=g&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ko-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-ko-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053798",
+        "zenodo": "https://zenodo.org/records/25053798"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053798"
+      },
       "section_count": 36
     },
     {
@@ -6644,10 +6688,14 @@
         "github_docx": "https://brenev.com/downloads/zh/g/Volume_II_ZH.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-zh.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=g&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-zh-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-g-zh-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053807",
+        "zenodo": "https://zenodo.org/records/25053807"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053807"
+      },
       "section_count": 36
     },
     {
@@ -6728,10 +6776,14 @@
         "github_docx": "https://brenev.com/downloads/ru/c/%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%BC%D1%8B%D1%85_%D0%BC%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D1%85.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ru.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ru&book=c&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ru-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ru-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053933",
+        "zenodo": "https://zenodo.org/records/25053933"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053933"
+      },
       "section_count": 41
     },
     {
@@ -6812,10 +6864,14 @@
         "github_docx": "https://brenev.com/downloads/en/c/Quantum_Physics_for_Little_Explorers.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-en.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=en&book=c&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-en-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-en-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053874",
+        "zenodo": "https://zenodo.org/records/25053874"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053874"
+      },
       "section_count": 41
     },
     {
@@ -6896,10 +6952,14 @@
         "github_docx": "https://brenev.com/downloads/es/c/Fisica_cuantica_para_ninos.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-es.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=es&book=c&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-es-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-es-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053951",
+        "zenodo": "https://zenodo.org/records/25053951"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053951"
+      },
       "section_count": 41
     },
     {
@@ -6980,10 +7040,14 @@
         "github_docx": "https://brenev.com/downloads/ja/c/Hajimete_no_Ryoshi_Butsuri.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ja.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ja&book=c&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ja-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ja-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053971",
+        "zenodo": "https://zenodo.org/records/25053971"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053971"
+      },
       "section_count": 41
     },
     {
@@ -7064,10 +7128,14 @@
         "github_docx": "https://brenev.com/downloads/ko/c/Eorinireul_Wihan_Yangja_Mullihak.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-ko.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=ko&book=c&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ko-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-ko-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053978",
+        "zenodo": "https://zenodo.org/records/25053978"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053978"
+      },
       "section_count": 41
     },
     {
@@ -7148,10 +7216,14 @@
         "github_docx": "https://brenev.com/downloads/zh/c/Liangzi_Wuli.docx",
         "machine_readable_corpus": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/data/brenev-zh.jsonl.gz",
         "interactive_reader": "https://brenev-open-books-reader.extraordinaryjasmine5.chatgpt.site/#language=zh&book=c&query=",
-        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-zh-2026-12-10-1.epub"
+        "github_epub": "https://github.com/eudgenebrenev/brenev-books/releases/download/new-books-2026-12-10.1/brenev-c-zh-2026-12-10-1.epub",
+        "doi": "https://doi.org/10.5281/zenodo.25053996",
+        "zenodo": "https://zenodo.org/records/25053996"
       },
       "ai_use_disclosure": "These author-supplied books credit Evgeny Brenev (also published as Eudgene Brenev) and Mira Veyran (MIRA). Mira Veyran is an AI coauthor / AI persona, not a human researcher. The precise model, translation tools, illustration tools and division of work for these new books have not been independently established. Codex assisted the distribution descriptions, format conversion and publication preparation. Source manuscripts and original PDF/DOCX are unchanged. Author hypotheses, illustrative calculations and teaching scenarios retain their stated status. No independent peer review or experimental validation is claimed by this distribution release. Human contact: info@brenev.com; https://brenev.com/contacts.html.",
-      "identifiers": {},
+      "identifiers": {
+        "doi": "10.5281/zenodo.25053996"
+      },
       "section_count": 41
     }
   ],
@@ -7226,7 +7298,7 @@
     "2026-12-10.2"
   ],
   "corpus_sections": 1632,
-  "published_book_edition_dois": 45,
+  "published_book_edition_dois": 63,
   "chinese_editions_without_assigned_doi": 9,
   "chinese_release": {
     "url": "https://github.com/eudgenebrenev/brenev-books/releases/tag/chinese-2026-11-29.1",
